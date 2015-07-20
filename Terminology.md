@@ -12,6 +12,8 @@ A frame describes a point-in-time for which we calculate the loads in a network.
 
 A topology with technologies assigned to endpoints constitutes a "Local Energy Scenario". These networks have loads placed on them by the technologies, with the flows through the graph determined by Moses.
 
+*a.k.a. "testing ground".*
+
 ##### Local production
 
 Energy produced within the LES, typically by solar PV panels.
