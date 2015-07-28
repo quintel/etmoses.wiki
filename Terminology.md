@@ -2,6 +2,12 @@
 
 *See "[mandatory consumption](#mandatory-consumption)"*. Describes a load placed on the network by a technology which, depending on the network conditions, may or may not be met. Conditional consumption may be limited by the available [local production](#local-production) ("excess"), by the capacity limits of transformers, or both.
 
+##### Endpoint
+
+A network node which has no children. Typically these represent low-voltage transformers, or collections of households and office buildings. Endpoints will normally have one or more technologies attached which produce or consume energy.
+
+*a.k.a. "leaf node".*
+
 ##### Frame
 
 A frame describes a point-in-time for which we calculate the loads in a network. Most networks contain 35,040 frames; one for each 15 minutes in the year.
