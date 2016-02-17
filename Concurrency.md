@@ -1,1 +1,1 @@
-TBA
+The concurrency of a technology is a feature in the front-end of the profile matrix editor. 
