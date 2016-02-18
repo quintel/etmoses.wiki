@@ -4,9 +4,32 @@ If concurrency is maximal, all technologies in the local energy solution (LES) a
 
 If concurrency is minimal, the technologies are assigned as many different profiles (behaviours) as possible. 
 
-Example 1: 
+# Interface
 
-A LES contains 5 electric vehicles (EV), and there are 10 possible EV-profiles available to ETMoses. All EVs are connected to the same end-point.
+The concurrency can be maximised or minimised with a toggle switch in the technology interface.
+
+# Profiles
+
+ETMoses will select as many different profiles as possible from its database. Adding more profiles to the database will allow ETMoses to further minimise concurrency with large number of technologies. If a LES contains 10 electric vehicles (EVs), the application needs at least 10 unique profiles to assign each EV its own profile (minimising the concurrency of EV behaviour).
+
+# Rules
+
+## Connectedness to the topology
+
+Changing concurrency will not change how technologies are connected to the end-points of the topology.
+
+# Examples
+## Example 1: 
+
+A LES contains 5 EVs, and there are 10 possible EV-profiles available to ETMoses. All EVs are connected to the same end-point.
 
 * Maximum concurrency: all 5 EVs use the same profile. They are treated as one group with units=5
 * Minimum concurrency: the 5 EVs are split into 5 individual technologies with units=1 and individual profiles
+
+## Example 2: 
+
+A LES contains 50 EVs, and there are 10 possible EV-profiles available to ETMoses. All EVs are connected to the same end-point.
+
+* Maximum concurrency: all 50 EVs use the same profile. They are treated as one group with units=5
+* Minimum concurrency: the 50 EVs are split into 5 groups with units=10 and one profile per group
+
