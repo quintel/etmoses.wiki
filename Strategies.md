@@ -5,6 +5,9 @@ ETMoses features a list of strategies which change the behaviour of the technolo
 * Local excess: production which is not cancelled by consumption in the same time-step for the same end-point
 * Buffering: charging at a time *before* it is strictly necessary in order to make the next trip
 * Congestion: one or more cables or transformers between the top node (representing the HV network) and the current node have a load which exceeds their capacity
+* Individual base-load: base-load profiles for the electricity consumption of individual households
+* Aggregated base-load: base-load profiles for the electricity consumption of groups of households larger than 30
+
 
 # Storage in batteries prioritising local PV production
 When this strategy is enabled, local excess of solar PV is stored in P2P batteries rather than send back to the electricity grid. 
@@ -22,15 +25,21 @@ This strategy tries to use local excess PV production only to buffer EV batterie
 If this strategy is active, EVs will also be able to discharge part of their electricity to the grid. They will retain enough electricity to make the upcoming trip.
 
 # Conversion of local PV excess using P2H
+With this strategy enabled, local excess production (currently only solar PV) is converted to heat which is stored in a buffer for hot water.
 
 # Conversion of local PV excess using P2G
+With this strategy enabled, local excess production (currently only solar PV) is converted to hydrogen gas which is stored in the local gas network or used instantaneously in the end-point.
 
-# Buffering of heat in heat pumps
+# Only buffer using heat humps if network has spare capacity
+This strategy respects the network capacity when buffering hot water for space heating or domestic hot water consumption similar to "Only buffer EVs if network has spare capacity".
 
 # Postponing of individual base-load
-
+This strategy tries to postpone (shift) certain demand peaks forward in time if the network is congested. The individual base-load profiles consist of two components, one component can be postponed and the other not. The strategy tries to shift a peak with increments of 15 minutes to see if the network allows its consumption. After 3 hours (12 steps) of postponing, the peak is consumed regardless of network capacity.
 # Saving of aggregated base-load
+This strategy allows a lowering of the aggregated base-load with maximally 10% if the network is congested.
 
 # Capping of solar PV
+Selecting this strategy allows the capping (curtailment) of excess production of solar PV if the network is congested by excess feed-in. The user can choose which percentage of installed capacity can be curtailed.
 
 # Switch HHP to gas if congested
+Selecting this strategy allows the hybrid heat pump to lower electricity network load in case of congestion by switching the heat pump 'off' and the gas boiler 'on'.
