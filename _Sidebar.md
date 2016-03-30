@@ -1,4 +1,4 @@
-![](https://github.com/quintel/etmoses/blob/master/app/assets/images/logos/testing_grounds.png)
+![https://github.com/quintel/etmoses/wiki](https://github.com/quintel/etmoses/blob/master/app/assets/images/logos/testing_grounds.png)
 
 ###Header 1
 
