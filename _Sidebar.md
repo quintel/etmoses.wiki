@@ -1,11 +1,8 @@
-![](https://github.com/quintel/etmoses/blob/master/app/assets/images/logos/testing_grounds.png)
+![https://moses.energytransitionmodel.com/](https://github.com/quintel/etmoses/blob/master/app/assets/images/logos/testing_grounds.png)
 
-###Header 1
+### Technical documentation
 
-- [[Sub-header 1.1]]
- - [[Sub-sub-header 1.1.1]]
-- [[Sub-header 1.2]] 
-
-###Header 2
-- [[Sub-header 2.1]]
-- [[Sub-header 2.2]]
+- [[Base-loads]]
+- [[Concurrency]]
+- [[Strategies]]
+- [[Terminology]]
