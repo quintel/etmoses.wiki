@@ -9,5 +9,6 @@
   - [[Strategies]]
   - [[Terminology]]
 - [[Underlying data]]
+  - [[Gas infrastructure]]
   - [[Profiles]]
   - [[Technical specifications]]
