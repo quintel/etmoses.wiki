@@ -1,3 +1,5 @@
+![](https://github.com/quintel/etmoses/blob/master/app/assets/images/logos/testing_grounds.png)
+
 ###Header 1
 
 - [[Sub-header 1.1]]
