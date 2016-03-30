@@ -2,8 +2,12 @@
 
 - [[Home]]
 - [[How to use]]
-- [[Technical documentation]]
+  - [[Quick start]]
+- [[Modelling approach]]
   - [[Base loads]]
   - [[Concurrency]]
   - [[Strategies]]
   - [[Terminology]]
+- [[Underlying data]]
+  - [[Profiles]]
+  - [[Technical specifications]]
