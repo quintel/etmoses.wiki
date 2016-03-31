@@ -24,16 +24,16 @@ Connect the households and technologies in your testing ground scenario to the n
 ## Step 5) Calculate load on the network
 
 The load calculation interface (see image) shows you what the load on each of the components of your network is for each timestep in the calculation (usually every hour in the year).
-![image](https://github.com/quintel/etmoses/tree/master/documentation/images/20150410_load_chart.png)
+![image](https://github.com/quintel/etmoses/blob/master/documentation/images/20150410_load_chart.png)
 
 ## Step 6) Scale the testing ground scenario up to national size
 
 Scale your testing ground scenario to national size by pressing the "create national scenario" button:
-![image](https://github.com/quintel/etmoses/tree/master/documentation/images/20150413_button.png)
+![image](https://github.com/quintel/etmoses/blob/master/documentation/images/20150413_button.png)
 
 When scaling your testing ground scenario up to national size, the changes in number of households, solar PV panels, heat pumps and electric vehicles are translated to slider settings in the ETM interface. Optionally excluded sectors are re-introduced from the original national scenario.
 
 ## Step 7) Merge testing ground scenario with a national scenario
 
 In the "scenario merging interface" (see image below), one or several scenario's can be merged. For each scenario, a weighting factor can be specified which determines in which ratio the scenario's will be 'mixed'. Specify equal weights for two the national and the testing ground scenario, for example, to mix them with a 50/50 ratio.
-![image](https://github.com/quintel/etmoses/tree/master/documentation/images/20150413_merge.png)
+![image](https://github.com/quintel/etmoses/blob/master/documentation/images/20150413_merge.png)
