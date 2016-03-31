@@ -11,7 +11,7 @@ The [testing ground functionality](testing_ground.md) alows the user to scale do
 
 On the level of a typical testing ground, the network consists of one or several medium-voltage (MV) nets which support several low-voltage (LV) nets (see Figure 1 below for an example of a network topology).
 
-![image](https://raw.githubusercontent.com/quintel/documentation/master/images/network.png "Example of a network")
+![image](https://github.com/quintel/etmoses/tree/master/documentation/images/network.png "Example of a network")
 
 The high-voltage (HV) net is assumed to lie outside of the testing ground and serves as a source/sink for demand/supply of electricity for the testing ground as a whole.
 
@@ -44,7 +44,7 @@ children:
 ```
 The above YML file can be translated into a visual network as seen below:
 
-![image](https://raw.githubusercontent.com/quintel/documentation/master/images/20150409_topology.png)
+![image](https://github.com/quintel/etmoses/tree/master/documentation/images/20150409_topology.png)
 
 ## Specifying properties of network components
 
@@ -112,7 +112,7 @@ To associate a load profile with a technology in the technology matrix, three re
 
 * A **capacity** has to be defined. To scale the amplitude of the load profiles, the capacity of the technology in kW is used. Note that for producing technologies (e.g., solar panels) the capacity needs to be provided as a negative number.
 * The **key** of the load profile needs to be given. The key is defined when a load profile is first uploaded and is a unique identifier. You can find the key on the info page of a load profile [(see for example the solar profile for Amsterdam)](http://ivy.et-engine.com/load_profiles/225): 
-![image](https://raw.githubusercontent.com/quintel/documentation/master/images/load_profile_key.png)
+![image](https://github.com/quintel/etmoses/tree/master/documentation/images/load_profile_key.png)
 * The **type** of the technology should correspond with the allowed technologies for the selected load profile. This is to prevent errors and to allow for the automatic association of profiles with technologies.
 
 ## Calculating load
@@ -121,10 +121,10 @@ Now that you have connected all producing and consuming technologies to the netw
 
 The resulting load-curves for each network component can be inspected by selecting the component in the network with a single mouse-click.
 
-![image](https://raw.githubusercontent.com/quintel/documentation/master/images/20150410_load_chart.png)
+![image](https://github.com/quintel/etmoses/tree/master/documentation/images/20150410_load_chart.png)
 
 Using the bottom panel of the chart, a specific time-window can be selected for closer inspection of the load.
 
 If a capacity has been specified for a component of the network and if the load exceeds that capacity for at least one time-step in the calculation, the component is colored red. The capacity is also shown in the load chart.
 
-![image](https://raw.githubusercontent.com/quintel/documentation/master/images/20150410_load_chart_capacity.png)
+![image](https://github.com/quintel/etmoses/tree/master/documentation/images/20150410_load_chart_capacity.png)
