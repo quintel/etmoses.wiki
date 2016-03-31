@@ -19,7 +19,7 @@ Before scaling the national scenario to testing ground level, you can specify th
 
 Once the scaling variable has been selected, you can enter a value for this variable. This determines how many residences – or residents – the testing ground will contain (see Figure 1 below).
 
-![image](https://github.com/quintel/etmoses/tree/master/documentation/images/Testing_ground.png)
+![image](https://github.com/quintel/etmoses/blob/master/documentation/images/Testing_ground.png)
 > Figure 1. The scaling interface. Land, year-end and scaling can be chosen.
 
 It is possible to explicitly exclude the following sectors from the testing ground
