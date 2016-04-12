@@ -14,6 +14,7 @@
     - [[Strategies]]
     - [[Terminology]]
     - [[Profiles]]
+    - [[Market models]]
   - [[Technologies]]
     - [[Buffers]]
     - [[Hybrid heat pump]]
