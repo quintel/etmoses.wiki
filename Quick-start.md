@@ -4,7 +4,7 @@
 
 As the energy landscape around us changes rapidly, this has a great impact on the energy systems on a local level. ETMoses has been developed to model these local energy solutions and explore the impact of changing the technologies. ETMoses also allows you to implement a variety of strategies and implement new market models to negotiate the limits of your energy infrastructure (electricity and gas network).
 
-Creating a new Local Energy Solution (LES) can be time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES. You can skip the first two steps of the quick start guide below and jump to step 3.
+Creating a new Local Energy Solution (LES) can be time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES. You can skip the first two steps of the quick start guide below and jump to *step 3*.
 
 ## Quick start guide
 
@@ -56,15 +56,15 @@ As creating your own LES can be time consuming, you can also open an existing LE
 #### Step 4a: Calculate load on the network
 The load calculation interface (see image) shows you what the load on each of the components of your network is for each timesteptime step in the calculation (usually every hour in the year). 
 
-#### Step 4b: Strategies
+#### Strategies
 
 
-#### Step 4c: Market Models
+#### Market Models
 
 ### Step 5: Scale up
 
-#### Step 5a: Scale the testing ground scenario up to national size
+#### Scale the testing ground scenario up to national size
 Scale your testing ground scenario to national size by pressing the "creatcreate national scenario" button: When scaling your testing ground scenario up to national size, the changes in number of households, solar PV panels, heat pumps and electric vehicles are translated to slider settings in the ETM interface. Optionally excluded sectors are re-introduced from the original national scenario.
 
-#### Step 5b: Merge testing ground scenario with a national scenario
+#### Merge testing ground scenario with a national scenario
 In the "scenario merging interface" (see image below), one or several scenario'sscenarios can be merged. For each scenario, a weighting factor can be specified which determines in which ratio the scenario's will be 'mixed'. Specify equal weights for two the national and the testing ground scenario, for example, to mix them with a 50/50 ratio.
