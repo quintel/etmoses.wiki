@@ -1,6 +1,6 @@
 [[[https://github.com/quintel/etmoses/blob/master/app/assets/images/logos/testing_grounds.png]]](https://moses.energytransitionmodel.com/)
 
-As the energy landscape around us changes rapidly, this has a large impact on the energy systems at a local level. ETMoses has been developed to model these local energy solutions and explore the impact of changing technologies, innovative strategies and new market models.
+As the energy landscape around us changes rapidly, this has a large impact on the energy systems at a local level. [ETMoses](https://moses.energytransitionmodel.com/) has been developed to model these local energy solutions and explore the impact of changing technologies, innovative strategies and new market models.
 
 This wiki provides guides on how to use ETMoses (see the [[How to use]] section). 
 
