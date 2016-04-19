@@ -1,9 +1,5 @@
 # Quick start guide
 
-## Why ETMoses?
-
-As the energy landscape around us changes rapidly, this has a great impact on the energy systems on a local level. ETMoses has been developed to model these local energy solutions and explore the impact of changing the technologies. ETMoses also allows you to implement a variety of strategies and implement new market models to negotiate the limits of your energy infrastructure (electricity and gas network).
-
 Creating a new Local Energy Solution (LES) can be time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES. You can skip the first two steps of the quick start guide below and jump to *step 3*.
 
 ## Quick start guide
