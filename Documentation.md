@@ -1,0 +1,1 @@
+The pages in the section provide detailed instructions on the modelling approach (see [[Modelling]]) and input data (see [[Technologies]]) used in ETMoses.
