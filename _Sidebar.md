@@ -2,7 +2,7 @@
 
 - [[Home]]
 - [[How to use]]
-  - [[Quick start]]
+  - [[Quick start guide]]
   - [[LES]]
   - [[LES-overview]]
   - [[Topology]]
