@@ -8,7 +8,7 @@
   - [[Topology]]
   - [[Topology-YAML]]
 - [[Documentation]]
-  - [[General]]
+  - [[Modelling]]
     - [[Base loads]]
     - [[Concurrency]]
     - [[Strategies]]
