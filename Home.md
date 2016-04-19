@@ -2,7 +2,7 @@
 
 As the energy landscape around us changes rapidly, this has a large impact on the energy systems at a local level. ETMoses has been developed to model these local energy solutions and explore the impact of changing technologies, innovative strategies and new market models.
 
-This wiki provides guides on how to use ETMoses (see [How to use])
+This wiki provides guides on how to use ETMoses (see [[How to use]])
 
 The meaningfulness of the results from ETMoses highly depends on the quality of the input data. Generally speaking the input data consists of load, use and availability profiles and technological specifications. Below you can find references to separate documents describing the sources and logic for these input data.
 
