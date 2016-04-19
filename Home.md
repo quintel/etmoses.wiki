@@ -2,8 +2,8 @@
 
 As the energy landscape around us changes rapidly, this has a large impact on the energy systems at a local level. ETMoses has been developed to model these local energy solutions and explore the impact of changing technologies, innovative strategies and new market models.
 
-This wiki provides guides on how to use ETMoses (see [[How to use]])
+This wiki provides guides on how to use ETMoses (see the [[How to use]] section). 
 
-The meaningfulness of the results from ETMoses highly depends on the quality of the input data. Generally speaking the input data consists of load, use and availability profiles and technological specifications. Below you can find references to separate documents describing the sources and logic for these input data.
+The meaningfulness of the results from ETMoses highly depends on the quality of the input data. Generally speaking this input data consists of technical and financial specifications for the various technologies that can be used in ETMoses as well as time profiles for the time depending parameters like load, price and behavior. Users can change specifications and add their own profiles or use the defaults available in ETMoses. The [[documentation]] section of this wiki provides more details on the modelling approach of ETMoses as well as on the sources and modelling behind the default parameters and profiles.
 
-This wiki provides guides on how to use Moses and more information on the modelling approach and data used in ETMoses. Use the sidebar menu to navigate through this wiki. If you have any further question, you can contact [Quintel Intelligence](http://www.quintel.com/contact), the developers of ETMoses.
+You can use the sidebar menu to navigate through this wiki. If you have any further questions or remarks, you can contact [Quintel Intelligence](http://www.quintel.com/contact), the developers of ETMoses.
