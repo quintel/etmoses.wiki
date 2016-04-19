@@ -1,0 +1,1 @@
+The pages in the subsection provide detailed instructions on the technological and financial specifications of the technologies used in ETMoses.
