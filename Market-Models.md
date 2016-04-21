@@ -8,9 +8,9 @@ Each relation in a market model has five attributes which are described in detai
 
 2. **Payee**: the stakeholder that receives payment for the measure
 
-3. **Measure**: several pre-defined measures, e.g. *kWh of electricity consumed*, *number of gas connections* or *flexibility realised
+3. **Measure**: several pre-defined measures, e.g. *kWh of electricity consumed*, *number of gas connections* or *flexibility realised*
 
-4. **Applied to stakeholder**:
+4. **Applied to stakeholder**: allows you to define at which stakeholder the measure is actually measured.
 
 5. **Tariff**: choose from a fixed tariff, a user-defined price curve or merit order price curve as calculated for your local scenario in the Energy Transition Model
 
