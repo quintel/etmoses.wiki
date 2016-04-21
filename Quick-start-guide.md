@@ -1,10 +1,10 @@
-All load and financial calculations in ETMoses take place within the boundaries of so-called [[Local Energy Solutions]] (LES). How to create a new LES is described in the quick start guide below but can be quite time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES, which is described in *step 3* of the quick start guide. Once you have opened an existing LES, you can proceed with *step 4* of the quick start guide.
+All load and financial calculations in ETMoses take place within the boundaries of so-called [[Local Energy Solutions]] (LESs). How to create a new LES is described in the quick start guide below but can be quite time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES, which is described in the appendix of this quick start guide. Once you have opened an existing LES, you can proceed with *step 4* of the quick start guide.
 
 # Quick start guide
 
 ## Step 1: Creating the national context
 
-The national context is very important for your local energy solution (LES). Hence, every new LES starts by setting this national scene using the [Energy Transition Model](http://energytransitionmodel.com) (ETM). 
+To start, it is important to provide an appropriate (inter-)national context for your local energy solution (LES) using the [Energy Transition Model](http://energytransitionmodel.com) (ETM). This context can be used later to contrast your local scenario with the national situation in which it is embedded.
 You can start a new or existing scenario in the [professional version](http://pro.energytransitionmodel.com) of the ETM as shown in the image below. By setting the sliders in your scenario you can change about every aspect of the energy system. Specific information on how to use the ETM can be found in its own [documentation section](https://github.com/quintel/documentation).
 
 ![Start a new or existing scenario in the professional version of the ETM](https://github.com/quintel/etmoses/blob/master/documentation/images/20160418-screenshot-start-a-scenario.png)
@@ -19,7 +19,7 @@ First up, you have to scale your scenario to the size of your LES. Scaling is do
 
 ![Scaling interface in the Energy Transition Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160418-screenshot-scaling-interface.png)
 
-You can chooses to include or exclude the industry, agriculture and energy sector from your LES. If you choose to include a sector, this sector is scaled with the same scaling factor described above. Once you have scaled your scenario, you can continue to edit your local scenario by adding, for example, more electric vehicles and solar panels.
+You can chooses to include or exclude the industry-, agriculture- and energy sector from your LES. If you choose to include a sector, this sector is scaled with the same scaling factor described above. Once you have scaled your scenario, you can continue to edit your local scenario by adding, for example, more electric vehicles and solar panels.
 
 ### Open your scenario in ETMoses
 Once you have finished you local scenario, you can open this scenario In ETMoses and start creating a LES from it. You can open your scenario in ETMoses by selecting `Settings -> Save and open as local energy solution`. This opens the following interface.
