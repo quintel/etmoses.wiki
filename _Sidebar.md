@@ -2,11 +2,11 @@
 
 - [[Home]]
 - [[Quick start guide]]
+- [[ETMoses menu]]
   - [[Local Energy Solutions]]
   - [[Profiles]]
   - [[Topologies]]
   - [[Market Models]]
-- [[ETMoses menu]]
 - [[Modelling approach]]
   - [[Base loads]]
   - [[Concurrency]]
