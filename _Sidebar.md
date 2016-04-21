@@ -5,7 +5,7 @@
   - [[Local Energy Solutions]]
   - [[Profiles]]
   - [[Topologies]]
-  - [[Market models]]
+  - [[Market Models]]
 - [[Documentation]]
   - [[Modelling]]
     - [[Base loads]]
