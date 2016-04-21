@@ -1,19 +1,10 @@
-In order to calculate the impact of several technologies with high electricity demand, these technologies are described by [[profiles]] as well as technological specifications. The latter are subject of this document.
+Technical specifications are key to determining the impact of a technology on the electricity or gas network. When you include a technology in your LES, it is given default technical parameters that are based on research by Quintel and that are also used in the Energy Transition Model. All research underlying the data used in the ETM is publicly available on the [ETDataset-public repository](https://github.com/quintel/etdataset-public). Within this repository you can find a so called node source analyses for each technology in the ETM. Below the technologies that are relevant for ETMoses are highlighted, including direct links to the related node source analyses.
 
 # P2P battery
 
-Experts that 10 kWh systems ar currently the norm. One commercial-off the-shelf system is provided [here](http://www.wholesalesolar.com/backup/4400-watt-home-battery-backup-system.html). This sytem includes all necessary accessories and is basically plug-and-play.
+Experts from Alliander stated that a battery system with a storage volume of around 10 kWh are currently the norm. We have based the battery in the ETM and ETMoses on a commercial-off the-shelf system is provided supplied by [Wholesale Solar](http://www.wholesalesolar.com/backup/4400-watt-home-battery-backup-system.html), which has a storage volume of 9.6 kWh at a cost of around EUR 6000.-. This system includes all necessary accessories and is basically plug-and-play.
 
-From the documentation, we derived the following specifications that are relevant to describe a P2P battery system in ETMoses:
-
-- storage_volume = 9.6 kWh
-- input_capacity = 1.26 kW (i.e. for charging)
-- output_capacity = 4.4 kW (i.e. for discharging)
-- initial_investment = 6000 EUR (i.e. the equivalent of USD 6,790.00)
-- standby_loss = 0.4 W (from [the specs of the batteries](http://pdf.wholesalesolar.com/battery-folder/UPG/ubgc2.pdf?_ga=1.232326173.34896705.1429799368): the batteries loose 9% of their charge per 3 months (and 18 % per 6 months and 36 % per year, so linear), i.e. a standby loss of 0.4 W
-- charging_efficiency = 0.85
-- discharging_efficiency = 0.89
-- cycles = 500 (i.e. the number of cycles before it has to be replaced, this is highly dependent on the depth of discharge, 500 seems to be a good average judging from [the spec sheet](http://pdf.wholesalesolar.com/battery-folder/UPG/ubgc2.pdf?_ga=1.232326173.34896705.1429799368).)
+All other specifications can be found in the [P2P node source analysis](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_flexibility_p2p_electricity.converter.xlsx) on ETDataset-public.
 
 ## Electric vehicles
 
