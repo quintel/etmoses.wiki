@@ -69,3 +69,9 @@ Once you are satisfied with your LES, you can see what would happen if the entir
 When scaling your testing ground scenario up to national size, the changes in number of households, solar PV panels, heat pumps and electric vehicles are translated to slider settings in the ETM interface. Optionally excluded sectors are re-introduced from the original national scenario. You can create a national scenario by hitting the `Create national scenario` button.
 
 ![Create national scenario](https://github.com/quintel/etmoses/blob/master/documentation/images/20160419-screenshot-create-national-scenario.png)
+
+## Step 6: Merge your national scenario with another scenario or scenarios
+
+The ETM makes it possible to merge multiple scenarios. If you, for example, want to see what the national energy system will look like when half of the system is like your local energy system and the other half remains the way it currently is you can merge these scenarios in the ETM. In order to do so, you go to `Settings -> Load scenario` and select the scenario that you would like to merge before hitting the `Merge` button. This opens the scenario merging interface where you can specify the weight or importance of the scenarios that you are merging. See the image below for an example of merging two scenarios with equal weight.
+
+![image](https://github.com/quintel/etmoses/blob/master/documentation/images/20150413_merge.png)
