@@ -2,7 +2,7 @@
 
 - [[Home]]
 - [[Quick start guide]]
-- [[ETMoses menu]]
+- [[The ETMoses menu]]
   - [[Local Energy Solutions]]
   - [[Profiles]]
   - [[Topologies]]
