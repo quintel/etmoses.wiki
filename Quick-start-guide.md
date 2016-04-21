@@ -1,4 +1,4 @@
-All load and financial calculations in ETMoses take place within the boundaries of so-called [[Local-Energy-Solutions]] (LES). How to create a new LES is described in the quick start guide below but can be quite time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES, which is described in *step 3* of the quick start guide. Once you have opened an existing LES, you can proceed with *step 4* of the quick start guide.
+All load and financial calculations in ETMoses take place within the boundaries of so-called [[Local Energy Solutions]] (LES). How to create a new LES is described in the quick start guide below but can be quite time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES, which is described in *step 3* of the quick start guide. Once you have opened an existing LES, you can proceed with *step 4* of the quick start guide.
 
 # Quick start guide
 
