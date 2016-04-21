@@ -1,1 +1,0 @@
-The pages in the section provide detailed instructions on how to use ETMoses. It is recommended to start with the [[Quick start guide]].
