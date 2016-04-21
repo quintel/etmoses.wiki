@@ -1,8 +1,6 @@
-# Technical specifications
+In order to calculate the impact of several technologies with high electricity demand, these technologies are described by [[profiles]] as well as technological specifications. The latter are subject of this document.
 
-In order to calculate the impact of several technologies with high electricity demand, these technologies are described by [profiles](profiles.md) as well as technological specifications. The latter are subject of this document.
-
-## P2P battery
+# P2P battery
 
 Experts that 10 kWh systems ar currently the norm. One commercial-off the-shelf system is provided [here](http://www.wholesalesolar.com/backup/4400-watt-home-battery-backup-system.html). This sytem includes all necessary accessories and is basically plug-and-play.
 
@@ -59,7 +57,7 @@ The most important parameters for our implementation of P2H in the ETM are:
 
 ## P2G
 
-Most of the P2G specificantions are based on two good overview studies ([DNV KEMA (2013)](http://www.dnv.com/binaries/dnv%20kema%20%282013%29%20-%20systems%20analyses%20power%20to%20gas%20-%20technology%20review_tcm4-567461.pdf) and [Smolenka (2011)](http://www.now-gmbh.de/fileadmin/user_upload/RE_Publikationen_NEU_2013/Publikationen_NIP/NOW-Studie-Wasserelektrolyse-2011.pdf))
+Most of the P2G specifications are based on two good overview studies ([DNV KEMA (2013)](http://www.dnv.com/binaries/dnv%20kema%20%282013%29%20-%20systems%20analyses%20power%20to%20gas%20-%20technology%20review_tcm4-567461.pdf) and [Smolenka (2011)](http://www.now-gmbh.de/fileadmin/user_upload/RE_Publikationen_NEU_2013/Publikationen_NIP/NOW-Studie-Wasserelektrolyse-2011.pdf))
 
 P2G systems come in many different sizes, each having their own specific application. For now, we decided to implement only one size of system. The first decision to make is if we are adding a methanisation step. This only makes sense if there is a source of CO<sub>2</sub> available which in the Netherlands is only the case in industrial areas (e.g. the Maasvlakte and the Eemshaven). For the testing grounds such source might not be available and @ChaelKruip and I decided not to add the methanisation step.
 
