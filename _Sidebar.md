@@ -1,8 +1,7 @@
 [[[https://github.com/quintel/etmoses/blob/master/app/assets/images/logos/testing_grounds.png]]](https://moses.energytransitionmodel.com/)
 
 - [[Home]]
-- [[How to use]]
-  - [[Quick start guide]]
+- [[Quick start guide]]
   - [[Local Energy Solutions]]
   - [[Profiles]]
   - [[Topologies]]
