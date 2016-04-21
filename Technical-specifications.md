@@ -8,16 +8,11 @@ All other specifications can be found in the [P2P node source analysis](https://
 
 ## Electric vehicles
 
-We decided to use the same parameters for the battery in the EV as for the P2P battery. In addition, we took some values from the EV documentation in the Energy Transition Model (see [the EV node source analysis](https://github.com/quintel/etdataset/blob/master/nodes_source_analyses/transport/transport_car_using_electricity.converter.xlsx)).
+Electric vehicles could provide a large buffer volume for electricity when they are connected to the grid. Since you typically buy your car for a different purpose (i.e. mobility), we do not take any costs into account for using your electric vehicle for buffering electricity. At present, electric vehicles are, however, more expensive that cars with a combustion engine. You can set the expected additional investment costs in your national scenario using the [additional investment costs slider in the ETM](https://pro.energytransitionmodel.com/scenario/costs/transport_costs/investments-electric-cars). These additional investment costs will be take into account in ETMoses.
 
-- storage_volume = 25 kWh (appears to be an average size EV battery)
-- input_capacity = 3.7 kW (i.e. for charging, 230 V * 16 A)
-- output_capacity = 3.7 kW (i.e. for discharging)
-- initial_investment = 0 EUR (you bought the EV for a different reason)
-- standby_loss = 0.4 W
-- charging_efficiency = 0.85 (this is rather low compared to Tesla's promise of 92% round trip efficiency)
-- discharging_efficiency = 0.89
-- cycles = 500
+Electric vehicles come with a wide variety of battery volumes. We have decided to use a battery storage volume of 25 kWh as a representative volume for now. This is however developing quickly. All other parameters can be found in the [the EV node source analysis](https://github.com/quintel/etdataset/blob/master/nodes_source_analyses/transport/transport_car_using_electricity.converter.xlsx)).
+
+As mentioned before, electric vehicles can only be charged or discharged if they are connected to the grid. This behaviour is described by so called load profiled, the details of which can be found in the [[Profiles]] section.
 
 ## Heat pumps
 
@@ -33,18 +28,7 @@ The specifications of heat pumps have been researched extensively in the context
 
 The most feasible way to implement P2H for hot water is to add a small electric boiler (~100 liter) before an existing condensing combi boiler. The water in the electric boiler can be heated with excess (or cheap) electricity, effectively preheating the water that goes into the combi boiler and leaving less heating to be done for the combi boiler. This reduces the gas consumption.
 
-We searched the web for electric boilers and found [this one](http://www.elektrischeboiler.eu/lemet-elektrische-boiler/Elektrische-boiler-100-Liter-Horizontaal-Lemet-Greenline) to be quite representative.
-
-In addition to the electric boiler, you also need some control electronics to drive it. These electronics cost around EUR 50,-
-
-The most important parameters for our implementation of P2H in the ETM are:
-
-- input_capacity = 2 kW
-- storage_volume = 9.3 kWh (heating 100 liters of water from 15 to 95 degrees celsius)
-- output.useable_heat = 0.95
-- initial_investment = 260 EUR (EUR 210,- for the boiler and EUR 50,- for the electronics)
-- technical_lifetime = 15 years (taken from [the electric water heater node](https://github.com/quintel/etsource/blob/master/nodes/households/households_water_heater_resistive_electricity.converter.ad))
-- standby_loss = 40 W` (taken from http://www.warmtepomp-info.nl/gerelateerd/tapwaterkosten/, validated on other sources)
+We used [this electric boiler](http://www.elektrischeboiler.eu/lemet-elektrische-boiler/Elektrische-boiler-100-Liter-Horizontaal-Lemet-Greenline) as a representative; this boiler has a electrical capacity of 2 kW at a cost of EUR 210.- In addition to the electric boiler, you also need some control electronics to drive it. We estimate the costs of these electronics at around EUR 50,-. All other specifications can be found in the [node source analysis] (https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_flexibility_p2h_electricity.converter.xlsx).
 
 ## P2G
 
