@@ -164,6 +164,7 @@ Any component (node) of the network can have the following attributes:
 * name: a string which is enclosed in quotation marks (""). The 'name' attribute is the first one that needs to be specified and is preceded by a single dash.
 * capacity: the capacity of the network in kW
 * investment_cost: the cost of investment in EUR
+* yearly_o_and_m_costs: the yearly operational and management cost for a certain node.
 * economic_lifetime: the economic lifetime in years
 * units: the number of units of the component
 * children: one or more connections to the rest of the network. The 'children' attribute is the **last** to be specified as it must be followed by the definitions of child nodes.
