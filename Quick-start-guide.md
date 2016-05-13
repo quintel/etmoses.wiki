@@ -47,7 +47,7 @@ As creating your own LES can be time consuming, you can also open an existing LE
 ## Step 4: Explore your LES
 
 ### Calculate load on the network
-The load calculation interface (see image below) shows you what the load on each of the components of your network is for each time step in the calculation (usually every 15 minutes). Components that exceed their capacity show up in red.
+The load calculation interface (see image below) shows you what the load on each of the components of your network is for each time step in the calculation (usually every 15 minutes). Components that exceed their capacity show up in red. You can click on the network nodes and inspect the load on the nodes. You can look at the whole year or a specific week.
 
 ![ETMoses showing the load on end-point Households 1](https://github.com/quintel/etmoses/blob/master/documentation/images/20160419-screenshot-ETMoses-loads.png)
 
