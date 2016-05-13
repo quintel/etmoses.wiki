@@ -182,7 +182,7 @@ The 'units' keyword has a special function: it multiplies the capacity and inves
 No other attributes of the component are multiplied by the 'units'. This also holds for the 'children'. The user is responsible for keeping things consistent: if a transformator is given a 'units' equal to 200, the children need to be adjusted accordingly.
 
 ## Stakeholders
-The possible stakeholders are listed below
+Examples of stakeholders are listed below. The names of the stakeholders have to correspond with the names in the market model used.
 * customer
 * cooperation
 * system operator
