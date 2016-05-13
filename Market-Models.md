@@ -14,4 +14,4 @@ Each relation in a market model has five attributes which are described in detai
 
 5. **Tariff**: choose from a fixed tariff, a user-defined price curve or merit order price curve as calculated for your local scenario in the Energy Transition Model
 
-You can add as much relations or rules to a market model as you would like. The results are displayed in the main page of your LES and are recalculated every time you change your LES.
+You can add as much relations or rules to a market model as you would like. The results are displayed in the main page of your LES (the businesscase) and are recalculated every time you change your LES.
