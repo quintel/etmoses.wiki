@@ -1,26 +1,11 @@
-
 # Scaling ETM scenarios to testing ground level
 
-## Selecting the national reference scenario
+### Scaling the national scenario to testing ground level
 
-There are two ways to specify the national reference scenario for the local testing ground:
-
-1. Use an existing, saved scenario
-2. Use a new scenario
-
-Existing scenario's can be scaled directly. For a new scenario, the country and end-year must first be chosen.
-
-## Scaling the national scenario to testing ground level
-
-Before scaling the national scenario to testing ground level, you can specify the scaling variable. There are two options:
-
-* the number of residences
-* the number of residents
-
-Once the scaling variable has been selected, you can enter a value for this variable. This determines how many residences – or residents – the testing ground will contain (see Figure 1 below).
+Upon reaching the "Scale this scenario" page, you have the option to choose how many residences will be present in the scaled testing ground scenario (see Figure 1 below).
 
 ![image](https://github.com/quintel/etmoses/blob/master/documentation/images/Testing_ground.png)
-> Figure 1. The scaling interface. Land, year-end and scaling can be chosen.
+> Figure 1. The scaling interface. Number of residences and sectors can be chosen.
 
 It is possible to explicitly exclude the following sectors from the testing ground
 
@@ -28,13 +13,13 @@ It is possible to explicitly exclude the following sectors from the testing grou
 * Energy sector (included by default but with scaled down numbers)
 * Industry (excluded by default)
 
-
 Scaling of the national scenario to testing ground size happens as follows: all production and demand of energy is reduced by a fixed factor, which is the specified value for the scaling variable divided by the *original* value of the scaling variable.
+
 If the national scenario, for instance, contains 10 million residences and your testing ground contains only 100 residences the scaling factor is given by:
 
-	scaling factor = 100 / 10,000,000 = 0.00001.
+	scaling factor = 100 / 10,000,000 = 0.00001
 
-All energy in the national scenario will be multiplied by 0.00001 to get the testing ground scenario. In addition to energy, the quantities of all technologies are scaled equivalently. For example, if the national scenario contains a million combi-boilers, using a scale factor of 0.00001 means there are only 10 combi-boilers left in the testing ground scenario.
+All energy in the national scenario will be multiplied by 0.00001 to get the testing ground scenario. In addition to energy, the quantities of all technologies are scaled equivalently. For example, if the national scenario contains a million combi-boilers, using a scale factor of 0.00001 means there are only 10 combi-boilers are present in the testing ground scenario.
 
 Note: It may happen that scaling results in fractional numbers (e.g., 123.4 combi boilers.). In those cases, the number will be rounded to the closest integer. Exceptions to this rule are large power plants. It is possible to place 0.3 nuclear power plants in the testing ground.
 
@@ -50,7 +35,7 @@ You can exclude these from your testing ground by using the checkboxes in the sc
 
 However, if you choose to include these sectors in the testing ground scenario, their energy demand and production will be scaled with the scaling factor as described above.
 
-## Adapting the testing ground scenario
+### Adapting the testing ground scenario
 
 The scaled scenario still has most of its properties equal to the national scenario that it originated from. The percentage of electric cars, or the number of solar panels is per household is still the same. You can now use the familiar professional interface of the ETM to update your testing ground scenario.
 
