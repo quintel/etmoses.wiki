@@ -1,4 +1,4 @@
-# Average cost of gasinfrastructure for households
+# Average cost of gas connections for households
 
 _For purposes of doing social cost analysis of energy systems with both gas- and electric infrastructure it is necessary to know
 average infrastructural cost per household. In phase 1 this is a rough but realistic estimation. In phase 2 it would be possible for users to configurate more advanced settings (f.e. biogasproduction or rural areas). According to tariff experts of Liander the gas tariffs of grid-operators are cost-oriented and so reflect the __average__ cost gas infrastructure per household in standard situations. More information can be found on: [www.liander.nl/consument/aansluitingen/tarieven](https://www.liander.nl/consument/aansluitingen/tarieven)
