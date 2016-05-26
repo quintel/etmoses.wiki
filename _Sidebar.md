@@ -16,5 +16,5 @@
   - [[Buffers]]
   - [[Hybrid heat pumps]]
   - [[Buurtbatterij]]
-  - [[Gas infrastructure]]
+  - [[Gas connections]]
   - [[Technical specifications]]
