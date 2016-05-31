@@ -1,4 +1,6 @@
-All load and financial calculations in ETMoses take place within the boundaries of so-called [[Local Energy Solutions]] (LESs). How to create a new LES is described in the quick start guide below but can be quite time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES, which is described in the appendix of this quick start guide. Once you have opened an existing LES, you can proceed with *step 4* of the quick start guide.
+[[Local Energy Solutions]] (LESs) are the boundary boxes within which ETMoses performs all load and financial calculations. A LES contains data on the local electricity and gas infrastructure as well as the technologies that are connected to these infrastructures. In addition, the user can define several strategies to deal with potential congestion of the electricity network aas well as to make most use of locally produced electricity. Finally, one can specify market models and apply these to the stakeholders within the LES.
+
+How to create a new LES is described in the quick start guide below but can be quite time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES, which is described in the appendix of this quick start guide. Once you have opened an existing LES, you can proceed with *step 4* of the quick start guide.
 
 # Quick start guide
 
