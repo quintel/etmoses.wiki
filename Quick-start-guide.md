@@ -1,6 +1,6 @@
 [[Local Energy Solutions]] (LESs) are the boundary boxes within which ETMoses performs all load and financial calculations. A LES contains data on the local electricity and gas infrastructure as well as the technologies that are connected to these infrastructures. In addition, the user can define several strategies to deal with potential congestion of the electricity network aas well as to make most use of locally produced electricity. Finally, one can specify market models and apply these to the stakeholders within the LES.
 
-How to create a new LES is described in the quick start guide below but can be quite time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES, which is described in the appendix of this quick start guide. Once you have opened an existing LES, you can proceed with *step 4* of the quick start guide.
+How to create a new LES is described in the quick start guide below but can be quite time consuming. Should you first want to explore the full potential of ETMoses, you can also choose to open an existing LES, which is described in  this quick start guide. Once you have opened an existing LES, you can proceed with *step 4* of the quick start guide.
 
 # Quick start guide
 
@@ -37,16 +37,8 @@ The changing energy system will most likely introduce new financial relations be
 ### Connect the testing ground scenario to the network
 Once you are satisfied with your topology and market model, you can hit `Continue...`. This will connect the households and technologies in your local testing ground scenario to the network by specifying which end-point of the network 'holds' which households and/or technologies. The application will make a suggestion for you which you can edit manually. Note that the application assigns load profiles to your technologies and base-load profiles to your households. You can view and edit these profiles under the `Profiles` menu (see [[Profiles]] for more details). You can also add or remove technologies and change the assigned profiles and key figures of the technologies. Below the technology table you can select the technologies for which to switch from maximal concurrency to minimal (see [[Concurrency]] for more information).  Once you are satisfied with the way the technologies are connected to the end-points in your topology, you can create your new LES by hitting the `Create new Local Energy Solution` button. Do not forget to give it a recognizable name.
 
-*Step 3* describes how to open an existing LES. Since you have already created your own, you jump straight to *step 4*.
 
-## Step 3: Open an existing LES
-
-As creating your own LES can be time consuming, you can also open an existing LES. This is done through the *Local Energy Solutions* menu as shown in the image below.
-
-![Open an existing LES](https://github.com/quintel/etmoses/blob/master/documentation/images/20160418-screenshot-open-existing-LES.png)
-
-
-## Step 4: Explore your LES
+## Step 3: Explore your LES
 
 ### Calculate load on the network
 The load calculation interface (see image below) shows you what the load on each of the components of your network is for each time step in the calculation (usually every 15 minutes). Components that exceed their capacity show up in red. You can click on the network nodes and inspect the load on the nodes. You can look at the whole year or a specific week.
@@ -60,7 +52,7 @@ You can try to negotiate the fact that some end-points exceed their capacity by 
 You can always edit the technologies, profiles, topology and market model by hitting the `Edit LES` button.
 
 
-## Step 5: Scale up
+## Step 4: Scale up
 
 ### Scale the testing ground scenario up to national size
 Once you are satisfied with your LES, you can see what would happen if the entire country would adopt the technologies that are in your LES. You can scale your testing ground scenario to national size by hitting the `Create national scenario` button as shown in the image below.
@@ -72,8 +64,14 @@ When scaling your testing ground scenario up to national size, the changes in nu
 
 ![Create national scenario](https://github.com/quintel/etmoses/blob/master/documentation/images/20160419-screenshot-create-national-scenario.png)
 
-## Step 6: Merge your national scenario with another scenario or scenarios
+## Step 5: Merge your national scenario with another scenario or scenarios
 
 The ETM makes it possible to merge multiple scenarios. If you, for example, want to see what the national energy system will look like when half of the system is like your local energy system and the other half remains the way it currently is you can merge these scenarios in the ETM. In order to do so, you go to `Settings -> Load scenario` and select the scenario that you would like to merge before hitting the `Merge` button. This opens the scenario merging interface where you can specify the weight or importance of the scenarios that you are merging. See the image below for an example of merging two scenarios with equal weight.
 
 ![image](https://github.com/quintel/etmoses/blob/master/documentation/images/20150413_merge.png)
+
+## Appendix: Open an existing LES
+
+As creating your own LES can be time consuming, you can also open an existing LES. This is done through the *Local Energy Solutions* menu as shown in the image below. You cannot edit a LES that was created by someone else. You can however clone the LES by hitting `Edit LES` and going to the `General` tab. Here you have the option to `Save As New Local Energy Solution`. Once you have saved your LES you can proceed with step 3 of the Quick start guide above.
+
+![Open an existing LES](https://github.com/quintel/etmoses/blob/master/documentation/images/20160418-screenshot-open-existing-LES.png)
