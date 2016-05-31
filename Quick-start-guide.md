@@ -37,6 +37,8 @@ The changing energy system will most likely introduce new financial relations be
 ### Connect the testing ground scenario to the network
 Once you are satisfied with your topology and market model, you can hit `Continue...`. This will connect the households and technologies in your local testing ground scenario to the network by specifying which end-point of the network 'holds' which households and/or technologies. The application will make a suggestion for you which you can edit manually. Note that the application assigns load profiles to your technologies and base-load profiles to your households. You can view and edit these profiles under the `Profiles` menu (see [[Profiles]] for more details). You can also add or remove technologies and change the assigned profiles and key figures of the technologies. Below the technology table you can select the technologies for which to switch from maximal concurrency to minimal (see [[Concurrency]] for more information).  Once you are satisfied with the way the technologies are connected to the end-points in your topology, you can create your new LES by hitting the `Create new Local Energy Solution` button. Do not forget to give it a recognizable name.
 
+More information on how to create a LES can be found on the [[Local Energy Solutions]] page.
+
 
 ## Step 3: Explore your LES
 
