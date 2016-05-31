@@ -72,6 +72,6 @@ The ETM makes it possible to merge multiple scenarios. If you, for example, want
 
 ## Appendix: Open an existing LES
 
-As creating your own LES can be time consuming, you can also open an existing LES. This is done through the *Local Energy Solutions* menu as shown in the image below. You cannot edit a LES that was created by someone else. You can however clone the LES by hitting `Edit LES` and going to the `General` tab. Here you have the option to `Save As New Local Energy Solution`. Once you have saved your LES you can proceed with step 3 of the Quick start guide above.
+As creating your own LES can be time consuming, you can also open an existing LES. This is done through the *Local Energy Solutions* menu as shown in the image below. You cannot edit a LES that was created by someone else. You can however clone the LES by hitting `Edit LES` and going to the `General` tab. Here you have the option to `Save As New Local Energy Solution`. Before you can do this, you will need an account for ETMoses. You can create an account by using the `Sign in` button and select `Sign up`. Once you have saved your LES you can proceed with step 3 of the Quick start guide above.
 
 ![Open an existing LES](https://github.com/quintel/etmoses/blob/master/documentation/images/20160418-screenshot-open-existing-LES.png)
