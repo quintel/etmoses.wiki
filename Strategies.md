@@ -8,6 +8,22 @@ ETMoses features a list of strategies which change the behaviour of the technolo
 * Individual base-load: base-load profiles for the electricity consumption of individual households
 * Aggregated base-load: base-load profiles for the electricity consumption of groups of households larger than 30
 
+# Priority of strategies
+
+All “mandatory loads” are calculated first. These are loads which must be satisfied regardless of available network capacity or excess local production; examples include the inflexible parts of base loads (households and buildings), and energy required for an electric vehicle to complete a journey.
+
+Technologies are then processed in this order:
+
+- Flexible parts of large households (those which have more than 30 units, and use EDSN profiles) and buildings are saved/curtailed if there is insufficient network capacity
+- Capping of solar PV
+- Buffering electricity in electric vehicles
+- Buffering in heat pumps
+- Postponing base loads for small numbers of households (less than 30 units) if there is insufficient network capacity
+- Storing energy in P2P batteries
+- Power-to-heat
+- Power-to-gas
+
+# Stategies
 
 ## Storage in batteries prioritising local PV production
 When this strategy is enabled, local excess of solar PV is stored in P2P batteries rather than sent back to the electricity grid. 
