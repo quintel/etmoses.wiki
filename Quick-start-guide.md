@@ -23,7 +23,11 @@ Starting a scenario opens the user interface of the ETM, showing around 300 slid
 Once you are satisfied with the national scenario that you have created in *step 1*, you can create a LES from this scenario. This involves several steps that are described below.
 
 ### Scale the national scenario to the size of your LES
-First up, you have to scale your scenario to the size of your LES. Scaling is done based on the number of residences in your LES compared to the number of residences in the national scenario. You can find the scaling functionality under `Settings -> Scale this scenario`. This opens the interface displayed below.
+First up, you have to scale your scenario to the size of your LES. Scaling is done based on the number of residences in your LES compared to the number of residences in the national scenario. You can find the scaling functionality under `Settings -> Scale this scenario`. 
+
+![Scale a national scenario in the Energy Transition Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160421_screenshot_scaling_interface.png)
+
+This opens the interface displayed below.
 
 ![Scaling interface in the Energy Transition Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160421_screenshot_scaling_interface.png)
 
