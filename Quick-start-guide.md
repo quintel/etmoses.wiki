@@ -9,9 +9,13 @@ How to create a new LES is described in the quick start guide below but can be q
 ## Step 1: Creating the national context
 
 To start, it is important to provide an appropriate (inter-)national context for your local energy solution (LES) using the [Energy Transition Model](http://energytransitionmodel.com) (ETM). This context can be used later to contrast your local scenario with the national situation in which it is embedded.
-You can start a new or existing scenario in the [professional version](http://pro.energytransitionmodel.com) of the ETM as shown in the image below. By setting the sliders in your scenario you can change about every aspect of the energy system. Specific information on how to use the ETM can be found in its own [documentation section](https://github.com/quintel/documentation).
+You can start a new or existing scenario in the [professional version](http://pro.energytransitionmodel.com) of the ETM as shown in the image below.
 
 ![Start a new or existing scenario in the professional version of the ETM](https://github.com/quintel/etmoses/blob/master/documentation/images/20160418-screenshot-start-a-scenario.png)
+
+Starting a scenario opens the user interface of the ETM, showing around 300 sliders or parameters you can set to adjust your scenario. These sliders control about every aspect of the energy system. Specific information on how to use the ETM can be found in its own [documentation section](https://github.com/quintel/documentation).
+
+![Adjusting a scenario in the professional version of the ETM](https://github.com/quintel/etmoses/blob/master/documentation/images/20160601-screenshot-etm.png)
 
 
 ## Step 2: Create your LES
