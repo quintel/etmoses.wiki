@@ -34,7 +34,11 @@ This opens the interface displayed below.
 You can chooses to include or exclude the industry-, agriculture- and energy sector from your LES. If you choose to include a sector, this sector is scaled with the same scaling factor described above. Once you have scaled your scenario, you can continue to edit your local scenario by adding, for example, more electric vehicles and solar panels.
 
 ### Open your scenario in ETMoses
-Once you have finished you local scenario, you can open this scenario In ETMoses and start creating a LES from it. You can open your scenario in ETMoses by selecting `Settings -> Save and open as local energy solution`. This opens the following interface.
+Once you have finished you local scenario, you can open this scenario In ETMoses and start creating a LES from it. You can open your scenario in ETMoses by selecting `Settings -> Save and open as local energy solution`.
+
+![Open a local scenario as a new LES](https://github.com/quintel/etmoses/blob/master/documentation/images/20160601-screenshot-open-LES.png)
+
+This opens the following interface.
 
 ![Create a LES from your local scenario](https://github.com/quintel/etmoses/blob/master/documentation/images/20160418-screenshot-create-LES.png)
 
