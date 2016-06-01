@@ -25,7 +25,7 @@ Once you are satisfied with the national scenario that you have created in *step
 ### Scale the national scenario to the size of your LES
 First up, you have to scale your scenario to the size of your LES. Scaling is done based on the number of residences in your LES compared to the number of residences in the national scenario. You can find the scaling functionality under `Settings -> Scale this scenario`. 
 
-![Scale a national scenario in the Energy Transition Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160601_screenshot_scaling.png)
+![Scale a national scenario in the Energy Transition Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160601-screenshot-scaling.png)
 
 This opens the interface displayed below.
 
