@@ -31,7 +31,7 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
 All other electrical technologies (like lighting, appliances, etc.) are aggregated in baseload profiles for which you can select one the following three:
 
 - Household (i.e. modelled profiles for a single household)
-- Household aggregated (i.e. EDSN profile which can will be used when at least 30 households are connected to an end-point)
+- Household aggregated (i.e. EDSN profile which will be used when at least 30 households are connected to an end-point)
 - Buildings (i.e. EDSN profile for buildings)
 
 The subsections in this part of the Wiki describe the technologies in more detail.
