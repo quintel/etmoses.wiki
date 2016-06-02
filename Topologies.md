@@ -1,15 +1,8 @@
-# Network calculations for testing grounds
-
-ETMoses allows the user to scale down a national ETM scenario to the size of a typical pilot project. This scaled scenario can be imported in the testing ground environment of the ETM. In this section we describe new functionality that let's you
-
-* specify the network topology on local testing ground level
-* choose the capacities of network components
-* attach producing and consuming technologies to the network
-* calculate load/used capacity for the components of the network
+ETMoses allows the user to create a local energy scenario with the ETM. In order to create a LES from this local scenario, it has to be coupled to a network topology. You can choose an existing topology, all of which are listed when you choose the `Show all` option under the `Topologies` menu. The remainder of this page is used to describe how to create a new topology.
 
 ## Specifying the network topology
 
-On the level of a typical testing ground, the network consists of one or several medium-voltage (MV) nets which support several low-voltage (LV) nets (see Figure 1 below for an example of a network topology).
+On the level of a typical LES, the network consists of one or several medium-voltage (MV) nets which support several low-voltage (LV) nets (see Figure 1 below for an example of a network topology).
 
 ![image](https://github.com/quintel/etmoses/blob/master/documentation/images/network.png "Example of a network")
 
