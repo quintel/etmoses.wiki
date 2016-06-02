@@ -1,8 +1,6 @@
-# Profiles used for network calculation
-
 ETMoses relies on the use of time profiles to describe both the load that technologies exert on the network as well as the financial properties of the network over time. Profiles are currently provided with a time resolution of 15 minutes, but the calculation is versatile enough to deal with different time resolutions.
 
-The profiles heavily determine how meaningful the results from ETMoses are. Users can upload and use their own profiles. In addition, Quintel has researched and modeled various profiles that are available to all users. In the sections below, the sources and modeling approach behind these profiles are described. The section below follow the same structure as the list of all available profiles that can be found on the [ETMoses website](http://beta.moses.et-model.com/load_profiles).
+The profiles heavily determine how meaningful the results from ETMoses are. Users can upload and use their own profiles. In addition, Quintel has researched and modeled various profiles that are available to all users. In the sections below, the sources and modelling approach behind these profiles are described. The section below follow the same structure as the list of all available profiles that can be found on the [ETMoses website](http://beta.moses.et-model.com/load_profiles).
 
 ## Load Profiles
 
@@ -99,5 +97,11 @@ In order to describe how much energy is drawn from the boiler, ETMoses contains 
 ## Financial profiles
 
 #### Financial Profiles
+
+No description available.
+
+## Behavior profiles
+
+#### Behavior profiles
 
 No description available.
