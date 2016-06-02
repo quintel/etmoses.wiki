@@ -17,6 +17,6 @@
 - [[Technologies]]
   - [[Buffers]]
   - [[Hybrid heat pumps]]
-  - [[Buurtbatterij]]
+  - [[Community battery]]
   - [[Technical specifications]]
 - [[Frequently asked questions]]
