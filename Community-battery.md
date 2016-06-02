@@ -1,4 +1,4 @@
-# "Buurtbatterij" (community battery)
+# Community battery ("Buurtbatterij")
 
 The community battery is a P2P storage technology which is located somewhere higher up in the network (typically not at the level of residences). Its main functions are:
 
