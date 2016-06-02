@@ -1,6 +1,6 @@
-ETMoses allows the user to create a local energy scenario with the ETM. In order to create a LES from this local scenario, it has to be coupled to a network topology. You can choose an existing topology, all of which are listed when you choose the `Show all` option under the `Topologies` menu. The remainder of this page is used to describe how to create a new topology.
+In order to create a LES from a local energy scenario as created with the ETM, the scenario has to be coupled to a network topology. You can choose an existing topology or create a new one. All existing topologies can be found under the `Show all` option of the `Topologies` menu. The remainder of this page is used to describe how to create a new topology.
 
-## Specifying the network topology
+# Create a new network topology
 
 On the level of a typical LES, the network consists of one or several medium-voltage (MV) nets which support several low-voltage (LV) nets (see Figure 1 below for an example of a network topology).
 
@@ -10,7 +10,7 @@ The high-voltage (HV) net is assumed to lie outside of the testing ground and se
 
 ### The network topology interface
 
-For applications in local testing grounds, the MV- and LV networks are most relevant. The HV network is included in the local testing ground only as a connection for the MV network(s) and cannot be further configured. The topology of the local network can be specified by editing a simple nested textfile (YML format). Within this framework it is possible to define:
+For applications in a LES, the MV- and LV networks are most relevant. The HV network is included in the local testing ground only as a connection for the MV network(s) and cannot be further configured. The topology of the local network can be specified by editing a simple nested textfile (YML format). Within this framework it is possible to define:
 
 * the number of MV networks in the testing ground
 * the number of LV networks connected to the MV networks
