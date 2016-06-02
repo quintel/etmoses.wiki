@@ -133,7 +133,7 @@ In order to describe how much energy is drawn from the boiler, ETMoses contains 
 
 #### Financial Profiles
 
-The financial profiles determine the price of electricity on a 15 minute basis. Various profiles are available by default.
+The financial profiles determine the price of electricity on a 15 minute basis. Various profiles are available by default. These financial profiles can be used in a market model when the `Price curve` option under `Tariff` is selected.
 
 ## Behavior profiles
 
