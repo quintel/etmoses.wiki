@@ -139,4 +139,4 @@ The financial profiles determine the price of electricity on a 15 minute basis. 
 
 #### Behavior profiles
 
-This category contains profiles that determine the behavior of the technology to which it is applied.
+The behavior profiles are binary profiles that can be applied to the hybrid heat pump and specifies when the hybrid heat pumps needs to switch to using gas (i.e. when the profile equals `1`). This is related to the outside temperature; when this temperature drops below 4 degrees, the COP of the electric part of the hybrid heat pump becomes to low. When the profile equals `0`, the the hybrid heat pump can run both on electricity or on gas, depending on the strategies applied and potential congestion of the network.
