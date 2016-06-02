@@ -1,6 +1,41 @@
-ETMoses relies on the use of time profiles to describe both the load that technologies exert on the network as well as the financial properties of the network over time. Profiles are currently provided with a time resolution of 15 minutes, but the calculation is versatile enough to deal with different time resolutions.
+ETMoses relies on the use of time profiles to describe both the load that technologies exert on the network as well as the financial properties of the network over time. Profiles are currently provided with a time resolution of 15 minutes, but the calculation is versatile enough to deal with different time resolutions. The profiles heavily determine the meaningfulness the results from ETMoses. 
 
-The profiles heavily determine how meaningful the results from ETMoses are. Users can upload and use their own profiles. In addition, Quintel has researched and modeled various profiles that are available to all users. In the sections below, the sources and modelling approach behind these profiles are described. The section below follow the same structure as the list of all available profiles that can be found on the [ETMoses website](http://beta.moses.et-model.com/load_profiles).
+# Creating new profiles
+
+Users can upload their own profiles for use in ETMoses; this works for load, financial and behavior profiles. Each type of profile has its own option in the ETMoses profiles menu. Depending on the type various attributes of the new profile have to be entered.
+
+## Load profiles
+
+The following attributes have to be supplied when creating a new load profile:
+- **Key**: a recognizable name for the profile
+- **Name**: optional display name for the profile
+- **Default capacity**: (*use with auction*) the default capacity (in `kW`) for the technology to which this profile will be assigned; this capacity will overwrite the default capacity of the technology itself
+- **Default volume**: (*use with auction*) the default volume (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default volume of the technology itself 
+- **Default demand**: (*use with auction*) the default demand (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default demand of the technology itself
+- **Permissions**: select if profile should only be available to you or can be used by everyone
+- **Included in concurrency**: select if the profile can be included in the concurrency feature (see [[concurrency]] for more details)
+- **Load profile category**: select in which the newly created profile should be listed
+- **Curve**: the actual load profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
+- **Permitted technologies**: select to which technologies the new profile can be assigned by the user
+
+## Financial profiles
+
+A new financial profile requires three attributes:
+- **Key**: a recognizable name for the profile
+- **Name**: optional display name for the profile
+- **Curve**: the actual load profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
+
+## Behavior profile 
+
+A new behavior profile requires three attributes:
+- **Key**: a recognizable name for the profile
+- **Name**: optional display name for the profile
+- **Curve**: the actual load profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
+
+
+# Default profiles
+
+Quintel has researched and modeled various profiles that are available to all users. In the sections below, the sources and modelling approach behind these profiles are described. The section below follow the same structure as the list of all available profiles that can be found on the [ETMoses website](http://beta.moses.et-model.com/load_profiles).
 
 ## Load Profiles
 
@@ -81,11 +116,11 @@ The solar PV load profiles have been downloaded from the [SoDa website](http://w
 
 #### Deprecated
 
-No description available.
+This category contains older profiles that are needed for previously created LESs.
 
 #### Miscellaneous
 
-No description available.
+Contains profiles that do not fall in any of the other categories.
 
 #### Power-to-heat
 
@@ -98,10 +133,10 @@ In order to describe how much energy is drawn from the boiler, ETMoses contains 
 
 #### Financial Profiles
 
-No description available.
+The financial profiles determine the price of electricity on a 15 minute basis. Various profiles are available by default.
 
 ## Behavior profiles
 
 #### Behavior profiles
 
-No description available.
+This category contains profiles that determine the behavior of the technology to which it is applied.
