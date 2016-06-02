@@ -1,4 +1,4 @@
-In order to create a LES from a local energy scenario as created with the ETM, the scenario has to be coupled to a network topology. You can choose an existing topology or create a new one. All existing topologies can be found under the `Show all` option of the `Topologies` menu. The remainder of this page is used to describe how to create a new topology.
+In order to create a LES from a local energy scenario as created with the ETM, the scenario has to be coupled to a network topology. You can choose an existing topology or create a new one. All existing topologies can be found under the `Show all` option of the `Topologies` menu. The remainder of this page is used to describe how to create a new topology. At the end of this page it is described how you can review the parameters of the topology if you have chosen to use an existing one.
 
 # Create a new network topology
 
@@ -130,3 +130,7 @@ Examples of stakeholders are listed below. The names of the stakeholders have to
 * aggregator (usually not associated with a network component)
 * government (usually not associated with a network component)
 
+
+# Review the network topology parameters
+
+This is especially relevant when you create a LES with an existing topology. You can review and modify the properties of the topology by going to the `Topology` tab under the `Edit LES` button. The syntax described above can be applied here as well.
