@@ -18,3 +18,4 @@
   - [[Hybrid heat pumps]]
   - [[Buurtbatterij]]
   - [[Technical specifications]]
+- [[Frequently asked questions]]
