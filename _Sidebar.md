@@ -13,6 +13,7 @@
   - [[Gas connections]]
   - [[Strategies]]
   - [[Terminology]]
+  - [[Results]]
 - [[Technologies]]
   - [[Buffers]]
   - [[Hybrid heat pumps]]
