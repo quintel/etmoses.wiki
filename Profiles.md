@@ -140,21 +140,3 @@ The financial profiles determine the price of electricity on a 15 minute basis. 
 #### Behavior profiles
 
 The behavior profiles are binary profiles that can be applied to the hybrid heat pump and specifies when the hybrid heat pumps needs to switch to using gas (i.e. when the profile equals `1`). This is related to the outside temperature; when this temperature drops below 4 degrees, the COP of the electric part of the hybrid heat pump becomes to low. When the profile equals `0`, the the hybrid heat pump can run both on electricity or on gas, depending on the strategies applied and potential congestion of the network.
-
-## Load profiles
-
-Load profiles are used to describe the base-load of households and the behavior of technologies which are modelled explicitly in the testing ground (and are therefore not included in the base-load). These technologies are:
-
-* Solar panels
-* Heat pumps
-* Electric vehicles
-
-The load profiles for these technologies can be [inspected and downloaded online](http://ivy.et-engine.com/load_profiles). 
-These profiles typically contain hourly values for the whole year. If no load profile has been specified, the capacity of a technology will be used to initialize the load.
-
-To associate a load profile with a technology in the technology matrix, three requirements need to be met
-
-* A **capacity** has to be defined. To scale the amplitude of the load profiles, the capacity of the technology in kW is used. Note that for producing technologies (e.g., solar panels) the capacity needs to be provided as a negative number.
-* The **key** of the load profile needs to be given. The key is defined when a load profile is first uploaded and is a unique identifier. You can find the key on the info page of a load profile [(see for example the solar profile for Amsterdam)](http://ivy.et-engine.com/load_profiles/225): 
-![image](https://github.com/quintel/etmoses/blob/master/documentation/images/load_profile_key.png)
-* The **type** of the technology should correspond with the allowed technologies for the selected load profile. This is to prevent errors and to allow for the automatic association of profiles with technologies.
