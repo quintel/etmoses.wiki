@@ -50,3 +50,25 @@ The interface for the testing ground scenario is identical to the [standard ETM 
 * The section on network costs (it is replaced by the more detailed calculations on testing ground level)
 * The section on fuel chain emissions is omitted
 
+## Connecting technologies to the network
+
+After the characteristics of the network have been specified, you can connect the various technologies in the testing ground to the network by editing the **technology matrix**. This matrix lists all technologies in rows and their technical properties and connections to the network in columns:
+
+|technology|connection|capacity [kW]|demand [kWh]|investment [EUR]|load profile|type|...|
+|---|---|---|---|---|---|---|---|---|
+|heat pump 1| Low Voltage #1  |2.5| |1500| heat_pump_profile_1  | households_space_heater_heatpump_air_water_electricity | |
+|base load 1| Low Voltage #2  | |2500.0 |3000|   |base_load| |
+|solar panel 1| Low Voltage #2 | -1.5| |2500| solar_pv_profile_2  |households_solar_pv_solar_radiation | |
+|...   |   |   |   |  | |
+
+The columns of the technology matrix have the following meaning:
+
+* technology: the name of a technology (or base-load) as it will appear on screen
+* connection: the end-point of the network that the technology or base-load is connected to
+* capacity: the capacity of the technology. This is used to scale the **load profiles for technologies**. NOTE: for producing technologies, the capacity must be negative
+* demand: the yearly demand of the household. This is used to scale the **base-load profiles**
+* investment: the investment costs in euros
+* load profile: the 'key' of the load (or base-load) profile. Every profile is uniquely identified by its key which can be specified when creating the profile (see below)
+* type: the technology in the ETM that a technology corresponds with. This is used to automatically assign the correct load profile from the load-profile library (see below). The base-load profiles use the special key 'base_load'
+
+Note that the technical properties of the technologies are given by the ETM. Admin users can change technical properties but this may result in local scenario's that cannot be translated back to the national ETM.
