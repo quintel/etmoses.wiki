@@ -30,7 +30,7 @@ This opens the interface displayed below.
 
 ![Scaling interface in the Energy Transition Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160421_screenshot_scaling_interface.png)
 
-You can chooses to include or exclude the industry-, agriculture- and energy sector from your LES. If you choose to include a sector, this sector is scaled with the same scaling factor described above. Once you have scaled your scenario, you can continue to edit your local scenario by adding, for example, more electric vehicles and solar panels. More information about the scaling of your scenario can be found in the page[[Local Energy Solutions]]. 
+You can chooses to include or exclude the industry-, agriculture- and energy sector from your LES. If you choose to include a sector, this sector is scaled with the same scaling factor described above. Once you have scaled your scenario, you can continue to edit your local scenario by adding, for example, more electric vehicles and solar panels. More information about the scaling of your scenario can be found in the page [[Local Energy Solutions]]. 
 
 ### Open your scenario in ETMoses
 Once you have finished you local scenario, you can open this scenario In ETMoses and start creating a LES from it. You can open your scenario in ETMoses by selecting `Settings -> Save and open as local energy solution`. This transfers all relevant technologies from your scenario to your LES. Not all technologies are modelled explicitly in ETMoses. For details on which technologies are included, see [[Technologies]].
