@@ -60,7 +60,7 @@ More information on how to create a LES can be found on the [[Local Energy Solut
 
 There is much to see once you have opened your LES. This quick start guide only describes the highlights; you can find more details on the other pages of this Wiki. You are encouraged to explore the possibilities of ETMoses by changing technologies and parameters; you can always revert the changes you made.
 
-### Calculate the load on the network
+### Calculated  load on the network
 By default ETMoses shows you the load on the electricity network. It might take a while before the chart is loaded as ETMoses calculates the sum of the loads of all technologies for the entire year with a time resolution of 15 minutes.
 
 The load calculation interface (see image below) shows you what the load on each of the components of your network is for each time step in the calculation (usually every 15 minutes). Components that exceed their capacity show up in red. You can click on the network nodes and inspect the load on the nodes. You can select an annual view or a specific week at the bottom of the chart.
@@ -73,7 +73,7 @@ By clicking on the `Gas load` tab, you can view the load on the gas network as w
 The final tab shows the business case for the different stakeholders in the LES based on the market model defined in step 2. There is also the possibility to compare the chosen market model with another one to see the differences.
 
 ### Strategies
-You can try to negotiate the fact that some end-points exceed their capacity by applying several pre-defined strategies. These strategies can be selected under the `Customise technology behaviour` button. More details on these strategies can be found in the [[Strategies]] section of this wiki.
+You can try to negotiate the fact that some end-points exceed their capacity by applying several pre-defined strategies. These strategies can be selected under the `Customise technology behaviour` button. More details on these strategies can be found in the [[Strategies]] section of this Wiki.
 
 ### Editing your LES
 You can always edit the technologies, profiles, topology and market model by hitting the `Edit LES` button.
