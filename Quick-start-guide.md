@@ -60,7 +60,7 @@ More information on how to create a LES can be found on the [[Local Energy Solut
 
 There is much to see once you have opened your LES. This quick start guide only describes the highlights; you can find more details on the other pages of this Wiki. You are encouraged to explore the possibilities of ETMoses by changing technologies and parameters; you can always revert the changes you made.
 
-### Calculate (gas) load on the network
+### Calculate the load on the network
 By default ETMoses shows you the load on the electricity network. It might take a while before the chart is loaded as ETMoses calculates the sum of the loads of all technologies for the entire year with a time resolution of 15 minutes.
 
 The load calculation interface (see image below) shows you what the load on each of the components of your network is for each time step in the calculation (usually every 15 minutes). Components that exceed their capacity show up in red. You can click on the network nodes and inspect the load on the nodes. You can select an annual view or a specific week at the bottom of the chart.
