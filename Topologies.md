@@ -15,8 +15,9 @@ For applications in a LES, the MV and LV network(s) are most relevant. The HV ne
 * the number of MV networks in the testing ground
 * the number of LV networks connected to the MV networks
 * The number of direct connections to the MV net (for wind-turbines or larger CHP)
+...
 
-For details on the syntax of the topology file please consult the [topology syntax page](https://github.com/quintel/documentation/blob/master/general/topology_syntax.md).
+For details on the syntax of the topology file and all the attributes of the network components please consult the [topology syntax page](https://github.com/quintel/documentation/blob/master/general/topology_syntax.md).
 
 An example of a simple network in YML format is given below:
 
