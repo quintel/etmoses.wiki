@@ -10,11 +10,11 @@ The high-voltage (HV) net is assumed to lie outside of the testing ground and se
 
 ### The network topology interface
 
-For applications in a LES, the MV- and LV networks are most relevant. The HV network is included in the local testing ground only as a connection for the MV network(s) and cannot be further configured. The topology of the local network can be specified by editing a simple nested textfile (YML format). Within this framework it is possible to define:
+For applications in a LES, the MV- and LV-network(s) are most relevant. The HV-network is included in the local testing ground only as a connection for the MV-network(s) and cannot be further configured. The topology of the local network can be specified by editing a simple nested textfile (YML format). Within this framework it is possible to define:
 
-* the number of MV networks in the testing ground
-* the number of LV networks connected to the MV networks
-* The number of direct connections to the MV net (for wind-turbines or larger CHP)
+* the number of MV-networks in the testing ground
+* the number of LV-networks connected to the MV-networks
+* The number of direct connections to the MV-net (for wind-turbines or larger CHP)
 
 For details on the syntax of the topology file please consult the [topology syntax page](https://github.com/quintel/documentation/blob/master/general/topology_syntax.md).
 
