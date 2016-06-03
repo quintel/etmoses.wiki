@@ -23,14 +23,14 @@ The following attributes have to be supplied when creating a new load profile:
 A new financial profile requires three attributes:
 - **Key**: a recognizable name for the profile
 - **Name**: optional display name for the profile
-- **Curve**: the actual load profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
+- **Curve**: the actual financial profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
 
 ## Behavior profile 
 
 A new behavior profile requires three attributes:
 - **Key**: a recognizable name for the profile
 - **Name**: optional display name for the profile
-- **Curve**: the actual load profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
+- **Curve**: the actual behavior profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
 
 
 # Default profiles
