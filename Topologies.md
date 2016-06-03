@@ -2,7 +2,7 @@ In order to create a LES from a local energy scenario as created with the ETM, t
 
 # Create a new network topology
 
-On the level of a typical LES, the network consists of one or several medium-voltage (MV) nets which support several low-voltage (LV) nets (see Figure 1 below for an example of a network topology).
+On the level of a typical LES, the network consists of one or several medium-voltage (MV) networks which support several low-voltage (LV) networks (see Figure 1 below for an example of a network topology).
 
 ![image](https://github.com/quintel/etmoses/blob/master/documentation/images/network.png "Example of a network")
 
