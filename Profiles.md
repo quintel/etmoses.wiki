@@ -14,7 +14,7 @@ The following attributes have to be supplied when creating a new load profile:
 - **Default demand**: (*use with auction*) the default demand (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default demand of the technology itself
 - **Permissions**: select if profile should only be available to you or can be used by everyone
 - **Included in concurrency**: select if the profile can be included in the concurrency feature (see [[concurrency]] for more details)
-- **Load profile category**: select in which the newly created profile should be listed
+- **Load profile category**: select in which category the newly created profile should be listed
 - **Curve**: the actual load profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
 - **Permitted technologies**: select to which technologies the new profile can be assigned by the user
 
