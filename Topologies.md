@@ -42,7 +42,7 @@ The above YML file can be translated into a visual network as seen below:
 
 ## Specifying properties of network components
 
-The capacities (and possibly other properties) of transformers between MV  and LV networks can be specified by changing their attributes in the network YML:
+The capacities (and other properties) of transformers between MV  and LV networks can be specified by changing their attributes in the network YML:
 
 ```
 ---
