@@ -9,9 +9,9 @@ Users can upload their own profiles for use in ETMoses; this works for load, fin
 The following attributes have to be supplied when creating a new load profile:
 - **Key**: a recognizable name for the profile
 - **Name**: optional display name for the profile
-- **Default capacity**: (*use with auction*) the default capacity (in `kW`) for the technology to which this profile will be assigned; this capacity will overwrite the default capacity of the technology itself
-- **Default volume**: (*use with auction*) the default volume (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default volume of the technology itself 
-- **Default demand**: (*use with auction*) the default demand (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default demand of the technology itself
+- **Default capacity**: (*use with caution*) the default capacity (in `kW`) for the technology to which this profile will be assigned; this capacity will overwrite the default capacity of the technology itself
+- **Default volume**: (*use with caution*) the default volume (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default volume of the technology itself 
+- **Default demand**: (*use with caution*) the default demand (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default demand of the technology itself
 - **Permissions**: select if profile should only be available to you or can be used by everyone
 - **Included in concurrency**: select if the profile can be included in the concurrency feature (see [[concurrency]] for more details)
 - **Load profile category**: select in which category the newly created profile should be listed
