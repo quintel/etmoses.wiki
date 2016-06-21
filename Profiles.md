@@ -1,5 +1,17 @@
 ETMoses relies on the use of time profiles to describe both the load that technologies exert on the network as well as the financial properties of the network over time. Profiles are currently provided with a time resolution of 15 minutes, but the calculation is versatile enough to deal with different time resolutions. The profiles heavily determine the meaningfulness the results from ETMoses. 
 
+## Financial profiles
+
+#### Financial Profiles
+
+The financial profiles determine the price of electricity on a 15 minute basis. Various profiles are available by default. These financial profiles can be used in a market model when the `Price curve` option under `Tariff` is selected.
+
+## Behavior profiles
+
+#### Behavior profiles
+
+The behavior profiles are binary profiles that can be applied to the hybrid heat pump and specifies when the hybrid heat pumps needs to switch to using gas (i.e. when the profile equals `1`). This is related to the outside temperature; when this temperature drops below 4 degrees, the COP of the electric part of the hybrid heat pump becomes to low. When the profile equals `0`, the the hybrid heat pump can run both on electricity or on gas, depending on the strategies applied and potential congestion of the network.
+
 # Creating new profiles
 
 Users can upload their own profiles for use in ETMoses; this works for load, financial and behavior profiles. Each type of profile has its own option in the ETMoses profiles menu. Depending on the type various attributes of the new profile have to be entered.
