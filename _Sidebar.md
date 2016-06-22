@@ -23,6 +23,5 @@
   - [[Buffers]]
   - [[Heat pumps]]
   - [[Batteries]]
-  - [[Technical specifications]]
 - [[Results]]
 - [[Frequently asked questions]]
