@@ -25,7 +25,5 @@
   - [[Electric vehicles]]
   - [[Power to gas]]
   - [[Solar panels]]
-
-
 - [[Results]]
 - [[Frequently asked questions]]
