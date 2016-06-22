@@ -9,7 +9,7 @@
   - [[Market Models]]
   - [[Terminology]]
 - [[Modelling approach]]
-  - [[Infrastructures]]
+  - [[Networks]]
     - [[Electricity network]]
     - [[Gas connections]]
     - [[Heat network]]
