@@ -19,7 +19,7 @@
   - [[Batteries]]
   - [[Buffers]]
     - [[Heat pumps]]
-    - [[Heating technologies]]
+    - [[Other heating technologies]]
     - [[Power to heat]]
   - [[Base loads]]
   - [[Electric vehicles]]
