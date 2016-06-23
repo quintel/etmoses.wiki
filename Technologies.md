@@ -5,7 +5,11 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
   - Heat pump for hot water (air)
   - Heat pump for hot water (ground)
   - Heat pump for space heating (air)
-  - Heat pump for space heating (ground)  
+  - Heat pump for space heating (ground)
+  - Households space heater electricity
+  - Households water heater electricity
+  - Households space heater district heating
+  - Households water heater district heating 
   - Neighbourhood battery
   - Residential PV
   - Other
