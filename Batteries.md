@@ -1,13 +1,15 @@
-# P2P battery
+ETMoses contains two types of batteries: a home battery and a neighbourhood battery. 
+
+# Home battery
 
 Experts from Alliander stated that a battery system with a storage volume of around 10 kWh are currently the norm. We have based the battery in the ETM and ETMoses on a commercial-off the-shelf system is provided supplied by [Wholesale Solar](http://www.wholesalesolar.com/backup/4400-watt-home-battery-backup-system.html), which has a storage volume of 9.6 kWh at a cost of around EUR 6000.-. This system includes all necessary accessories and is basically plug-and-play.
 
 All other specifications can be found in the [P2P node source analysis](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_flexibility_p2p_electricity.converter.xlsx) on ETDataset-public.
 
 
-# Community battery ("Buurtbatterij")
+# Neighbourhood battery ("Buurtbatterij")
 
-The community battery is a P2P storage technology which is located somewhere higher up in the network (typically not at the level of residences). Its main functions are:
+The neighbourhood battery is a P2P storage technology which is located somewhere higher up in the network (typically not at the level of residences). Its main functions are:
 
 * Balancing supply and demand by storing electricity in times of excess production and discharging in times of demand
 * Preventing congestion of the transformer(s) and cable(s) of which it is a descendant node
