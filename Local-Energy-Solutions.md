@@ -54,12 +54,7 @@ The interface for the testing ground scenario is identical to the [standard ETM 
 
 After the characteristics of the network have been specified, you can connect the various technologies in the testing ground to the network by editing the **technology matrix**. This matrix lists all technologies in rows and their technical properties and connections to the network in columns:
 
-|technology|connection|capacity [kW]|demand [kWh]|investment [EUR]|load profile|type|...|
-|---|---|---|---|---|---|---|---|---|
-|heat pump 1| Low Voltage #1  |2.5| |1500| heat_pump_profile_1  | households_space_heater_heatpump_air_water_electricity | |
-|base load 1| Low Voltage #2  | |2500.0 |3000|   |base_load| |
-|solar panel 1| Low Voltage #2 | -1.5| |2500| solar_pv_profile_2  |households_solar_pv_solar_radiation | |
-|...   |   |   |   |  | |
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160624-technology-matrix.png)
 
 The columns of the technology matrix have the following meaning:
 
