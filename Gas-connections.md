@@ -1,3 +1,73 @@
+After discussions with @JeroenvdLogt @antw @jorisberkhout @dennisschoenmakers and others, the following pictures has emerged.
+
+## Questions we want to answer
+
+The following questions are likely to be relevant in the discussions about gas-infrastructure:
+
+* Building a new neighbourhood: should we invest in gas infrastructure?
+* For existing neighbourhoods: should we refurbish existing infrastructure?
+* How big are the investments in the electricity network that we can prevent if we keep the current gas network operational? And what would that cost?
+* What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
+* How big is the storage volume for different levels of the gas network?
+* What losses are associated with feeding in locally produced gas?
+
+## Levels rather than topology
+
+The gas-network is very much circular/meshed (vermaasd): 
+![et-moses__voorbereiding_sparringsessie_ontwikkeling_gasinfra_-_chael_kruip_quintel_com_-_quintel_intelligence_mail](https://cloud.githubusercontent.com/assets/1303760/13667067/0bfba1b0-e6b5-11e5-8f8d-08b131a2ba1f.png)
+
+Many routes can be taken from one point in the network to another. This suggests the following simplification: we describe the gas network primarily by its different pressure-levels. Consumers/producers can be connected at different levels.
+
+## Calculator: flow trough levels
+
+In order to calculate the potential for storing gas and the losses associated with feeding-in of locally produced gas, the following attributes have to be known for each pressure level:
+
+* storage volume [kWh or, equivalently, m^3]
+* capacity for extraction (consumption) [kW]
+* capacity for feed-in [kW]
+* losses for for feed-in [kW] due to need for compression
+
+In order to calculate effects of asset management choices, the following attributes may be relevant:
+
+* investment cost of relevant types of pipes [EUR/m]
+* removal cost of relevant types of pipes [EUR/m]
+* refurbishing cost of relevant types of pipes [EUR/m]
+* cost of GOS [EUR/kW]
+* variable O&M cost for GOS [EUR/kWh]
+* cost of DSR [EUR/kW]
+* variable O&M cost for DSR [EUR/kWh]
+* cost of "Overslag station" [EUR/kW]
+* variable O&M cost for "Overslag station" [EUR/kWh]
+* lifetimes for all relevant components
+
+Contrary to the load calculation for electricity, there is no flexible network topology but rather a static 'stack' of buffers which communicate with each other. The gas topology can be visualised as follows:
+![20141209_topology_interface_v1_key](https://cloud.githubusercontent.com/assets/1303760/13924571/2a481620-ef85-11e5-855d-befa7bd10f65.png)
+The levels, and the connectors have the same structure and functionality at all levels. The attributes included in the above image are variable and are directly determined by the choices the user makes in the [asset page](https://github.com/quintel/etmoses/issues/850#issuecomment-196768311).
+
+Technologies will in general be connected to the lowest level but can also be connected higher up:
+![20141209_topology_interface_v1_key](https://cloud.githubusercontent.com/assets/1303760/13924779/e0f6dee2-ef85-11e5-9e40-bdd23ebcd72b.png)
+
+## Relation between energy pressure and volume
+
+For each level, the pressure can be derived from the energy and the volume by using:
+```
+pressure = constant * energy / volume.
+```
+
+Where the `constant` equals 36 [bar * m^3 / kWh].
+
+## Calculation steps
+
+The calculation steps will likely be something like (for each time-step):
+
+1. start at lowest gas level and add/subtract all load of connected technologies.
+2. update pressure level by adding the effective amount of gas (kWh) to the current amount of gas and using the above formula. 
+3. check if the pressure level is outside of the range which the level can accommodate.
+  * IF the pressure is higher than the upper limit of the range, export gas to the higher level by compressing it (with a given efficiency)
+  * IF the pressure is lower than the lower limit, import from the higher level by decompressing it (with a given efficiency)
+4. keep track of the sign of the flow (did this level push gas up, or did it pull gas down?), the size of the flow and the losses
+5. go to the next level
+
 # Average cost of gas connections for households
 
 _For purposes of doing social cost analysis of energy systems with both gas- and electric infrastructure it is necessary to know
