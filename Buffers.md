@@ -13,7 +13,7 @@ The buffers are characterized by the following specifications:
 
 \* attributes that the user should be able to adjust, defaults are shown.  
 
-* **Size**: the physical size of the tank in liters. The water never leaves the buffer, only heat is extracted from it by a heat exchange unit (not modelled).
+* **Size**: The physical size of the tank in liters. The water never leaves the buffer, only heat is extracted from it by a heat exchange unit (not modelled).
 * **T_min**: The minimum temperature provides the lower limit for the energy content. If the buffer is at this temperature, no more energy can be extracted.
 * **T_max**: The maximum temperature determines how much energy can be stored in the buffer once the size is fixed. The energy content is given by (T_max - T_min) * size * 0.0011626 where the last number is the specific heat of water ([see Wikipedia](https://en.wikipedia.org/wiki/Heat_capacity)).
 * **T_low**: The temperature below which the technologies that feed the buffer switch on. This is needed because otherwise those technologies would react every time a small amount of heat is extracted from the buffer which is not realistic.
