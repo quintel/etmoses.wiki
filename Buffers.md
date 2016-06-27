@@ -16,15 +16,15 @@ The buffers are characterized by the following specifications:
 * **Size**: the physical size of the tank in liters. The water never leaves the buffer, only heat is extracted from it by a heat exchange unit (not modelled).
 * **T_min**: The minimum temperature provides the lower limit for the energy content. If the buffer is at this temperature, no more energy can be extracted.
 * **T_max**: The maximum temperature determines how much energy can be stored in the buffer once the size is fixed. The energy content is given by (T_max - T_min) * size * 0.0011626 where the last number is the specific heat of water ([see Wikipedia](https://en.wikipedia.org/wiki/Heat_capacity)).
-* **T_low**: the temperature below which the technologies that feed the buffer switch on. This is needed because otherwise those technologies would react every time a small amount of heat is extracted from the buffer which is not realistic.
-* **T_high**: the temperature above which the technologies that feed the buffer switch off. This is needed because otherwise those technologies could heat to a higher temperature than is actually needed.
+* **T_low**: The temperature below which the technologies that feed the buffer switch on. This is needed because otherwise those technologies would react every time a small amount of heat is extracted from the buffer which is not realistic.
+* **T_high**: The temperature above which the technologies that feed the buffer switch off. This is needed because otherwise those technologies could heat to a higher temperature than is actually needed.
 
-Besides these variables we need thre more to describe the state of the water that flows through the heat exchanger and extracts heat from the buffer
+Besides these variables we need three more to describe the state of the water that flows through the heat exchanger and extracts heat from the buffer.
 
-* **E_ex**t: the extracted heat from the buffer
-* **T_ext_average**: the **average** heat of the extracted water 
-* **V_ext**: the volume of water that passes through the heat exchanger
-* **V_cons**: the volume of water consumed by the demanding entity (this does not have to be the same as V_ext because in the case of mixing, the extracted volume is later mixed with cold water to make the V_cons)
+* **E_ex**t: The extracted heat from the buffer.
+* **T_ext_average**: the **average** heat of the extracted water.
+* **V_ext**: The volume of water that passes through the heat exchanger.
+* **V_cons**: The volume of water consumed by the demanding entity (this does not have to be the same as V_ext because in the case of mixing, the extracted volume is later mixed with cold water to make the V_cons).
 
 ## Profiles for buffers (space heating and hot water)
 
@@ -105,7 +105,7 @@ T_f = T_min + (T_i - T_min) * Exp[ - (V_ext / V_b)],			(II)
 ```
 where 
 
-* T_min is the minimum temperature again
+* T_min is the minimum temperature again.
 
 To find the volume of water that is needs to be heated (V_d), we can use Equation (I):
 
@@ -116,7 +116,7 @@ V_d = E_d / (T_d * C0),											(III)
 where
 
 * E_d is the heat demand in kWh
-* T_d is the temperature of the heat demand (degrees Celsius)
+* T_d is the temperature of the heat demand (degrees Celsius).
 
 ### Other relations
 
