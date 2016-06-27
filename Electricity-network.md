@@ -12,7 +12,7 @@ You can define the exact layout of the electricity network in your LES with a so
 
 Each electrical technology in ETMoses is described by a load profile. These load profiles describe the load exerted on the end-point of the electricity network to which the technology is connected for each time step (usually 15 minutes). ETMoses than simply add the loads for all connected technologies at each time step. The total load on the end-point is then compared to the capacity of that end-point. Should the total load exceed the capacity the endpoint (a.k.a. node) will light up red. It is also possible to toggle the capacity switch, which will show the capacity of the node in the load diagram as a red line. Both features are shown in the figure below.
 
-![](https://github.com/quintel/etmoses/tree/master/documentation/images)
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160627-screenshot-network-capacity.png)
 
 ### Mitigate network congestion
 
