@@ -2,6 +2,8 @@ As the technologies in the energy system change, so will the financial relations
 
 ![Simple market model as defined in ETMoses](https://github.com/quintel/etmoses/blob/master/documentation/images/20160420-screenshot-market-model.png)
 
+# Attributes
+
 Each relation in a market model has five attributes which are described in detail below.
 
 1. **Payer**: the stakeholder that has to pay for the measure
@@ -17,7 +19,7 @@ Each relation in a market model has five attributes which are described in detai
 You can add as much relations or rules to a market model as you would like. The results are displayed in the main page of your LES (the businesscase) and are recalculated every time you change your LES.
 
 
-## Measures
+# Measures
 
 1. **Gas kWh consumed**: assign a price to the gas consumption
 2. **Gas kWh produced**: assign a price to the gas production
@@ -32,7 +34,7 @@ You can add as much relations or rules to a market model as you would like. The 
 11. **kWh of electricity produced**: assign a price to the electricity production
 
 
-## Tariffs
+# Tariffs
 
 It is possible to select one of three tariffs for each relation in the market model. These three tariffs are:
 
