@@ -11,7 +11,7 @@
 - [[Modelling approach]]
   - [[Networks]]
     - [[Electricity network]]
-    - [[Gas connections]]
+    - [[Gas network]]
     - [[Heat network]]
   - [[Concurrency]]
   - [[Strategies]]
