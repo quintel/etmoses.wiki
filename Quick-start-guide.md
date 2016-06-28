@@ -2,10 +2,7 @@ A [[Local Energy Solutions]] (LES) is a locally defined energy system for which 
 
 This quick start guide describes how to create and explore a LES. Since creating a new LES can be quite time consuming, you can also choose to open an existing LES, which will allow you to explore the full potential of ETMoses. The appendix to this quick start guide describes how to open an existing LES. 
 
-
-# Quick start guide
-
-## Step 1: Creating the national context
+# Step 1: Creating the national context
 
 To start, it is important to provide an appropriate (inter-)national context for your local energy solution (LES) using the [Energy Transition Model](http://energytransitionmodel.com) (ETM). This context can be used later to contrast your local scenario with the national situation in which it is embedded.
 You can start a new or existing scenario in the [professional version](http://pro.energytransitionmodel.com) of the ETM as shown in the image below.
