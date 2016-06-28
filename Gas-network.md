@@ -1,6 +1,6 @@
 After discussions with @JeroenvdLogt @antw @jorisberkhout @dennisschoenmakers and others, the following pictures has emerged.
 
-## Questions we want to answer
+# Questions we want to answer
 
 The following questions are likely to be relevant in the discussions about gas-infrastructure:
 
@@ -11,14 +11,14 @@ The following questions are likely to be relevant in the discussions about gas-i
 * How big is the storage volume for different levels of the gas network?
 * What losses are associated with feeding in locally produced gas?
 
-## Levels rather than topology
+# Levels rather than topology
 
 The gas-network is very much circular/meshed (vermaasd): 
 ![et-moses__voorbereiding_sparringsessie_ontwikkeling_gasinfra_-_chael_kruip_quintel_com_-_quintel_intelligence_mail](https://cloud.githubusercontent.com/assets/1303760/13667067/0bfba1b0-e6b5-11e5-8f8d-08b131a2ba1f.png)
 
 Many routes can be taken from one point in the network to another. This suggests the following simplification: we describe the gas network primarily by its different pressure-levels. Consumers/producers can be connected at different levels.
 
-## Calculator: flow trough levels
+# Calculator: flow trough levels
 
 In order to calculate the potential for storing gas and the losses associated with feeding-in of locally produced gas, the following attributes have to be known for each pressure level:
 
