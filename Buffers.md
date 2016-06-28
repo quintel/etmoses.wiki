@@ -1,6 +1,3 @@
-# Buffers
-
-
 Each household generally has **two** buffers that contain heat: one for space heating and one for domestic hot water consumption. 
 The buffers are linked to a demand/use profile which describes how much energy is requested by the household in every time step. This heat can be fulfilled by the buffer and/or other heating technologies. One or more technologies can be attached to a buffer to 'charge' it. The instantaneous temperature of the buffer can vary between T_min and T_max and is called "T_buffer".
 
@@ -26,20 +23,20 @@ Besides these variables we need three more to describe the state of the water th
 * **V_ext**: The volume of water that passes through the heat exchanger.
 * **V_cons**: The volume of water consumed by the demanding entity (this does not have to be the same as V_ext because in the case of mixing, the extracted volume is later mixed with cold water to make the V_cons).
 
-## Profiles for buffers (space heating and hot water)
+# Profiles for buffers (space heating and hot water)
 
 Buffers must be associated with profiles which describe the demand. Profiles describing space heating demand and hot water demand are characterized by 35040 values which are normalized such that the suface area under their 'curve' is 1/4. If the curves are later 'scaled' with the yearly demand for heat (in kWh), the resulting curve represents the instantaneous heat demand in kW for each 15 minute interval of the year.
 
 Profiles also are characterised by a temperature (T_demand): that of the water thats is required to fulfill the demand. This temperature is fixed throughout the year. Currently we will fix these temperatures to 50 degrees for hot water and 40 degrees for space heating. Later, they can become flexible. 
 
-## Technologies 
+# Technologies 
 
 There are various technologies which can fill the buffer **or** heat the water to higher temperatures **after** it leaves the buffer. This is often needed as the buffer may cool down because heat is extracted from it and T_buffer falls below T_low.
 Technologies are also characterised by an output temperature which determines their fitness for either the purpose of either filling the buffer or 'boosting' the water to higher temperatures between the buffer and its use (e.g., shower, tap)
 
 The following is a first attempt at classification of heating technologies.
 
-### Space heating
+## Space heating
 
 The buffer for space heating is heated by buffering technologies to 40 degrees.
 
@@ -55,7 +52,7 @@ The buffer for space heating is heated by buffering technologies to 40 degrees.
 
 The output temparatures of the above technologies are not well researched and therefore uncertain! The important part is if they are higher than T_high, they only have to be treated 'energetically' (i.e., without keeping track of their temperature, see below in the "Rules" section).
 
-### Hot water
+## Hot water
 
 The buffer for hot water is heated by buffering technologies to 50 degrees.
 
@@ -73,7 +70,7 @@ The buffer for hot water is heated by buffering technologies to 50 degrees.
 
 The output temparatures of the above technologies are not well researched and therefore uncertain!
 
-## Rules
+# Rules
 
 The following rules for behaviour of the technologies that work together to satisfy a demand hold:
 
@@ -82,9 +79,9 @@ The following rules for behaviour of the technologies that work together to sati
 * Technologies that fill up the buffer only start producing if T_buffer < T_low. 
 * Technologies that fill up the buffer stop producing if T_buffer > T_high. 
 
-## Mathematical relations
+# Mathematical relations
 
-### Relations between volume, temperature and energy
+## Relations between volume, temperature and energy
 
 The main relation between the energy (kWh) of a volume (liters) of water and its temperature (degrees Celsius) is:
 
@@ -118,7 +115,7 @@ where
 * E_d is the heat demand in kWh
 * T_d is the temperature of the heat demand (degrees Celsius).
 
-### Other relations
+## Other relations
 
 The 'capacity' of the demand (in kW) is given numerically by the demand profile but the 'capacity' of the heat extracted by the water passing through the heat exchanger, C_d, can be expressed in physical variables as:
 
@@ -134,10 +131,10 @@ C_hp = C0 * deltaT * (dV_hp / dt),								(V)
 ```
 where deltaT the temperature 'jump' made by the heat pump. This is the increase in temperature that the heat pump realises for the volume of water it heats.
 
-## Regimes
+# Regimes
 There are four 'regimes' for the buffer that should be treated separately and in a specific order:
 
-### The 'mixing' regime
+## The 'mixing' regime
 Whenever the temperature of the buffer is higher than that of the demand (T_b > T_d), the water from the buffer heats the water in the heat exchanger (the demand water) which is then mixed with cold water to reach the correct temperature for showering etc.
 
 If we are in this regime for the whole time-step, we can simplify all calculations because we only have to keep track of the exchange of energy.  The reason is that as long as T_b > T_d, the exact temperature of the buffer is irrelevant because there is not need to 'boost' it afterwards.
@@ -150,12 +147,12 @@ In this regime we make the following simplifying assumption:
 
 NOTE: We should check if T_b stays above T_low, otherwise we need to go into the heating/cooling regime.
 
-### The 'cooling' regime
+## The 'cooling' regime
 When T_b < T_d and the buffer is cooling down from a temperature higher than T_low, the buffer only cools down and the temperature evolution is given by (II).
 
 We assume the flow of water through the heat exchange to be constant. 
 
-### The 'heating/cooling' regime
+## The 'heating/cooling' regime
 When T_b =< T_low, the heat pump starts heating the buffer. At the same time, the buffer is cooled down by the heat exchanger. This regime can lead to very complex behaviour. For example: the temperature of a small buffer drops below T_low and the heat pump very quickly heats it back up T_high. After which the buffer cools down again to T_b < T_low and the cycle repeats. This might happen several times inside a time step.
 
 We apply the following simplification: 
@@ -166,7 +163,7 @@ We apply the following simplification:
 ### The 'heating' regime
 The heat pump heats the buffer and no heat is extracted.
 
-## Regimes within the time step  
+# Regimes within the time step  
 
 Within a regular 15 minute time step (dt_15), the regimes described above follow each other. Not every regime is 'visited' in any time step. We now turn to calculating how much time each regime takes and what the E_ext, V_ext and T_ext are for each sub-step. We will also keep track of V_d (the volume of water that still needs to be heated), T_b (the instantaneous buffer temperature) and other relevant variables such as the remainder of the time, dt_left.
 
@@ -174,7 +171,7 @@ Within a regular 15 minute time step (dt_15), the regimes described above follow
 
 **Fig: 1**: *The different regimes for an example where T_d = 40. NOTE: the pure heating regime is not shown because it spans the same parameter space as the cooling/heating regime.*
 
-### The 'mixing' regime
+## The 'mixing' regime
 If T_b > T_d at the onset of the time step, we enter the mixing regime. If T_b < T_d, we enter the 'cooling' regime or the 'heating/cooling' regime (see below).
 
 The time spent in the mixing regime depends on which happens first:
@@ -224,7 +221,7 @@ Final state variables:
 
 We go to the next regime.
 
-### The 'cooling' regime
+## The 'cooling' regime
 If T_b < T_d, we enter the cooling regime. 
 If T_b < T_low, we immediately enter the 'heating/cooling' regime (see below).
 
@@ -250,7 +247,7 @@ Here, 'Log' is the natural logarithm. Limiting cases of the equation are as foll
 * If T_i == T_min, V' = 0
 * If T_i is infinitely high, V' is infinite as well (this is not a very instructive limit though)
 
-#### Case 1: T_low is not reached
+### Case 1: T_low is not reached
 If V' > V_d, we never reach T_low and the rest of the time is spent in this regime.
 
 T_f is given by Eq. (II) with V_d in the exponent:
@@ -286,7 +283,7 @@ Final state variables:
 * T_b = E_b / (V_b * C0)
 * dt_left = dt_15 - dt_mix - dt_cool = 0
 
-#### Case 2: T_low is reached
+### Case 2: T_low is reached
 If V' < V_d, we do reach T_low and we need to go to calculate how much of our time we spend cooling. The time at which T_low is reached is given by
 
 ```
@@ -329,7 +326,7 @@ Final state variables:
 
 We now proceed to the next regime.
 
-### The 'heating/cooling' regime
+## The 'heating/cooling' regime
 
 We enter this regime with T_i = T_low. Again we assume that T_d > T_low.
 If we enter this regime with V_d > 0, we are going to spend the rest of the time step (the duration of dt_left) here. This means that we are going to pass water through the heat exchanger at a rate
@@ -347,7 +344,7 @@ dT_b / dt = C_hp - C_d(Tb).
 Note that C_d is a function of T_b (see (IV)). 
 
 
-#### Case 1: C_hp > C_d
+### Case 1: C_hp > C_d
 
 In this case, the heat pump is able to match the rate at which the heat exchanger extracts heat from the buffer. We assume that the temperature is kept constant at T_low (we could also choose T_high but this would complicate things). The extracted energy is now given by
 
@@ -374,7 +371,7 @@ Final state variables:
 * dt_left = 0
 
 
-#### Case 1: C_hp < C_d
+### Case 1: C_hp < C_d
 
 Now the heat pump is not strong enough to keep the buffer at T_low. Because the capacity of demand C_d depends on the temperature (the lower T_b, the smaller the amount of heat that the exchanger can extract per unit time), there will be a temperature T_eq where the buffer would be in equilibrium after an infinite amount of time. Because this temperature is never reached, we calculate the temperature at the end of the time-step instead.
 
@@ -434,7 +431,7 @@ Final state variables:
 * dt_left = 0
 
 
-### The 'heating' regime
+## The 'heating' regime
 We enter this regime whenever the demand has been fulfilled or if there has been no demand in this time step but T_b < T_low from the previous time step. Only the heat pump works to heat the buffer up to T_high. This may or may not succeed depending on the capacity of the heat pump and the time left in the time step, dt_left.
 
 The heat added to the buffer:
@@ -459,7 +456,7 @@ Final state variables:
 
 This concludes the time step.
 
-## Warnings
+# Warnings
 
 The following situation should lead to a warning to the user:
 
@@ -467,17 +464,17 @@ The following situation should lead to a warning to the user:
 * If part of the heat demand is not fulfilled (perhaps the heat demand and the heat production could be displayed in a plot)
 
 
-## Example #1: E_d < E_b (T_b - T_low), T_d < T_low
+# Example #1: E_d < E_b (T_b - T_low), T_d < T_low
 
 In this example, the heat demand is less than what is contained in the part of the buffer which can be extracted without the temperature dropping below T_low. Also, the temperature of the demanded water is lower than T_low. This results in a situation where the buffer does not need to be filled in the time-step and there is no need for a 'boost' of the temperature. We only have the 'mixing' regime.
 
-#### Setup:
+### Setup:
 * Domestic hot water buffer with size = 100 liters, T_min = 15, T_max = 90, T_low = 35, T_high = 50 (this leads to 8.7195 kWh storage volume)
 * Connected to buffer: heat pump with capacity = 2 kW
 * Connected 'to/after' buffer: gas burner with capacity = 80 kW, T_output = 80
 * Hot water demand with T_d = 30 and E_d = 1.0 kWh
 
-#### What happens:
+### What happens:
 * The buffer has been filled (by the heat pump) to 50 degrees (and thus contains 4.07 kWh)
 * 1.74 kWh can be extracted from the buffer without reaching T_low (=35)
 * Demand is 1.0 kWh at 30 degrees (T_d)
@@ -489,11 +486,11 @@ In this example, the heat demand is less than what is contained in the part of t
 * The heat pump does nothing.
 
 
-## Example #2: E_d < E_b (T_b - T_low), T_d > T_low
+# Example #2: E_d < E_b (T_b - T_low), T_d > T_low
 
 In this example, the heat demand is less than what is contained in the part of the buffer which can be extracted without the temperature dropping below T_low. The temperature of the demanded water (T_d) is higher than T_low, however.
 
-#### Setup:
+### Setup:
 * Domestic hot water buffer with size = 100 liters, T_min = 15, T_max = 90, T_low = 35, T_high = 50 (this leads to 8.7195 kWh storage volume)
 * Connected to buffer: heat pump with capacity = 2 kW
 * Connected 'to/after' buffer: gas burner with capacity = 80 kW, T_output = 80
