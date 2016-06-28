@@ -30,7 +30,7 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
   - Buffer space heating
   - Buffer hot water
 
-All other electrical technologies (like lighting, appliances, etc.) are aggregated in base load profiles for which you can select one the following three (see [[Base loads]] for more details:
+All other electrical technologies (like lighting, appliances, etc.) are aggregated in base load profiles for which you can select one the following three (see [[Base loads]] for more details):
 
 - Household (i.e. modelled profiles for a single household)
 - Household aggregated (i.e. EDSN profile which will be used when at least 30 households are connected to an end-point)
