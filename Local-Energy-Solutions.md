@@ -2,7 +2,7 @@ A Local Energy Solution (LES) is a locally defined energy system for which ETMos
 
 # Scaling ETM scenarios to testing ground level
 
-### Scaling the national scenario to testing ground level
+## Scaling the national scenario to testing ground level
 
 Upon reaching the "Scale this scenario" page, you have the option to choose how many residences will be present in the scaled testing ground scenario (see Figure 1 below).
 
@@ -25,7 +25,7 @@ All energy in the national scenario will be multiplied by 0.00001 to get the tes
 
 Note: It may happen that scaling results in fractional numbers (e.g., 123.4 combi boilers.). In those cases, the number will be rounded to the closest integer. Exceptions to this rule are large power plants. It is possible to place 0.3 nuclear power plants in the testing ground.
 
-## Excluding sectors from the testing ground
+# Excluding sectors from the testing ground
 
 There are some sectors in the ETM that are less relevant for small-scale pilot projects:
 
@@ -37,7 +37,7 @@ You can exclude these from your testing ground by using the checkboxes in the sc
 
 However, if you choose to include these sectors in the testing ground scenario, their energy demand and production will be scaled with the scaling factor as described above.
 
-### Adapting the testing ground scenario
+## Adapting the testing ground scenario
 
 The scaled scenario still has most of its properties equal to the national scenario that it originated from. The percentage of electric cars, or the number of solar panels is per household is still the same. You can now use the familiar professional interface of the ETM to update your testing ground scenario.
 
@@ -50,7 +50,7 @@ The interface for the testing ground scenario is identical to the [standard ETM 
 * The section on network costs (it is replaced by the more detailed calculations on testing ground level)
 * The section on fuel chain emissions is omitted
 
-## Connecting technologies to the network
+# Connecting technologies to the network
 
 After the characteristics of the network have been specified, you can connect the various technologies in the testing ground to the network by editing the **technology matrix**. This matrix lists all technologies in rows and their technical properties and connections to the network in columns:
 
