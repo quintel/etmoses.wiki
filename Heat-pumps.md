@@ -1,5 +1,3 @@
-## Heat pumps
-
 The specifications of heat pumps have been researched extensively in the context of the Energy Transition Model. In ETMoses we use the same specifications. Below are the links to the sources of the heat pumps.
 
 - [Heat pump for space heating (air)](https://github.com/quintel/etdataset/blob/master/nodes_source_analyses/households/households_space_heater_heatpump_air_water_electricity.converter.xlsx)
