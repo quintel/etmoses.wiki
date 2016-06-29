@@ -1,3 +1,6 @@
+[Create a new network topology] (https://github.com/quintel/etmoses/wiki/Topologies#create-a-new-network-topology);
+[The topology YAML] (https://github.com/quintel/etmoses/wiki/Topologies#the-topology-yaml);
+
 In order to create a LES from a local energy scenario as created with the ETM, the scenario has to be coupled to a network topology. You can choose an existing topology or create a new one. All existing topologies can be found under the `Show all` option of the `Topologies` menu. The remainder of this page is used to describe how to create a new topology. At the end of this page it is described how you can review the parameters of the topology if you have chosen to use an existing one.
 
 # Create a new network topology
