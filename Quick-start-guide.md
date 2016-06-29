@@ -68,7 +68,7 @@ By clicking on the `Gas load` tab, you can view the load on the gas network as w
 ![ETMoses showing the load on end-point Households 1](https://github.com/quintel/etmoses/blob/master/documentation/images/20160419-screenshot-ETMoses-loads.png)
 
 ## Business case
-The final tab shows the business case for the different stakeholders in the LES based on the market model defined in step 2. There is also the possibility to compare the chosen market model with another one to see the differences.
+The final tab shows the business case for the different stakeholders in the LES based on the market model defined in step 2. There is also the possibility to compare the chosen market model with another one to see the differences or compare the businesscase from this LES with another LES.
 
 ## Strategies
 You can try to negotiate the fact that some end-points exceed their capacity by applying several pre-defined strategies. These strategies can be selected under the `Customise technology behaviour` button. More details on these strategies can be found in the [[Strategies]] section of this Wiki.
