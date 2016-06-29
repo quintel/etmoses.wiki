@@ -1,3 +1,7 @@
+[Attributes] (https://github.com/quintel/etmoses/wiki/Market-Models#attributes);
+[Measures] (https://github.com/quintel/etmoses/wiki/Market-Models#measures);
+[Tariffs] https://github.com/quintel/etmoses/wiki/Market-Models#tariffs);
+
 As the technologies in the energy system change, so will the financial relations between the different stakeholders in the system. In ETMoses, it is possible to define these relations and create a so called market model. You can create a new market model or open an existing one from the `Market Models` menu. The simplest of all market models is shown in the image below.
 
 ![Simple market model as defined in ETMoses](https://github.com/quintel/etmoses/blob/master/documentation/images/20160420-screenshot-market-model.png)
