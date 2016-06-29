@@ -3,7 +3,7 @@ ETMoses relies on the use of time profiles to describe both the load that techno
 # Types of profiles
 
 ## Load Profiles
-...
+The load profiles determine the electricity load of baseloads and other technologies on a 15 minute basis. Various profiles are available by default.
 
 ## Financial Profiles
 
