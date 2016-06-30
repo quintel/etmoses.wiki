@@ -28,4 +28,4 @@
 - [[Results]]
 - [[Frequently asked questions]]
 
-[ TOC ]
+[TOC]
