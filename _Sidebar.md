@@ -27,5 +27,3 @@
   - [[Solar panels]]
 - [[Results]]
 - [[Frequently asked questions]]
-
-[TOC]
