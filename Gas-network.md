@@ -1,15 +1,42 @@
-After discussions with @JeroenvdLogt @antw @jorisberkhout @dennisschoenmakers and others, the following pictures has emerged.
+ETMoses can help to answer the following questions relevant in the discussions about gas-infrastructure:
 
-# Questions we want to answer
-
-The following questions are likely to be relevant in the discussions about gas-infrastructure:
-
-* Building a new neighbourhood: should we invest in gas infrastructure?
+* When building a new neighbourhood: should we invest in gas infrastructure?
 * For existing neighbourhoods: should we refurbish existing infrastructure?
 * How big are the investments in the electricity network that we can prevent if we keep the current gas network operational? And what would that cost?
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
-* How big is the storage volume for different levels of the gas network?
 * What losses are associated with feeding in locally produced gas?
+
+In this section we describe how ETMoses takes the following aspects of gas infrastructure into account:
+
+* Yearly depreciation and maintenance cost of the gas network
+* Consumption of gas by various stakeholders (including possible costs)
+* Production of gas by various stakeholders (including possible benefits)
+* Load on the gas network
+* Possible constraints on the gas network regarding feed-in of locally produced gas
+
+# Yearly depreciation and maintenance cost of the gas network
+
+Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
+```
+depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
+```
+Where the `om_costs_per_year` are the annual fixed operation and maintenance costs. The depreciation costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list:
+![Gas asset list](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_asset_list.png)
+
+
+The total depreciation costs per stakeholder are shown on the diagonal of the business case matrix:
+![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs including fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
+
+NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
+
+# Consumption of gas by various stakeholders (including possible costs)
+
+# Production of gas by various stakeholders (including possible benefits)
+# Load on the gas network
+# Possible constraints on the gas network regarding feed-in of locally produced gas
+
+
+# APPENDIX
 
 # Levels rather than topology
 
