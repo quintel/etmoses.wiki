@@ -1,3 +1,5 @@
 Three types of networks and their associated technologies are modelled in ETMoses: electricity networks, gas networks and heat networks. This allows for comparison of different options for providing for space heating and hot water to households and buildings. In addition, modelling all three relevant energy networks, makes it possible to exchange energy between these networks, for instance to avoid congestion and any associated investments that are needed to mitigate this congestion.
 
 The subsections in this chapter detail the modelling approach that is used in ETMoses. It describes the modelling of the different networks, how the concurrency of the load profiles can be adjusted and what strategies van be used to change the bahavior of certain technologies, e.g. to negotiate the fact that some end-points exceed their capacity.  
+
+the technologies are described in a separate section of this Wiki.
