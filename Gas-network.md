@@ -31,7 +31,32 @@ NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are at
 
 # Consumption of gas by various stakeholders (including possible costs)
 
+In this section we describe how the consumption of gas as a commodity by stakeholders is taken into account. To do this we need to explain how:
+* Gas-consumption is associated with a stakeholder
+* Gas-consumption is measured
+* Gas-consumption is taken into account in market models and business cases
+
+## Associating gas-consumption with stakeholders
+Consumption can take place at the lowest (125 millibar) pressure level of the gas network. An end-point of the electricity network topology is 'connected' to the gas network *if there is at least one gas-technology attached to that end-point*.
+
+The number of gas-connections is determined similarly to the number of connection for the electricity network: the number of base-load technologies is used as a proxy. 
+
+## Measuring gas-consumption
+The user can add transactions in the Market Model based on gas-consumption by adding a new line and selecting gas-consumption as a measure:
+![Gas consumption in the Market Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_consumption_transaction.png)
+
+The gas consumption is measured for all the end-nodes in the electricity topology which are also gas-connections (see [[Associating gas-consumption with stakeholders]]) which belong to the stakeholder which is selected under "measured at stakeholder".
+
+## Associating financial transactions to gas-consumption
+Gas-consumption transactions between stakeholders can be based on the following tariffs:
+* Fixed price
+* Price profile
+* Merit-order price (note that this is the electricity Merit-Order price!)
+
 # Production of gas by various stakeholders (including possible benefits)
+
+Local production of gas can be fed into the network at the lowest (125 millibar) level by using a power-to-gas (P2G) installation or a generic gas producing technology.
+
 # Load on the gas network
 # Possible constraints on the gas network regarding feed-in of locally produced gas
 
