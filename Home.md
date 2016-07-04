@@ -4,7 +4,7 @@
 
 As the urgency of energy transition is becoming widely recognized, the energy debate is shifting from the global/national scope to a local one. Instead of "Why do we need to change?" we are asking ourselves questions like "How will this transition impact my local situation?" and "What are the best solutions for my house, street, neighbourhood?".
 
-It is difficult to predict what these local situations will look like, but they will most likely bring major changes to technologies and infrastructure as well as to the business cases for the stakeholders involved. ETMoses has been developed to provide insight in such local energy solutions (LES) and explore the impact of changing technologies, innovative strategies and new market models. ETMoses determines the business case for each of the stakeholders involved and makes it possible to compare these business cases for different local energy solutions.
+It is difficult to predict what these local situations will look like, but they will most likely bring major changes to technologies and networks as well as to the business cases for the stakeholders involved. ETMoses has been developed to provide insight in such local energy solutions (LES) and explore the impact of changing technologies, innovative strategies and new market models. ETMoses determines the business case for each of the stakeholders involved and makes it possible to compare these business cases for different local energy solutions.
 
 ETMoses is integrated with the Energy Transition Model and derives its data from the Energy Transition Model dataset and real-life local energy solutions from our partners.
 
