@@ -13,6 +13,7 @@
     - [[Electricity network]]
     - [[Gas network]]
     - [[Heat network]]
+  - [[Modelling loads]]
   - [[Concurrency]]
   - [[Strategies]]
 - [[Technologies]]
