@@ -1,8 +1,14 @@
-- [Attributes] (https://github.com/quintel/etmoses/wiki/Market-Models#attributes);
-- [Measures] (https://github.com/quintel/etmoses/wiki/Market-Models#measures);
-- [Tariffs] (https://github.com/quintel/etmoses/wiki/Market-Models#tariffs);
+As the technologies and the associated networks in a local energy solution change, so will the business cases for the different stakeholders. These business cases will very likely determine the willingness of the stakeholders to participate in a specific solution and thus determine the success of that solution. In addition to modelling the technical details of a local energy solution, ETMoses has the capability to define financial relations between the different stakeholders in a local energy solution. The financial relations constitute a so called market model. Based on the technical properties of a LES and the market model, the business case for each stakeholder is calculated. The [[business cases]] are described in a separate section. This section is all about the market models themselves.
 
-As the technologies in the energy system change, so will the financial relations between the different stakeholders in the system. In ETMoses, it is possible to define these relations and create a so called market model. You can create a new market model or open an existing one from the `Market Models` menu. The simplest of all market models is shown in the image below.
+# Table of contents
+- [Market models](https://github.com/quintel/etmoses/wiki/Market-Models#Market-models)
+- [Attributes](https://github.com/quintel/etmoses/wiki/Market-Models#attributes)
+- [Measures](https://github.com/quintel/etmoses/wiki/Market-Models#measures)
+- [Tariffs](https://github.com/quintel/etmoses/wiki/Market-Models#tariffs)
+
+# Market models
+
+You can create a new market model or open an existing one from the `Market Models` menu. The simplest of all market models is shown in the image below.
 
 ![Simple market model as defined in ETMoses](https://github.com/quintel/etmoses/blob/master/documentation/images/20160420-screenshot-market-model.png)
 
