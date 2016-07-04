@@ -45,7 +45,7 @@ The number of gas-connections is determined similarly to the number of connectio
 The user can add transactions in the Market Model based on gas-consumption by adding a new line and selecting gas-consumption as a measure:
 ![Gas consumption in the Market Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_consumption_transaction.png)
 
-The gas consumption is measured for all the end-nodes in the electricity topology which are also gas-connections (see [[Associating gas-consumption with stakeholders]]) which belong to the stakeholder which is selected under "measured at stakeholder".
+The gas consumption is measured for all the end-nodes in the electricity topology which are also gas-connections (see previous section) which belong to the stakeholder which is selected under "measured at stakeholder".
 
 ## Associating financial transactions to gas-consumption
 Gas-consumption transactions between stakeholders can be based on the following tariffs:
