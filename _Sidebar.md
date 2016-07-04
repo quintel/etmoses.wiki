@@ -26,4 +26,6 @@
   - [[Power to gas]]
   - [[Solar panels]]
 - [[Results]]
+  - [[Loads and flows]]
+  - [[Business cases]]
 - [[Frequently asked questions]]
