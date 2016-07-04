@@ -1,4 +1,4 @@
-As the technologies and the associated networks in a local energy solution change, so will the business cases for the different stakeholders. These business cases will very likely determine the willingness of the stakeholders to participate in a specific solution and thus determine the success of that solution. In addition to modelling the technical details of a local energy solution, ETMoses has the capability to define financial relations between the different stakeholders in a local energy solution. The financial relations constitute a so called market model. Based on the technical properties of a LES and the market model, the business case for each stakeholder is calculated. The [[business cases]] are described in a separate section. This section is all about the market models themselves.
+As the technologies and the associated networks in a local energy solution change, so will the business cases for the different stakeholders. These business cases will very likely determine the willingness of stakeholders to participate in a specific solution and thus determine the success of that solution. In addition to modelling the technical details of a local energy solution, ETMoses has the capability to define financial relations between the different stakeholders in a local energy solution. These financial relations constitute a so called market model. Based on the technical properties of a LES and the market model, the business case for each stakeholder is calculated. The [[business cases]] are described in a separate section. This section is all about the market models themselves.
 
 # Table of contents
 - [Market models](https://github.com/quintel/etmoses/wiki/Market-Models#Market-models)
@@ -8,49 +8,46 @@ As the technologies and the associated networks in a local energy solution chang
 
 # Market models
 
-You can create a new market model or open an existing one from the `Market Models` menu. The image below shows the most simple market model possible, consisting of just one financial relation. Users can add as many relations to the market model as they want. In the sections below, the properties of these relations are described.
+You can create a new market model or open an existing one from the `Market Models` menu. The image below shows the simplest market model possible, consisting of just one financial relation. Users can add as many relations to the market model as they want. In the sections below, the properties of these relations are described.
 
 ![Simple market model as defined in ETMoses](https://github.com/quintel/etmoses/blob/master/documentation/images/20160420-screenshot-market-model.png)
 
 # Attributes
 
-Each relation in a market model is described by the following five attributes. The [measures](https://github.com/quintel/etmoses/wiki/Market-Models#measures) and [tariffs](https://github.com/quintel/etmoses/wiki/Market-Models#tariffs)
- are described in more detail in separate sections.
+Each node in the topology of a local energy solution can be assigned to a stakeholder (see [[topologies]] for details). If a node is assigned to a stakeholder, several properties, e.g. the instantaneous load, the annual consumed electricity or the number of connections, can be measured. These measured properties form the basis for a financial transaction between two stakeholders. Each of these transactions is described by five attributes which are listed below. The [measures](https://github.com/quintel/etmoses/wiki/Market-Models#measures) and [tariffs](https://github.com/quintel/etmoses/wiki/Market-Models#tariffs) are described in more detail in separate sections. All financial relations combined form the market model. The results are displayed in the main page of your LES (see [[business cases]] for more details) and are recalculated every time you change your LES.
 
-1. **Payer**: Each relation is a financial transaction between two stakeholders; one paying and one receiving money. The *payer* is the stakeholder that has to pay for the measure
+1. **Payer**: the stakeholder that has to pay the payee as a result of the measure
 
-2. **Payee**: The stakeholder that receives payment for the measure
+2. **Payee**: the stakeholder that receives payment from the payer as a result of the measure
 
-3. **Measure**: several pre-defined measures, e.g. *kWh of electricity consumed*, *number of gas connections* or *flexibility realised*
+3. **Measure**: the result of this measure determines how much the payer has to pay the payee. ETMoses contains several pre-defined measures, e.g. *kWh of electricity consumed*, *number of gas connections* or *flexibility realised*; more details on these measures can be found in the [measures](https://github.com/quintel/etmoses/wiki/Market-Models#measures) section below.
 
-4. **Applied to stakeholder**: allows you to define at which stakeholder the measure is actually measured.
+4. **Applied to stakeholder**: each node in a local energy solution belongs to a stakeholder. The *applied to stakeholder* attribute allows you to select to which stakeholder, and thus the associated node, this measure is applied. More than one node can be assigned to a stakeholder; in that case the measure will return the sum of the results of that measure for all these nodes. The selected stakeholder does not necessarily have to be the same as the payer or payee.
 
-5. **Tariff**: choose from a fixed tariff, a user-defined price curve or merit order price curve as calculated for your local scenario in the Energy Transition Model
-
-You can add as much relations or rules to a market model as you would like. The results are displayed in the main page of your LES (the businesscase) and are recalculated every time you change your LES.
-
+5. **Tariff**: ETMoses contains three different tariff: a fixed tariff, a user-defined price curve or the merit order price curve as calculated for your local scenario in the Energy Transition Model (see the [tariffs](https://github.com/quintel/etmoses/wiki/Market-Models#tariffs) section for more details).
 
 # Measures
 
-1. **Gas kWh consumed**: assign a price to the gas consumption
-2. **Gas kWh produced**: assign a price to the gas production
-3. **Annual maximum kW load ("contracted")**: assign a price to to maximum load as determined on an annual basis (this measure only works with a fixed price)
-4. **Flexibility potential**: assign a price to the available flexibility in kWh
-5. **Flexibility realised**: assign a price to the actual flexibility realised in kWh
-6. **Instantaneous load**: assign a price to the instantaneous load in kW
-7. **Monthly maximum kW load**: assign a price to to maximum load as determined on an monthly basis (this measure only works with a fixed price)
-8. **Number of electricity connections**: assign a price for the number of electricity connections (this measure only works with a fixed price)
-9. **Number of gas connections**: assign a price for the number of gas connections (this measure only works with a fixed price)
-10. **kWh of electricity consumed**: assign a price to the electricity consumption
-11. **kWh of electricity produced**: assign a price to the electricity production
-
+1. **Annual maximum kW load ("contracted")**: ETMoses determines the maximum load exterted on the network by the stakeholder in kW; this measure only works with a fixed price, which should be interpreted as the price per kW.
+2. **Flexibility potential**: flexibility is defined as the difference in load on the network *without* and *with* strategies applied. The flexibility potential is defined as the average value of this difference troughout. If you use this measure, a price will be assigned to this potential, which does not necessarily that this flexibility has to be realised. The assigned price should be interpreted as a price per kWh and can be fixed, follow a price curve or follow the merit order price.
+3. **Flexibility realised**: flexibility is defined as the difference in load on the network *without* and *with* strategies applied. The assigned price should be interpreted as a price for this realised flexibility per kWh and can be fixed, follow a price curve or follow the merit order price.
+4. **Instantaneous load**: ETMoses determines the instantaneous load on the network caused by the stakeholder and assigns a price to this load at every timestep. This price can be fixed, or follow a (merit) price curve.
+5. **kWh of electricity consumed**: assign a price to the electricity consumption.
+6. **kWh of electricity produced**: assign a price to the electricity production.
+7. **kWh of gas consumed**: ETMoses determines the gas consumption at the node(s) belonging to the stakeholder. You can assign a price per kWh, either fixed or following a (merit) price curve.
+8. **kWh of gas produced**: ETMoses determines the gas production at the node(s) belonging to the stakeholder. You can assign a price per kWh, either fixed or following a (merit) price curve.
+9. **kWh of heat consumed**: ETMoses determines the heat consumption at the node(s) belonging to the stakeholder. You can assign a price per kWh, either fixed or following a (merit) price curve.
+10. **Monthly maximum kW load**: ETMoses determines the maximum load exerted on the network for each month. You can assign fixed price per kW to this load.
+11. **Number of electricity connections**: assign a price for the number of electricity connections at the node(s) corresponding to the stakeholder (this measure only works with a fixed price).
+12. **Number of gas connections**: assign a price for the number of gas connections at the node(s) corresponding to the stakeholder (this measure only works with a fixed price).
+13. **Number of heat connections**: assign a price for the number of heat connections at the node(s) corresponding to the stakeholder (this measure only works with a fixed price).
 
 # Tariffs
 
-It is possible to select one of three tariffs for each relation in the market model. These three tariffs are:
+It is possible to select one of three tariffs for each financial relation in the market model. These three tariffs are:
 
 1. **Fixed-rate**: a user-defined fixed rate assigned to the measure.
 
-2. **Price curve**: a time dependent price curve is assigned to the measure. These price curves or financial profiles are described in detail in the [[Profiles]] page of this Wiki.
+2. **Price curve**: a time dependent price curve is assigned to the measure. These price curves or financial profiles are described in detail in the [[profiles]] page of this wiki.
 
-3. **Merit price**: the merit order price is calculated based on the electricity producers that were transferred from the local energy scenario to the LES. If the electricity consumption or production changes, the merit order is re-run to determine the price per **kWh** on a 15 minute basis.
+3. **Merit price**: the merit order price is calculated based on the electricity producers that were transferred from the local energy scenario to the LES. If the electricity consumption or production changes, the merit order is re-run to determine the price per **kWh** on a 15 minute basis. Note that when you have created a local energy solution from a scaled scenario that does not include the energy sector, selecting the merit price will not give meaningful results as the merit order is not available. 
