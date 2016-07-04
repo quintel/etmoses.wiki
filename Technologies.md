@@ -37,3 +37,7 @@ All other electrical technologies (like lighting, appliances, etc.) are aggregat
 - Buildings (i.e. EDSN profile for buildings)
 
 The subsections in this part of the Wiki describe the technologies in more detail.
+
+
+The meaningfulness of the results from ETMoses highly depends on the quality of the input data. Generally speaking this input data consists of technical and financial specifications for the various technologies that can be used in ETMoses as well as time profiles for the time depending parameters like load, price and behavior. Users can change specifications and add their own profiles or use the defaults available in ETMoses. You can find more details about the [[modelling approach]] of ETMoses in its dedicated section; documentation on the technologies, default parameters and sources behind the data can be found in the [[technologies]] section.
+
