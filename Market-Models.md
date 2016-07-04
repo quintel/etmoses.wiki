@@ -8,17 +8,18 @@ As the technologies and the associated networks in a local energy solution chang
 
 # Market models
 
-You can create a new market model or open an existing one from the `Market Models` menu. The simplest of all market models is shown in the image below.
+You can create a new market model or open an existing one from the `Market Models` menu. The image below shows the most simple market model possible, consisting of just one financial relation. Users can add as many relations to the market model as they want. In the sections below, the properties of these relations are described.
 
 ![Simple market model as defined in ETMoses](https://github.com/quintel/etmoses/blob/master/documentation/images/20160420-screenshot-market-model.png)
 
 # Attributes
 
-Each relation in a market model has five attributes which are described in detail below.
+Each relation in a market model is described by the following five attributes. The [measures](https://github.com/quintel/etmoses/wiki/Market-Models#measures) and [tariffs](https://github.com/quintel/etmoses/wiki/Market-Models#tariffs)
+ are described in more detail in separate sections.
 
-1. **Payer**: the stakeholder that has to pay for the measure
+1. **Payer**: Each relation is a financial transaction between two stakeholders; one paying and one receiving money. The *payer* is the stakeholder that has to pay for the measure
 
-2. **Payee**: the stakeholder that receives payment for the measure
+2. **Payee**: The stakeholder that receives payment for the measure
 
 3. **Measure**: several pre-defined measures, e.g. *kWh of electricity consumed*, *number of gas connections* or *flexibility realised*
 
