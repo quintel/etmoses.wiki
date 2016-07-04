@@ -1,1 +1,33 @@
-TBW
+# Loads on the electricity network
+
+## Load chart
+
+ETMoses calculates the load on the network as a result of the technologies installed for each time step (the usual time resolution in ETMoses is 15 minutes). These loads are calculated bottom-up and propagated to the nodes higher up in the network topology. You can view the load on a specific node, by selecting it in the topology. In the image below, the load on node 'Households 1' is shown. You can select the week for which you would like to view the load for a specific week. Furthermore you can view the capacity of the electricity network at that node by selecting the `Capacity` option at the top of the load chart. Finally, for the end-points of the topology, you can also select to view the gas load on the gas network. All other gas loads and flows are shown in a separate chart (see [Loads on the gas network](https://github.com/quintel/etmoses/wiki/Loads-and-flows#Loads-on-the-gas-network)).
+
+Several more views of the load chart are available and described in the sections below.
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-loads.png)
+
+## Stacked load chart
+
+The load curves for all technologies are shown and add up to the total load (see image below).
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-stacked-loads.png)
+
+## Individual load
+
+The load profiles for all technologies are show on the same scale.
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-individual-loads.png)
+
+## Strategies
+
+ETMoses allows the user to apply several strategies to mitigate potential congestion of the networks. These [[strategies]] are described in a dedicated section. The results of these strategies can be viewed in the load chart as well. Selecting the options `Electricity (with strategies)` or `Gas (with strategies)` brings up a second load curve. The difference between the original load curve and the curve with strategies shows the effect of these strategies.
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-strategies.png)
+
+# Loads on the gas network
+
+The gas network follows a different topology that the electricity network (see [[gas networks]] for more details); only the end-points are the same. The load on the gas network can be viewed by going to the `Gas load` tab.
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-gas-loads.png)
