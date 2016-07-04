@@ -2,4 +2,4 @@ Three types of networks and their associated technologies are modelled in ETMose
 
 The subsections in this chapter detail the modelling approach that is used in ETMoses. It describes the modelling of the different networks, how the concurrency of the load profiles can be adjusted and what strategies van be used to change the bahavior of certain technologies, e.g. to negotiate the fact that some end-points exceed their capacity.  
 
-The technologies are described in a separate section of this Wiki.
+The technologies and results are described in separate sections of this Wiki.
