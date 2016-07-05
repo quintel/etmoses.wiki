@@ -12,7 +12,6 @@ In this section we describe how ETMoses takes the following aspects of gas infra
 * Consumption of gas by various stakeholders (including possible costs)
 * Production of gas by various stakeholders (including possible benefits)
 * Load on the gas network
-* Possible constraints on the gas network regarding feed-in of locally produced gas
 
 # Yearly depreciation and maintenance cost of the gas network
 
@@ -28,6 +27,8 @@ The total depreciation costs per stakeholder are shown on the diagonal of the bu
 ![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs including fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
 
 NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
+
+
 
 # Consumption of gas by various stakeholders (including possible costs)
 
@@ -55,80 +56,67 @@ Gas-consumption transactions between stakeholders can be based on the following 
 
 # Production of gas by various stakeholders (including possible benefits)
 
-Local production of gas can be fed into the network at the lowest (125 millibar) level by using a power-to-gas (P2G) installation or a generic gas producing technology.
+Local production of gas can be fed into the network at the lowest (125 millibar) level by using a power-to-gas (P2G) installation. 
+
+Similar to the consumption of gas, production of gas (by any stakeholder associated with an end-point of the topology where gas is fed into the network) can be used in market model transactions. 
+
+Gas-production transactions between stakeholders can be based on the following tariffs:
+* Fixed price
+* Price profile
+* Merit-order price (note that this is the electricity Merit-Order price!)
 
 # Load on the gas network
-# Possible constraints on the gas network regarding feed-in of locally produced gas
 
+In this section we detail how the flow of gas impacts the load on the gas infrastructure. 
 
-# APPENDIX
+## Modelling
 
-# Levels rather than topology
-
-The gas-network is very much circular/meshed (vermaasd): 
+### Topology
+The topology of the gas-network is very much circular/meshed: 
 ![et-moses__voorbereiding_sparringsessie_ontwikkeling_gasinfra_-_chael_kruip_quintel_com_-_quintel_intelligence_mail](https://cloud.githubusercontent.com/assets/1303760/13667067/0bfba1b0-e6b5-11e5-8f8d-08b131a2ba1f.png)
 
-Many routes can be taken from one point in the network to another. This suggests the following simplification: we describe the gas network primarily by its different pressure-levels. Consumers/producers can be connected at different levels.
+Many routes can be taken from one point in the network to another. This suggests the following simplifying assumption: we describe the gas network primarily by its different pressure-levels. 
 
-# Calculator: flow trough levels
+### Consumption and production
+At the lowest level, gas can be extracted or fed into the network. Higher levels accommodate the flow subject to possible constraints related to the connections between the levels.
+
+### Storage of gas
+In practice the potential for 'passive buffering', that is storing gas in the pipes of a pressure level without using compression is negligible compared to the potential for 'dynamic buffering' which uses compression.
+ETMoses therefore compresses locally fed-in gas using compressors to move upward from the lowest to the highest level unless the gas is consumed again at an intermediate level.
+
+## Calculator: flow trough levels
 
 In order to calculate the potential for storing gas and the losses associated with feeding-in of locally produced gas, the following attributes have to be known for each pressure level:
 
-* storage volume [kWh or, equivalently, m^3]
-* capacity for extraction (consumption) [kW]
-* capacity for feed-in [kW]
-* losses for for feed-in [kW] due to need for compression
-
-In order to calculate effects of asset management choices, the following attributes may be relevant:
-
-* investment cost of relevant types of pipes [EUR/m]
-* removal cost of relevant types of pipes [EUR/m]
-* refurbishing cost of relevant types of pipes [EUR/m]
-* cost of GOS [EUR/kW]
-* variable O&M cost for GOS [EUR/kWh]
-* cost of DSR [EUR/kW]
-* variable O&M cost for DSR [EUR/kWh]
-* cost of "Overslag station" [EUR/kW]
-* variable O&M cost for "Overslag station" [EUR/kWh]
-* lifetimes for all relevant components
+* capacity for extraction (consumption) [kW]: The capacity of extraction is assumed to be unlimited
+* capacity for feed-in [kW]: The capacity for feed-in is limited by the installed capacity of compressors
+* losses for for feed-in [kW] due to need for compression: Losses are taken to be 3% per compression-step
 
 Contrary to the load calculation for electricity, there is no flexible network topology but rather a static 'stack' of buffers which communicate with each other. The gas topology can be visualised as follows:
 ![20141209_topology_interface_v1_key](https://cloud.githubusercontent.com/assets/1303760/13924571/2a481620-ef85-11e5-855d-befa7bd10f65.png)
 The levels, and the connectors have the same structure and functionality at all levels. The attributes included in the above image are variable and are directly determined by the choices the user makes in the [asset page](https://github.com/quintel/etmoses/issues/850#issuecomment-196768311).
 
-Technologies will in general be connected to the lowest level but can also be connected higher up:
-![20141209_topology_interface_v1_key](https://cloud.githubusercontent.com/assets/1303760/13924779/e0f6dee2-ef85-11e5-9e40-bdd23ebcd72b.png)
-
-## Relation between energy pressure and volume
-
-For each level, the pressure can be derived from the energy and the volume by using:
-```
-pressure = constant * energy / volume.
-```
-
-Where the `constant` equals 36 [bar * m^3 / kWh].
-
 ## Calculation steps
 
-The calculation steps will likely be something like (for each time-step):
+The calculation steps are (for each time-step):
 
-1. start at lowest gas level and add/subtract all load of connected technologies.
-2. update pressure level by adding the effective amount of gas (kWh) to the current amount of gas and using the above formula. 
-3. check if the pressure level is outside of the range which the level can accommodate.
-  * IF the pressure is higher than the upper limit of the range, export gas to the higher level by compressing it (with a given efficiency)
-  * IF the pressure is lower than the lower limit, import from the higher level by decompressing it (with a given efficiency)
-4. keep track of the sign of the flow (did this level push gas up, or did it pull gas down?), the size of the flow and the losses
+1. start at lowest gas level and add/subtract all load of connected gas-technologies.
+2. check sign of load
+  * if net consumption, import from higher level and go to step 5, 
+  * if net production, pressurise gas constrained by compressor capacity and subtract losses
+4. keep track of the size of the flow and the losses and store them
 5. go to the next level
+
+## Visualisation
+Load on the gas network can be viewed at 15 minute values and as yearly totals. 
+
+
+# APPENDIX
 
 # Average cost of gas connections for households
 
-_For purposes of doing social cost analysis of energy systems with both gas- and electric infrastructure it is necessary to know
-average infrastructural cost per household. In phase 1 this is a rough but realistic estimation. In phase 2 it would be possible for users to configurate more advanced settings (f.e. biogasproduction or rural areas). According to tariff experts of Liander the gas tariffs of grid-operators are cost-oriented and so reflect the __average__ cost gas infrastructure per household in standard situations. More information can be found on: [www.liander.nl/consument/aansluitingen/tarieven](https://www.liander.nl/consument/aansluitingen/tarieven)
-
-
 ## Specified per individual household
 * capacitiy tariff (investments & operational cost in gasnetwork + meteringcost + transportcost of gas)
-
 
 Capacity tariffs 2015 for 'kleinverbruikers'
 
@@ -169,5 +157,3 @@ already demolished, if there is damage | customized | customized |
 ## Not specified for individual household
 
  - refurbising of old gaspipes
- 
-__will follow soon__
