@@ -93,7 +93,9 @@ In order to calculate the potential for storing gas and the losses associated wi
 * losses for for feed-in [kW] due to need for compression: Losses are taken to be 3% per compression-step
 
 Contrary to the load calculation for electricity, there is no flexible network topology but rather a static 'stack' of buffers which communicate with each other. The gas topology can be visualised as follows:
+
 ![20141209_topology_interface_v1_key](https://cloud.githubusercontent.com/assets/1303760/13924571/2a481620-ef85-11e5-855d-befa7bd10f65.png)
+
 The levels, and the connectors have the same structure and functionality at all levels. The attributes included in the above image are variable and are directly determined by the choices the user makes in the [asset page](https://github.com/quintel/etmoses/issues/850#issuecomment-196768311).
 
 ## Calculation steps
