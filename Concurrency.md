@@ -1,16 +1,16 @@
-Concurrency determines how 'simultaneous' technologies behave. 
+All technologies that are modelled in ETMoses have a load profile assigned to them. This profile determines how much load this technology exerts on the network for each time step. If you install multiple units of the same technology (see [here](https://github.com/quintel/etmoses/wiki/Local-Energy-Solutions#connecting-technologies-to-the-network) on how to do so), these will all have the same profile assigned. One can wonder how realistic this is. ETMoses therefore has the possibility to set the concurrency for a number of technologies.
 
-If concurrency is maximal, all technologies in the local energy solution (LES) are assigned the same behaviour as described by a profile.
-
-If concurrency is minimal, the technologies are assigned as many different profiles (behaviours) as possible. 
+Concurrency determines how 'simultaneous' technologies behave. If concurrency is maximal, all technologies in the local energy solution (LES) are assigned the same behaviour as described by a profile. If concurrency is minimal, the technologies are assigned as many different profiles (behaviours) as possible. 
 
 # Interface
 
-The concurrency can be maximised or minimised with a toggle switch in the technology interface.
+The concurrency can be maximised or minimised with a toggle switch in the technology interface (see the image below).
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160705-screenshot-concurrency.png)
 
 # Profiles
 
-ETMoses will select as many different profiles as possible from its database. Adding more profiles to the database will allow ETMoses to further minimise concurrency with large number of technologies. If a LES contains 10 electric vehicles (EVs), the application needs at least 10 unique profiles to assign each EV its own profile (minimising the concurrency of EV behaviour).
+ETMoses will select as many different [[profiles]] as possible from its database. Adding more profiles to the database will allow ETMoses to further minimise concurrency with large number of technologies. If a LES contains 10 electric vehicles (EVs), the application needs at least 10 unique profiles to assign each EV its own profile (minimising the concurrency of EV behaviour).
 
 # Rules
 
