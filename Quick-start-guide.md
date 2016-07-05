@@ -1,6 +1,12 @@
-This quick start guide describes how to create and explore a LES. Since creating a new LES can be quite time consuming, you can also choose to open an existing LES, which will allow you to explore the full potential of ETMoses. The appendix to this quick start guide describes how to open an existing LES.
+As the urgency of energy transition is becoming widely recognized, the energy debate is shifting from the global/national scope to a local one. ETMoses allows the various stakeholders to gain insights into the effects of the (local) energy transition. By giving insight into the total social business case of the different stakeholders and the limitations of local infrastructure, better informed choices can be made for efficient local energy systems.
 
-A [[Local Energy Solutions]] (LES) is a locally defined energy system for which ETMoses performs load and financial calculations. A LES contains data on the local electricity,  gas and heat infrastructure as well as the technologies that are connected to these infrastructures. In addition, the user can define several strategies to deal with potential congestion of the electricity network as well as to make most use of locally produced electricity. Finally, one can specify market models and apply these to the stakeholders within the LES. ETMoses gives the resulting businesscase for these stakeholders.
+In order for ETMoses to compute meaningful business cases, a detailed description of the local energy situation needs to be made. Such so-called [[Local Energy Solutions]] (LES) is a locally defined energy system for which ETMoses performs load and financial calculations. A LES contains data on the local electricity,  gas and heat infrastructure as well as the technologies that are connected to these infrastructures. In addition, the user can define several strategies to deal with potential congestion of the electricity network as well as to make most use of locally produced electricity. Finally, one can specify market models and apply these to the stakeholders within the LES. ETMoses gives the resulting business case for these stakeholders.
+
+Creating a LES can be a time consuming process. This quick start guide is intended to guide the user to a meaningful LES in as fews steps as possible, leaving out some of the details. These details are reported in separate sections of this wiki that can be accessed through the menu on the right or through direct links in this quick start guide.
+
+It is possible to open an existing LES by selecting one of the LESses from the [Previously saved Local Energy Solutions](https://moses.energytransitionmodel.com/testing_grounds) list. Doing so will allow you to review the possibilities of ETMoses, but not give you the possibility to edit the LES. You can find specific instructions on how to review a LES in [Step 3](https://github.com/quintel/etmoses/wiki/Quick-start-guide/_edit#step-3-explore-your-les) of this guide.
+
+The following steps describe how you can create your own LES.
 
 # Step 1: Creating the national context
 
@@ -93,9 +99,3 @@ When scaling your testing ground scenario up to national size, the changes in nu
 The ETM makes it possible to merge multiple scenarios. If you, for example, want to see what the national energy system will look like when half of the system is like your local energy system and the other half remains the way it currently is you can merge these scenarios in the ETM. In order to do so, you go to `Settings -> Load scenario` and select the scenario that you would like to merge before hitting the `Merge` button. This opens the scenario merging interface where you can specify the weight or importance of the scenarios that you are merging. See the image below for an example of merging two scenarios with equal weight.
 
 ![image](https://github.com/quintel/etmoses/blob/master/documentation/images/20150413_merge.png)
-
-# Appendix: Open an existing LES
-
-As creating your own LES can be time consuming, you can also open an existing LES. This is done through the *Local Energy Solutions* menu as shown in the image below. You cannot edit a LES that was created by someone else. You can however clone the LES by hitting `Edit LES` and going to the `General` tab. Here you have the option to `Save As New Local Energy Solution`. Before you can do this, you will need an account for ETMoses. You can create an account by using the `Sign in` button and select `Sign up`. Once you have saved your LES you can proceed with step 3 of the Quick start guide above.
-
-![Open an existing LES](https://github.com/quintel/etmoses/blob/master/documentation/images/20160418-screenshot-open-existing-LES.png)
