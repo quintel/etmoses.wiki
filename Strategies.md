@@ -1,4 +1,6 @@
-ETMoses features a list of strategies which change the behaviour of the technologies in your local energy solution (LES). 
+ETMoses features a list of strategies which change the behaviour of the technologies in your local energy solution (LES). The strategies can be selected in the main page of ETMoses as shown in the image below.
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160705-screenshot-strategies.png)
 
 # List of definitions
 
