@@ -1,3 +1,5 @@
+The heat network is currently still in Beta and therefore only available on the [Beta server](https://beta-moses.energytransitionmodel.com).
+
 Roughly speaking the heat-network story could go as follows:
 * The user sets a certain percentage of heat-network use in the ETM:
 <img width="456" alt="energy_transition_model_-_your_free__independent__comprehensive__fact-based_scenario_builder_" src="https://cloud.githubusercontent.com/assets/1303760/15249660/06582c6c-1921-11e6-8d36-a60458eb1288.png">
