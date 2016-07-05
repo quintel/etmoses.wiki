@@ -26,3 +26,7 @@ Note that the heat network can also be supplied with heat from excesses in agric
 * The cost of the secondary infrastructure follows from the number of connections and some basic assumptions on the types of houses and the geography of the area.
 * After the user has specified which buffers are connected to the heat network and what sources feed the network, the heat-load can be calculated: the non-dispatchables (excess heat from electricity production and must-run) will input heat into the network (which has a certain buffer size), the demand will extract heat, the mismatch will be covered (if possible) by the dispatchables of the heat-network.
 * The load (supply and demand) is shown for the end-points of the network in a chart. Possibly, a year total chart shows the fractions of heat production from various sources.
+
+# Costs
+
+The costs of the different components in the heat network are based on expert data from Alliander. The spreadsheet with the resulting costs and the underlying analysis can be found [here](http://refman.energytransitionmodel.com/publications/2039).
