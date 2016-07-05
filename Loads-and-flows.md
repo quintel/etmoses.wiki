@@ -28,6 +28,6 @@ ETMoses allows the user to apply several strategies to mitigate potential conges
 
 # Loads on the gas network
 
-The gas network follows a different topology that the electricity network (see [[gas networks]] for more details); only the end-points are the same. The load on the gas network can be viewed by going to the `Gas load` tab.
+The gas network follows a different topology that the electricity network (see [[gas network]] for more details); only the end-points are the same. The load on the gas network can be viewed by going to the `Gas load` tab.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-gas-loads.png)
