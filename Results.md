@@ -1,13 +1,2 @@
-## Calculating load
+The ETMoses results can be divided in two main categories: technical and financial. The results are recalculated every time the user changes the technical or financial input parameters. The technical results consists of loads on and flow through the three networks that are modelled in ETMoses (electricity, gas and heat); more details on these can be found in the [[loads and flows]] section. One of the most important features of ETMoses is its ability to calculate business cases for the stakeholders involved in the local energy solution; the [[business cases]] section is dedicated to explaining the details of this.
 
-Now that you have connected all producing and consuming technologies to the network, the load on the network components can be calculated. 
-
-The resulting load-curves for each network component can be inspected by selecting the component in the network with a single mouse-click.
-
-![image](https://github.com/quintel/etmoses/blob/master/documentation/images/20150410_load_chart.png)
-
-Using the bottom panel of the chart, a specific time-window can be selected for closer inspection of the load.
-
-If a capacity has been specified for a component of the network and if the load exceeds that capacity for at least one time-step in the calculation, the component is colored red. The capacity is also shown in the load chart.
-
-![image](https://github.com/quintel/etmoses/blob/master/documentation/images/20150410_load_chart_capacity.png)
