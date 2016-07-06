@@ -24,7 +24,7 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
   - Hybrid heat pump space heater
 - Flexibility technologies
   - Battery
-  - Power-to-gas
+  - [Power-to-gas] (https://github.com/quintel/etmoses/wiki/Power-to-gas)
   - Power-to-heat
 - Buffers
   - Buffer space heating
