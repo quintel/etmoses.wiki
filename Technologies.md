@@ -11,7 +11,7 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
   - Households space heater district heating
   - Households water heater district heating 
   - [Neighbourhood battery] (https://github.com/quintel/etmoses/wiki/Batteries#neighbourhood-battery-buurtbatterij)
-  - Residential PV
+  - [Residential PV] (https://github.com/quintel/etmoses/wiki/Solar-panels)
   - Other
 - [Gas technologies] (https://github.com/quintel/etmoses/wiki/Gas-technologies)
   - Households space heater combined network gas
