@@ -8,7 +8,6 @@ ETMoses can help to answer the following questions relevant in the discussions a
 
 In this section we describe how ETMoses takes the following aspects of gas infrastructure into account:
 
-* [User interface] (https://github.com/quintel/etmoses/wiki/Gas-network#user-interface)
 * [Yearly depreciation and maintenance cost of the gas network] (https://github.com/quintel/etmoses/wiki/Gas-network#yearly-depreciation-and-maintenance-cost-of-the-gas-network)
 * [Consumption of gas by various stakeholders (including possible costs)] (https://github.com/quintel/etmoses/wiki/Gas-network#consumption-of-gas-by-various-stakeholders-including-possible-costs)
 * [Production of gas by various stakeholders (including possible benefits)] (https://github.com/quintel/etmoses/wiki/Gas-network#production-of-gas-by-various-stakeholders-including-possible-benefits)
