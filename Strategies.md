@@ -1,3 +1,9 @@
+# Table of contents
+* [List of definitions] (https://github.com/quintel/etmoses/wiki/Strategies#list-of-definitions)
+* [Priority of strategies] (https://github.com/quintel/etmoses/wiki/Strategies#priority-of-strategies)
+* [Strategies] (https://github.com/quintel/etmoses/wiki/Strategies#strategies)
+
+
 ETMoses features a list of strategies which change the behaviour of the technologies in your local energy solution (LES). The strategies can be selected in the main page of ETMoses as shown in the image below. By hitting apply, the selected strategies will be applied to the entire LES, in other words to all nodes in that LES.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160705-screenshot-strategies.png)

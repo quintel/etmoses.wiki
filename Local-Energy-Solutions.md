@@ -1,5 +1,11 @@
 A Local Energy Solution (LES) is a locally defined energy system for which ETMoses performs load and financial calculations. A LES contains data on the local electricity,  gas and heat infrastructure as well as the technologies that are connected to these infrastructures. In addition, the user can define several strategies to deal with potential congestion of the electricity network as well as to make most use of locally produced electricity. Finally, one can specify market models and apply these to the stakeholders within the LES. ETMoses gives the resulting businesscase for these stakeholders.
 
+# Table of contents
+* [Scaling ETM scenarios to testing ground level] (https://github.com/quintel/etmoses/wiki/Local-Energy-Solutions#scaling-etm-scenarios-to-testing-ground-level)
+* [Connecting technologies to the network] (https://github.com/quintel/etmoses/wiki/Local-Energy-Solutions#connecting-technologies-to-the-network)
+* [Loads, flows and business cases] (https://github.com/quintel/etmoses/wiki/Local-Energy-Solutions#loads,-flows-and-business-cases)
+* [Editing your LES] (https://github.com/quintel/etmoses/wiki/Local-Energy-Solutions#editing-your-les)
+
 # Scaling ETM scenarios to testing ground level
 
 Every LES starts with a scaled scenario that is derived from a national scenario in the [Energy Transition Model](https://pro.energytransitionmodel.com)(ETM). The ETM allows you to create a new scenario or open an existing one. Such a scenario opens in the main interface of the ETM which looks as follows.
