@@ -4,7 +4,7 @@ ETMoses can help to answer the following questions relevant in the discussions a
 * For existing neighbourhoods: should we refurbish existing infrastructure?
 * How big are the investments in the electricity network that we can prevent if we keep the current gas network operational? And what would that cost?
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
-* What losses are associated with feeding in locally produced gas?
+* What losses are associated with feeding in locally produced gas and upgrading it to a higher pressure level in the case the capacity or demand in the area are not enough?
 
 In this section we describe how ETMoses takes the following aspects of gas infrastructure into account:
 
