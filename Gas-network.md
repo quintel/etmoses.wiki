@@ -13,6 +13,34 @@ In this section we describe how ETMoses takes the following aspects of gas infra
 * Production of gas by various stakeholders (including possible benefits)
 * Load on the gas network
 
+Before doing so, we will give a short overview of the user interface related to the gas network in ETMoses.
+
+# User interface
+
+When editing a LES, the user is shown the following gas asset list:
+
+![Gas asset list](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_asset_list.png)
+
+The user can select the assets at each pressure level and adjust their properties. The default parameters for these assets are derived from the total national gas assets scaled down to the number of gas connections in the LES. The research behind this is documented in this [spreadsheet](http://refman.energytransitionmodel.com/publications/2038).
+
+The acronyms used in the gas asset table are explained below:
+
+- pe_lp: a gas pipe at 100 mbar made out of PE
+- pvc_lp: a gas pipe at 100 mbar made out of PVC
+- steel_lp: a gas pipe at 100 mbar made out of steel
+These three are the most common used materials at the 100 mbar level. 
+
+- pe_hp: a gas pipe at 4 or 8 bar made out of PE
+- ductile_iron_hp: a gas pipe at 4 or 8 bar made out of ductile iron
+These together with the steel pipes are the most common used materials for gas pipes at 4 and 8 bar. 
+
+- as: afleverstation = delivery station
+- has: hoofd afleverstation = main delivery station
+For an explanation see this issue: https://github.com/quintel/etmoses/issues/984 
+
+- drs: drukregelstation = pressure control station
+The connector between 8 bar and 4 bar.  
+
 # Yearly depreciation and maintenance cost of the gas network
 
 Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
@@ -20,7 +48,7 @@ Similar to the depreciation costs of other technologies and assets, the deprecia
 depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
 ```
 Where the `om_costs_per_year` are the annual fixed operation and maintenance costs. The depreciation costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list:
-![Gas asset list](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_asset_list.png)
+
 
 
 The total depreciation costs per stakeholder are shown on the diagonal of the business case matrix:
