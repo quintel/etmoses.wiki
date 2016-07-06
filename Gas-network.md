@@ -4,7 +4,7 @@ ETMoses can help to answer the following questions relevant in the discussions a
 * For existing neighbourhoods: should we refurbish existing infrastructure?
 * How big are the investments in the electricity network that we can prevent if we keep the current gas network operational? And what would that cost?
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
-* What losses are associated with feeding in locally produced gas and upgrading it to a higher pressure level in the case the capacity or demand in the area is not enough?
+* What losses are associated with feeding in upgrading locally produced gas and  to a higher pressure level in the case the capacity or demand in the area is not enough?
 
 In this section we describe how ETMoses takes the following aspects of gas infrastructure into account:
 
@@ -118,7 +118,7 @@ In order to calculate the potential for storing gas and the losses associated wi
 
 * capacity for extraction (consumption) [kW]: The capacity of extraction is assumed to be unlimited
 * capacity for feed-in [kW]: The capacity for feed-in is limited by the installed capacity of compressors
-* losses for for feed-in [kW] due to need for compression: Losses are taken to be 3% per compression-step
+* losses for compression of feed-in [kW] due to capacity or demand contraints at the lower level: Losses are taken to be 3% per compression-step
 
 Contrary to the load calculation for electricity, there is no flexible network topology but rather a static 'stack' of buffers which communicate with each other. The gas topology can be visualised as follows:
 
