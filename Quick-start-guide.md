@@ -75,7 +75,7 @@ More information on how to create a LES can be found on the [[Local Energy Solut
 
 # Step 3: Explore your LES
 
-There is much to see once you have opened your LES. This quick start guide only describes the highlights; you can find more details in the [[Results]] section of this wiki. You are encouraged to explore the possibilities of ETMoses by changing technologies and parameters; you can always revert the changes you made.
+There is much to see once you have opened your LES. This quick start guide only describes the highlights; you can find more details in the [[Results]] section of this Wiki. You are encouraged to explore the possibilities of ETMoses by changing technologies and parameters; you can always revert the changes you made.
 
 ## Calculated  load on the network
 By default ETMoses shows you the load on the electricity network. It might take a while before the chart is loaded as ETMoses calculates the sum of the loads of all technologies for the entire year with a time resolution of 15 minutes.
