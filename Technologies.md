@@ -44,7 +44,7 @@ Each technology is described by a set of attributes which are listed below (see 
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160624-technology-matrix.png)
 
-The default values of these technologies have been researched by Quintel and their partners and are described in the subsections of the [[technology]] section. Not all attributes are applicable to all technologies and are therefore not selectable.
+The default values of these technologies have been researched by Quintel and their partners and are described in the subsections of the [[technologies]] section. Not all attributes are applicable to all technologies and are therefore not selectable.
 
 - **Profile**: a time profile describing the load that the technology exerts on the network (see [[profiles]] for more details)
 - **Output capacity [kW]**
