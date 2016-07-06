@@ -1,7 +1,11 @@
 [Introduction] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#introduction)
-[Step 1: creating the national context] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-1-creating-the-national-context)
+
+[Step 1: Creating the national context] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-1-creating-the-national-context)
+
 [Step 2: Create your LES] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-2-create-your-les)
+
 [Step 3: Explore your LES] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-3-explore-your-les)
+
 [Step 4: Scale up] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-4-scale-up)
 
 # Introduction
