@@ -1,3 +1,10 @@
+[Introduction] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#introduction)
+[Step 1: creating the national context] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-1-creating-the-national-context)
+[Step 2: Create your LES] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-2-create-your-les)
+[Step 3: Explore your LES] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-3-explore-your-les)
+[Step 4: Scale up] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-4-scale-up)
+
+# Introduction
 As the urgency of energy transition is becoming widely recognized, the energy debate is shifting from the global/national scope to a local one. ETMoses allows the various stakeholders to gain insights into the effects of the (local) energy transition. By giving insight into the total social business case of the different stakeholders and the limitations of local infrastructure, better informed choices can be made for efficient local energy systems.
 
 In order for ETMoses to compute meaningful business cases, a detailed description of the local energy situation needs to be made. Such so-called [[Local Energy Solutions]] (LES) is a locally defined energy system for which ETMoses performs load and financial calculations. A LES contains data on the local electricity,  gas and heat infrastructure as well as the technologies that are connected to these infrastructures. In addition, the user can define several strategies to deal with potential congestion of the electricity network as well as to make most use of locally produced electricity. Finally, one can specify market models and apply these to the stakeholders within the LES. ETMoses gives the resulting business case for these stakeholders.
