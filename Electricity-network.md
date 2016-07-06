@@ -1,4 +1,4 @@
-On the level of a typical local energy solution (LES), the network consists of one or several medium-voltage (MV) networks which support several low-voltage (LV) networks (see Figure 1 below for an example of a network topology).
+On the level of a typical local energy solution (LES), the electricity network consists of one or several medium-voltage (MV) networks which support several low-voltage (LV) networks (see Figure 1 below for an example of a network topology).
 
 ![image](https://github.com/quintel/etmoses/blob/master/documentation/images/network.png "Example of a network")
 
