@@ -9,6 +9,7 @@ The resulting business case is displayed at two places in the ETMoses interface:
 1. Under the `Business case` tab, as can be seen in the image below. The table summarizes the business case as a result of depreciation costs and all financial relations in the market model.
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-business-case.png)
 Here you can also compare the business case for your LES with that of another LES. This allows you to see the effect of different technologies, strategies and market models and decide on the best future for you local energy system.
+
 2. Under the `Business case` tab when editing a LES. An example of the table that can be found there is shown below. This table gives more insight into the payments from one stakeholder to another. In addition, the depreciation costs for all technologies in the nodes belonging to a specific stakeholder are shown. Finally, you can add freeform costs, e.g. to take un-modelled avoided costs into account. These freeform costs are shown as the `Correction` in the business case table described under 1.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
