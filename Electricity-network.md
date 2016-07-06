@@ -1,3 +1,8 @@
+# Table of contents
+* [Topologies] (https://github.com/quintel/etmoses/wiki/Topologies#Topologies)
+* [Calculating loads] (https://github.com/quintel/etmoses/wiki/Topologies#Calculating-loads)
+* [Mitigate network congestion] (https://github.com/quintel/etmoses/wiki/Topologies#Mitigate-network-congestion)
+
 On the level of a typical local energy solution (LES), the electricity network consists of one or several medium-voltage (MV) networks which support several low-voltage (LV) networks (see Figure 1 below for an example of a network topology).
 
 ![image](https://github.com/quintel/etmoses/blob/master/documentation/images/network.png "Example of a network")
