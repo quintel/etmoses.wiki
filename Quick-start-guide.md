@@ -1,4 +1,4 @@
-## Table of contents
+# Table of contents
 * [Introduction] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#introduction)
 * [Step 1: Creating the national context] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-1-creating-the-national-context)
 * [Step 2: Create your LES] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-2-create-your-les)
