@@ -28,7 +28,7 @@ Each node in the topology of a local energy solution can be assigned to a stakeh
 
 # Measures
 
-1. **Annual maximum kW load ("contracted")**: ETMoses determines the maximum load exterted on the network by the stakeholder in kW; this measure only works with a fixed price, which should be interpreted as the price per kW.
+1. **Annual maximum kW load**: ETMoses determines the maximum load exterted on the network by the stakeholder in kW; this measure only works with a fixed price, which should be interpreted as the price per kW.
 2. **Flexibility potential**: flexibility is defined as the difference in load on the network *without* and *with* strategies applied. The flexibility potential is defined as the average value of this difference troughout. If you use this measure, a price will be assigned to this potential, which does not necessarily that this flexibility has to be realised. The assigned price should be interpreted as a price per kWh and can be fixed, follow a price curve or follow the merit order price.
 3. **Flexibility realised**: flexibility is defined as the difference in load on the network *without* and *with* strategies applied. The assigned price should be interpreted as a price for this realised flexibility per kWh and can be fixed, follow a price curve or follow the merit order price.
 4. **Instantaneous load**: ETMoses determines the instantaneous load on the network caused by the stakeholder and assigns a price to this load at every timestep. This price can be fixed, or follow a (merit) price curve.
