@@ -38,6 +38,23 @@ All other electrical technologies (like lighting, appliances, etc.) are aggregat
 
 The subsections in this part of the Wiki describe the technologies in more detail.
 
+# Attributes
 
-The meaningfulness of the results from ETMoses highly depends on the quality of the input data. Generally speaking this input data consists of technical and financial specifications for the various technologies that can be used in ETMoses as well as time profiles for the time depending parameters like load, price and behavior. Users can change specifications and add their own profiles or use the defaults available in ETMoses. You can find more details about the [[modelling approach]] of ETMoses in its dedicated section; documentation on the technologies, default parameters and sources behind the data can be found in the subsection of the [[technologies]] section.
+Each technology is described by a set of attributes which are listed below (see image below).
 
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160624-technology-matrix.png)
+
+The default values of these technologies have been researched by Quintel and their partners and are described in the subsections of the [[technology]] section. Not all attributes are applicable to all technologies and are therefore not selectable.
+
+- **Profile**: a time profile describing the load that the technology exerts on the network (see [[profiles]] for more details)
+- **Output capacity [kW]**
+- **Input capacity (electricity) [kW]** 
+- **Units**: number of units installed of this technology; all other attributes need to be specified for *one* unit of this technology 
+- **O&M costs for ccs per full load hour**: operation & maintenance costs for carbon capture & storage per full load hour
+- **O&M Costs per year**: operation & maintenance per year
+- **Technical lifetime**
+- **Demand [kWh]**: amount of energy produced or consumed annually by the technology
+- **Volume [kWh]**: amount of energy that can be stored in the technology
+- **Initial investment**: investment costs per unit of the technology
+- **O&M costs per full load hour*: operation & maintenance costs per full load hour
+- **COP / Efficiency**: coefficient of performance or efficiency of the technology as a decimal number
