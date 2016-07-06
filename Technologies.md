@@ -25,7 +25,7 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
 - Flexibility technologies
   - [Battery] (https://github.com/quintel/etmoses/wiki/Batteries#)
   - [Power-to-gas] (https://github.com/quintel/etmoses/wiki/Power-to-gas)
-  - Power-to-heat
+  - [Power-to-heat] (https://github.com/quintel/etmoses/wiki/Power-to-heat)
 - [Buffers] (https://github.com/quintel/etmoses/wiki/Buffers)
   - Buffer space heating
   - Buffer hot water
