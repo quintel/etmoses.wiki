@@ -16,7 +16,7 @@ As the urgency of energy transition is becoming widely recognized, the energy de
 
 In order for ETMoses to compute meaningful business cases, a detailed description of the local energy situation needs to be made. Such so-called [[Local Energy Solutions]] (LES) is a locally defined energy system for which ETMoses performs load and financial calculations. A LES contains data on the local electricity,  gas and heat infrastructure as well as the technologies that are connected to these infrastructures. In addition, the user can define several strategies to deal with potential congestion of the electricity network as well as to make most use of locally produced electricity. Finally, one can specify market models and apply these to the stakeholders within the LES. ETMoses gives the resulting business case for these stakeholders.
 
-Creating a LES can be a time consuming process. This quick start guide is intended to guide the user to a meaningful LES in as fews steps as possible, leaving out some of the details. These details are reported in separate sections of this wiki that can be accessed through the menu on the right or through direct links in this quick start guide.
+Creating a LES can be a time consuming process. This quick start guide is intended to guide the user to a meaningful LES in as fews steps as possible, leaving out some of the details. These details are reported in separate sections of this Wiki that can be accessed through the menu on the right or through direct links in this quick start guide.
 
 It is possible to open an existing LES by selecting one of the LESses from the [Previously saved Local Energy Solutions](https://moses.energytransitionmodel.com/testing_grounds) list. Doing so will allow you to review the possibilities of ETMoses, but not give you the possibility to edit the LES. You can find specific instructions on how to review a LES in [Step 3](https://github.com/quintel/etmoses/wiki/Quick-start-guide/_edit#step-3-explore-your-les) of this guide.
 
@@ -50,7 +50,7 @@ This opens the interface displayed below.
 You can chooses to include or exclude the industry-, agriculture- and energy sector from your LES. If you choose to include a sector, this sector is scaled with the same scaling factor described above. Once you have scaled your scenario, you can continue to edit your local scenario by adding, for example, more electric vehicles and solar panels. More information about the scaling of your scenario can be found in the page [[Local Energy Solutions]]. 
 
 ## Open your scenario in ETMoses
-Once you have finished you local scenario, you can open this scenario In ETMoses and start creating a LES from it. You can open your scenario in ETMoses by selecting `Settings -> Save and open as local energy solution`. This transfers all relevant technologies from your scenario to your LES. Not all technologies are modelled explicitly in ETMoses. For details on which technologies are included, see [[Technologies]].
+Once you have finished you local scenario, you can open this scenario in ETMoses and start creating a LES from it. You can open your scenario in ETMoses by selecting `Settings -> Save and open as local energy solution`. This transfers all relevant technologies from your scenario to your LES. Not all technologies are modelled explicitly in ETMoses. For details on which technologies are included, see [[Technologies]].
 
 ![Open a local scenario as a new LES](https://github.com/quintel/etmoses/blob/master/documentation/images/20160601-screenshot-open-LES.png)
 
