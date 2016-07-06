@@ -1,3 +1,4 @@
+## Table of contents
 [Introduction] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#introduction)
 
 [Step 1: Creating the national context] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-1-creating-the-national-context)
@@ -7,6 +8,7 @@
 [Step 3: Explore your LES] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-3-explore-your-les)
 
 [Step 4: Scale up] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-4-scale-up)
+[Step 5: Merge your national scenario with another scenario or scenarios] ((https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-5-merge-your-national-scenario-with-another-scenario-or-scenarios)
 
 # Introduction
 As the urgency of energy transition is becoming widely recognized, the energy debate is shifting from the global/national scope to a local one. ETMoses allows the various stakeholders to gain insights into the effects of the (local) energy transition. By giving insight into the total social business case of the different stakeholders and the limitations of local infrastructure, better informed choices can be made for efficient local energy systems.
