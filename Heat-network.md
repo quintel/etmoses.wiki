@@ -48,7 +48,7 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 - The distance to the source(s) is used to calculate the costs of primary infrastructure (the transmission pipe between the source(s) and the secondary (distribution) network)
 - Investment costs are used to determine for the (fixed) cost of heat in EUR/kWh
 - O&M costs can be used to quantify the yearly cost for the sources (which the owner must pay)
-- The cost of the secondary infrastructure follows from the number of connections and some basic assumptions on the types of houses and the geography of the area.
+- The cost of the secondary  infrastructure (distribution) follows from the number of connections and some basic assumptions on the types of houses and the geography of the area.
 - After the user has specified which buffers are connected to the heat network and what sources feed the network, the heat-load is calculated: the non-dispatchables (excess heat from electricity production and must-run) will input heat into the network (which has a certain buffer size), the demand will extract heat, the mismatch will be covered (if possible) by the dispatchables of the heat-network.
 
 ## Heat load
