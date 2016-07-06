@@ -97,4 +97,4 @@ You can always change the parameters of your LES by hitting the `Edit LES` butto
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-edit-LES.png)
 
-Here you can adjust all parameters of your LES. The technologies have been described above and their default parameters are described in the subsections of the [[technologies]] section. The [[topologies]], [[market models]] and [[business cases]] are described elsewhere. ETMoses also models the gas and heat network, albeit in a different way than the electricity network. The details of these networks are described in [[gas networks]] and [[heat networks]] respectively.
+Here you can adjust all parameters of your LES. The technologies have been described above and their default parameters are described in the subsections of the [[technologies]] section. The [[topologies]], [[market models]] and [[business cases]] are described elsewhere. ETMoses also models the gas and heat network, albeit in a different way than the electricity network. The details of these networks are described in [[gas network]] and [[heat network]] respectively.
