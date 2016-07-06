@@ -16,4 +16,4 @@ Technologies, networks, strategies and market models will all affect the busines
 
 ETMoses is constantly evolving, either by new features being added or existing ones being improved. You can keep track of the current developments by looking at the [list of open GitHub issues](https://github.com/quintel/etmoses/issues). This wiki will be updated to reflect these changes and can therefore be considered as a living document.
 
-ETMoses is free, open source and open data. In case you have questions or comments or would like to attend a workshop, you can contact us through the [Quintel website](http://www.quintel.com/contact).
+ETMoses is free, open source and open data. In case you have questions or comments or would like to attend a workshop, you can contact Quintel, the developers of ETMoses, through the [Quintel website](http://www.quintel.com/contact).
