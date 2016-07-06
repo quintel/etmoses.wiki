@@ -26,7 +26,7 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
   - Battery
   - [Power-to-gas] (https://github.com/quintel/etmoses/wiki/Power-to-gas)
   - Power-to-heat
-- Buffers
+- [Buffers] (https://github.com/quintel/etmoses/wiki/Buffers)
   - Buffer space heating
   - Buffer hot water
 
