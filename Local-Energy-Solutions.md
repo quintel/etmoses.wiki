@@ -2,12 +2,15 @@ A Local Energy Solution (LES) is a locally defined energy system for which ETMos
 
 # Scaling ETM scenarios to testing ground level
 
-Every scaled scenario starts with a national scenario in the [Energy Transition Model](https://pro.energytransitionmodel.com). The Energy Transition Model allows you to create a new scenario or open an existing one. 
+Every LES starts with a scaled scenario that is derived from a national scenario in the [Energy Transition Model](https://pro.energytransitionmodel.com)(ETM). The ETM allows you to create a new scenario or open an existing one. Such a scenario opens in the main interface of the ETM which looks as follows.
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160601-screenshot-etm.png)
+
+The ETM contains around 300 sliders that allow you to change as many parameters of the energy system. Specific instructions on how to use the ETM can be found in its own [documentation](https://github.com/quintel/documentation) repository.
 
 ## Scaling the national scenario to testing ground level
 
-
-Upon reaching the "Scale this scenario" page, you have the option to choose how many residences will be present in the scaled testing ground scenario (see Figure 1 below).
+The next step in the process is to scale the size of your local energy system. This can be done by selecting `Scale this scenario` under the `Settings` menu. Upon reaching the "Scale this scenario" page, you have the option to choose how many residences will be present in the scaled testing ground scenario (see Figure 1 below).
 
 ![image](https://github.com/quintel/etmoses/blob/master/documentation/images/Testing_ground.png)
 > Figure 1. The scaling interface. Number of residences and sectors can be chosen.
@@ -55,8 +58,7 @@ The interface for the testing ground scenario is identical to the [standard ETM 
 
 # Connecting technologies to the network
 
-Before
-After the characteristics of the network have been specified, you can connect the various technologies in the testing ground to the network by editing the **technology matrix**. This matrix lists all technologies in rows and their technical properties and connections to the network in columns:
+Once you are satisfied with your local energy system, you can start creating a Local Energy Solution by coupling it to a network topology and market model. These are described in their respective section of this Wiki ([[topologies]] and [[market models]]). This is done by selecting `Save and open as local energy solution`, which will open a new interface. After the characteristics of the network have been specified, you can connect the various technologies in the testing ground to the network by editing the **technology matrix**. This matrix lists all technologies in rows and their technical properties and connections to the network in columns:
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160624-technology-matrix.png)
 
