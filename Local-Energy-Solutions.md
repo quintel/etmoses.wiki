@@ -2,7 +2,10 @@ A Local Energy Solution (LES) is a locally defined energy system for which ETMos
 
 # Scaling ETM scenarios to testing ground level
 
+Every scaled scenario starts with a national scenario in the [Energy Transition Model](https://pro.energytransitionmodel.com). The Energy Transition Model allows you to create a new scenario or open an existing one. 
+
 ## Scaling the national scenario to testing ground level
+
 
 Upon reaching the "Scale this scenario" page, you have the option to choose how many residences will be present in the scaled testing ground scenario (see Figure 1 below).
 
@@ -25,7 +28,7 @@ All energy in the national scenario will be multiplied by 0.00001 to get the tes
 
 Note: It may happen that scaling results in fractional numbers (e.g., 123.4 combi boilers.). In those cases, the number will be rounded to the closest integer. Exceptions to this rule are large power plants. It is possible to place 0.3 nuclear power plants in the testing ground.
 
-# Excluding sectors from the testing ground
+## Excluding sectors from the testing ground
 
 There are some sectors in the ETM that are less relevant for small-scale pilot projects:
 
@@ -44,14 +47,15 @@ The scaled scenario still has most of its properties equal to the national scena
 The interface for the testing ground scenario is identical to the [standard ETM interface](../general/Interface.md) with some modifications:
 
 * The sectors excluded in the scaling step (optional) are removed from the interface
-* The "other" sector (this is a statistical residual and irrelevant to the pilot)
-* The section on storage (it will be replaced by more detailed calculations on testing ground level)
+* The "other" sector (this is a statistical residual and irrelevant for the LES)
+* The section on storage (it will be replaced by more detailed calculations for the LES)
 * The section on production of primary energy carriers is removed
-* The section on network costs (it is replaced by the more detailed calculations on testing ground level)
+* The section on network costs (it is replaced by the more detailed calculations for the LES)
 * The section on fuel chain emissions is omitted
 
 # Connecting technologies to the network
 
+Before
 After the characteristics of the network have been specified, you can connect the various technologies in the testing ground to the network by editing the **technology matrix**. This matrix lists all technologies in rows and their technical properties and connections to the network in columns:
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160624-technology-matrix.png)
