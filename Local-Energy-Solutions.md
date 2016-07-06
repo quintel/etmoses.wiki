@@ -47,7 +47,7 @@ However, if you choose to include these sectors in the testing ground scenario, 
 
 The scaled scenario still has most of its properties equal to the national scenario that it originated from. The percentage of electric cars, or the number of solar panels is per household is still the same. You can now use the familiar professional interface of the ETM to update your testing ground scenario.
 
-The interface for the testing ground scenario is identical to the [standard ETM interface](../general/Interface.md) with some modifications:
+The interface for the testing ground scenario is identical to the standard ETM interface with some modifications:
 
 * The sectors excluded in the scaling step (optional) are removed from the interface
 * The "other" sector (this is a statistical residual and irrelevant for the LES)
@@ -58,18 +58,43 @@ The interface for the testing ground scenario is identical to the [standard ETM 
 
 # Connecting technologies to the network
 
-Once you are satisfied with your local energy system, you can start creating a Local Energy Solution by coupling it to a network topology and market model. These are described in their respective section of this Wiki ([[topologies]] and [[market models]]). This is done by selecting `Save and open as local energy solution`, which will open a new interface. After the characteristics of the network have been specified, you can connect the various technologies in the testing ground to the network by editing the **technology matrix**. This matrix lists all technologies in rows and their technical properties and connections to the network in columns:
+Once you are satisfied with your local energy system, you can start creating a Local Energy Solution by coupling it to a network topology and market model. These are described in their respective section of this Wiki ([[topologies]] and [[market models]]). This coupling is done by selecting `Save and open as local energy solution`, which will open a new interface shown below.
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160418-screenshot-create-LES.png)
+
+You can choose a topology and market model from the drop-down menu. The scenario ID is filled out automatically. Hitting `Continue...` will couple the technologies from the local energy scenario to the end-points of the selected topology. The technologies are listed in a technology matrix and grouped by the various end-points in the topology as shown in the image below.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160624-technology-matrix.png)
 
-The columns of the technology matrix have the following meaning:
+Each technology is described by a set of attributes which are listed below. The default values of these technologies have been researched by Quintel and their partners and are described in the subsections of the [[technologies]] section. Not all attributes are applicable to all technologies and are therefore not selectable.
 
-* technology: the name of a technology (or base-load) as it will appear on screen
-* connection: the end-point of the network that the technology or base-load is connected to
-* capacity: the capacity of the technology. This is used to scale the **load profiles for technologies**. NOTE: for producing technologies, the capacity must be negative
-* demand: the yearly demand of the household. This is used to scale the **base-load profiles**
-* investment: the investment costs in euros
-* load profile: the 'key' of the load (or base-load) profile. Every profile is uniquely identified by its key which can be specified when creating the profile (see below)
-* type: the technology in the ETM that a technology corresponds with. This is used to automatically assign the correct load profile from the load-profile library (see below). The base-load profiles use the special key 'base_load'
+- **Profile**: a time profile describing the load that the technology exerts on the network (see [[profiles]] for more details)
+- **Output capacity [kW]**
+- **Input capacity (electricity) [kW]** 
+- **Units**: number of units installed of this technology; all other attributes need to be specified for *one* unit of this technology 
+- **O&M costs for ccs per full load hour**: operation & maintenance costs for carbon capture & storage per full load hour
+- **O&M Costs per year**: operation & maintenance per year
+- **Technical lifetime**
+- **Demand [kWh]**: amount of energy produced or consumed annually by the technology
+- **Volume [kWh]**: amount of energy that can be stored in the technology
+- **Initial investment**: investment costs per unit of the technology
+- **O&M costs per full load hour*: operation & maintenance costs per full load hour
+- **COP / Efficiency**: coefficient of performance or efficiency of the technology as a decimal number
 
-Note that the technical properties of the technologies are given by the ETM. Admin users can change technical properties but this may result in local scenario's that cannot be translated back to the national ETM.
+Note that you can change these attributes to fit your own needs. However, when you scale your scenario back into a national scenario (see [the Quick start guide](https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-4-scale-up) on how to do so, these changed attributes will be ignored.
+
+You can add as many technologies as you want using the `Add` button that is available for each end-point. Note that the heating technologies need to be connected to a buffer and cannot operate stand-alone. You can also add a neighbourhood battery, which is not available in the Energy Transition Model and will therefore not be added automatically.
+
+Once you are satisfied with the way the technologies on are connected to the network, you can hit the `Create local energy solution` button at the bottom of the page. Do not forget to give the LES a recognizable name. You can always revisit the choices you regarding the topology, market model or technologies, by editing your LES under the `Edit LES` button.
+
+# Loads, flows and business cases
+
+ETMoses calculates the loads on the various nodes in the electricity network and the pressure levels in the gas network as a results of the topology and the connected technologies. You can review the loads on these node by clicking on them. The loads and flows on the gas and heat networks (the latter is currently only available on the [Beta server](https://beta-moses.energytransitionmodel.com)) are shown in their respective tabs. The final tab show the business case of all stakeholders in the LES. More details on the results of ETMoses can be found in the [[results]] section.
+
+# Editing your LES
+
+You can always change the parameters of your LES by hitting the `Edit LES` button. This opens a new window, a screenshot of which is shown below.
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-edit-LES.png)
+
+Here you can adjust all parameters of your LES. The technologies have been described above and their default parameters are described in the subsections of the [[technologies]] section. The [[topologies]], [[market models]] and [[business cases]] are described elsewhere. ETMoses also models the gas and heat network, albeit in a different way than the electricity network. The details of these networks are described in [[gas networks]] and [[heat networks]] respectively.
