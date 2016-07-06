@@ -1,7 +1,7 @@
 Creating a LES from a scaled scenario in the Energy Transition Model couples the technologies in that scenario to the chosen network topology. All technologies are taken into account in ETMoses, but not all are modelled explicitly. ETMoses models the following technologies explicitly:
 
 - Electrical technologies
-  - Electric car
+  - [Electric car] (https://github.com/quintel/etmoses/wiki/Electric-vehicles)
   - Heat pump for hot water (air)
   - Heat pump for hot water (ground)
   - Heat pump for space heating (air)
