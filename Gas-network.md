@@ -73,7 +73,7 @@ In this section we detail how the flow of gas impacts the load on the gas infras
 
 ### Topology
 The topology of the gas-network is very much circular/meshed: 
-![et-moses__voorbereiding_sparringsessie_ontwikkeling_gasinfra_-_chael_kruip_quintel_com_-_quintel_intelligence_mail](https://cloud.githubusercontent.com/assets/1303760/13667067/0bfba1b0-e6b5-11e5-8f8d-08b131a2ba1f.png)
+![et-moses__voorbereiding_sparringsessie_ontwikkeling_gasinfra_-_chael_kruip_quintel_com_-_quintel_intelligence_mail](https://github.com/quintel/etmoses/blob/master/documentation/images/20160705_gas_flow_levels.png)
 
 Many routes can be taken from one point in the network to another. This suggests the following simplifying assumption: we describe the gas network primarily by its different pressure-levels. 
 
