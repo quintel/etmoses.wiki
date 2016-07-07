@@ -47,7 +47,7 @@ The above YML file can be translated into a visual network as seen below:
 
 ## Specifying properties of network components
 
-The capacities (and other properties) of transformers between MV  and LV networks can be specified by changing their attributes in the network YML:
+The capacities (and other properties) of transformers between MV  and LV networks can be specified by changing their attributes in the network YML. For all the attributes  of nodes look at the section [Attributes](https://github.com/quintel/etmoses/wiki/Topologies#attributes)
 
 ```
 ---
