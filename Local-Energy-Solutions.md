@@ -91,7 +91,7 @@ Note that you can change these attributes to fit your own needs. However, when y
 
 You can add as many technologies as you want using the `Add` button that is available for each end-point. Note that the heating technologies need to be connected to a buffer and cannot operate stand-alone. You can also add a neighbourhood battery, which is not available in the Energy Transition Model and will therefore not be added automatically.
 
-Once you are satisfied with the way the technologies on are connected to the network, you can hit the `Create local energy solution` button at the bottom of the page. Do not forget to give the LES a recognizable name. You can always revisit the choices you regarding the topology, market model or technologies, by editing your LES under the `Edit LES` button.
+Once you are satisfied with the way the technologies are connected to the network, you can hit the `Create local energy solution` button at the bottom of the page. Do not forget to give the LES a recognizable name. You can always revisit the choices you regarding the topology, market model or technologies, by editing your LES under the `Edit LES` button.
 
 # Loads, flows and business cases
 
