@@ -87,7 +87,7 @@ Each technology is described by a set of attributes which are listed below. The 
 - **O&M costs per full load hour*: operation & maintenance costs per full load hour
 - **COP / Efficiency**: coefficient of performance or efficiency of the technology as a decimal number
 
-Note that you can change these attributes to fit your own needs. However, when you scale your scenario back into a national scenario (see [the Quick start guide](https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-4-scale-up) on how to do so, these changed attributes will be ignored.
+Note that you can change these attributes to fit your own needs. However, when you scale your scenario back into a national scenario (see [the Quick start guide](https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-4-scale-up) on how to do so), these changed attributes will be ignored.
 
 You can add as many technologies as you want using the `Add` button that is available for each end-point. Note that the heating technologies need to be connected to a buffer and cannot operate stand-alone. You can also add a neighbourhood battery, which is not available in the Energy Transition Model and will therefore not be added automatically.
 
