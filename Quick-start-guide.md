@@ -87,7 +87,7 @@ The resulting business case for all stakeholders in a LES will most likely be de
 You can try to negotiate the fact that some end-points exceed their capacity by applying several pre-defined strategies. These strategies can be selected under the `Customise technology behaviour` button. More details on these strategies can be found in the [[Strategies]] section of this Wiki.
 
 ## Editing your LES
-You can always edit the technologies, profiles, topology and market model by hitting the `Edit LES` button.
+You can always edit the technologies, profiles, topology and market model by hitting the `Edit LES` button. There you can adjust all parameters of your LES. The technologies have been described above and their default parameters are described in the subsections of the [[technologies]] section. The [[topologies]], [[market models]] and [[business cases]] are described elsewhere. ETMoses also models the gas and heat network, albeit in a different way than the electricity network. The details of these networks are described in [[gas network]] and [[heat network]] respectively.
 
 
 # Step 4: Scale up
