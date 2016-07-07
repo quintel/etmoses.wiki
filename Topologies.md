@@ -22,7 +22,7 @@ For applications in a LES, the MV and LV network(s) are most relevant. The HV ne
 * The number of direct connections to the MV net (for wind-turbines or larger CHP)
 ...
 
-For details on the syntax of the topology file and all the attributes of the network components please consult the [topology syntax page](https://github.com/quintel/etmoses/wiki/Topologies#the-topology-yaml).
+For details on the syntax of the topology file and all the attributes of the network components please consult the [topology syntax](https://github.com/quintel/etmoses/wiki/Topologies#the-topology-yaml) section below.
 
 An example of a simple network in YML format is given below:
 
