@@ -76,7 +76,7 @@ The convention for units is as follows:
 
 # The topology YAML
 
-As we have seen in the [topology documentation page](https://github.com/quintel/documentation/blob/master/etmoses/topology.md), a network structure can be defined in YAML format:
+As we have seen in the [topology documentation](https://github.com/quintel/etmoses/wiki/Topologies) above, a network structure can be defined in YAML format:
 
 ```
 ---
