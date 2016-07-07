@@ -27,7 +27,7 @@ It is possible to explicitly exclude the following sectors from the testing grou
 * Energy sector (included by default but with scaled down numbers)
 * Industry (excluded by default)
 
-Scaling of the national scenario to testing ground size happens as follows: all production and demand of energy is reduced by a fixed factor, which is the specified value for the scaling variable divided by the *original* value of the scaling variable.
+Scaling of the national scenario to testing ground size happens as follows: all production and demand of energy is reduced by a fixed factor, which is the specified value for the scaling variable divided by the *original* value of the scaling variable. 
 
 If the national scenario, for instance, contains 10 million residences and your testing ground contains only 100 residences the scaling factor is given by:
 
@@ -48,6 +48,8 @@ There are some sectors in the ETM that are less relevant for small-scale pilot p
 You can exclude these from your testing ground by using the checkboxes in the scaling interface. This means that these sectors will have no energy demand or production, and are omitted from the interface.
 
 However, if you choose to include these sectors in the testing ground scenario, their energy demand and production will be scaled with the scaling factor as described above.
+
+Note that when you have created a local energy solution from a scaled scenario that does not include the energy sector, selecting the merit price will not give meaningful results as the merit order is not available.
 
 ## Adapting the testing ground scenario
 
