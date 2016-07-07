@@ -4,6 +4,12 @@ Two types of costs are taken into account in the business case:
 - depreciation costs
 - costs as a result of the financial relations defined in the [[market models]]
 
+The depreciation costs are calculated as follows:
+```
+depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
+```
+where the `initial_investment`, `technical_lifetime` and `om_costs_per_year` are the initial investment costs, the technical lifetime and the annual fixed operation and maintenance, as defined for each technology and for the assets in the electricity, gas and heat network. The depreciation costs are added to the business cases for the stakeholder(s) which own(s) (part of) these technologies and/or networks.
+
 The resulting business case is displayed at two places in the ETMoses interface:
 
 1. Under the `Business case` tab, as can be seen in the image below. The table summarizes the business case as a result of depreciation costs and all financial relations in the market model.
