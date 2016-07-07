@@ -42,6 +42,8 @@ Each node in the topology of a local energy solution can be assigned to a stakeh
 12. **Number of gas connections**: assign a price for the number of gas connections at the node(s) corresponding to the stakeholder (this measure only works with a fixed price).
 13. **Number of heat connections**: assign a price for the number of heat connections at the node(s) corresponding to the stakeholder (this measure only works with a fixed price).
 
+At present, the system operators charge their customers for having an electricity and gas connection. This periodic charge is called the capacity tariff and covers the depreciation costs and operation and maintenance costs in the associated networks. Real-life values can be found on the [Liander website](https://www.liander.nl/consument/aansluitingen/tarieven2016) (in Dutch), where *Stroom* means electricity, *Gas* means gas and *Periodieke tarieven* refers to this aforementioned capacity tariff.
+
 # Tariffs
 
 It is possible to select one of three tariffs for each financial relation in the market model. These three tariffs are:
