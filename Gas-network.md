@@ -138,8 +138,7 @@ The calculation steps are (for each time-step):
 5. go to the next level
 
 ## Visualisation
-Load on the gas network can be viewed at 15 minute values and as yearly totals. 
-
+Load on the gas network can be viewed at 15 minute values and as yearly totals. More details can be found in the [[loads and flows]] section.
 
 # APPENDIX
 
