@@ -61,7 +61,7 @@ The following aspects of the gas network are shown in this chart:
 
 The costs realted to the gas network assets and technologies are included in the general business case and also the gas transaction that you have included in your market model.
 
-## Yearly depreciation and maintenance cost of the gas network
+### Yearly depreciation and maintenance cost of the gas network
 
  An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
 ```
