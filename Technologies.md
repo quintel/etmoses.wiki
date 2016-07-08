@@ -28,7 +28,7 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
   - Households water heater network gas
   - Hybrid heat pump hot water (gas)
   - Hybrid heat pump space heater (gas)
-Heat
+- Heat
   - Households space heater district heating
   - Households water heater district heating 
 
