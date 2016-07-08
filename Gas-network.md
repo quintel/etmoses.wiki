@@ -1,3 +1,11 @@
+# Table of contents
+* [Introduction] (https://github.com/quintel/etmoses/wiki/Gas-network#introduction)
+* [Results] (https://github.com/quintel/etmoses/wiki/Gas-network#results)
+* [Further user input] (https://github.com/quintel/etmoses/wiki/Gas-network#further-user-input)
+* [Modelling approach] (https://github.com/quintel/etmoses/wiki/Gas-network#modelling-approach)
+
+# Introduction
+
 ETMoses can help to answer the following questions relevant in the discussions about gas-infrastructure:
 
 * When building a new neighbourhood: should we invest in gas infrastructure?
@@ -6,16 +14,9 @@ ETMoses can help to answer the following questions relevant in the discussions a
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
 * What losses are associated with feeding in upgrading locally produced gas and  to a higher pressure level in the case the capacity or demand in the area is not enough?
 
-In this section we describe how ETMoses takes the following aspects of gas infrastructure into account:
-
-* [Yearly depreciation and maintenance cost of the gas network] (https://github.com/quintel/etmoses/wiki/Gas-network#yearly-depreciation-and-maintenance-cost-of-the-gas-network)
-* [Consumption of gas by various stakeholders (including possible costs)] (https://github.com/quintel/etmoses/wiki/Gas-network#consumption-of-gas-by-various-stakeholders-including-possible-costs)
-* [Production of gas by various stakeholders (including possible benefits)] (https://github.com/quintel/etmoses/wiki/Gas-network#production-of-gas-by-various-stakeholders-including-possible-benefits)
-* [Load on the gas network] (https://github.com/quintel/etmoses/wiki/Gas-network#load-on-the-gas-network)
-
 Before doing so, we will give a short overview of the user interface related to the gas network in ETMoses.
 
-# User interface
+## User interface
 
 When editing a LES, the user is shown the following gas asset list:
 
@@ -41,48 +42,61 @@ For an explanation see this issue: https://github.com/quintel/etmoses/issues/984
 - drs: drukregelstation = pressure control station
 The connector between 8 bar and 4 bar.  
 
-# Yearly depreciation and maintenance cost of the gas network
+# Results
 
-Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
+## Yearly depreciation and maintenance cost of the gas network
+
+One of the main results of ETMoses are the calculated business cases. An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
 ```
 depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
 ```
 Where the `om_costs_per_year` are the annual fixed operation and maintenance costs. The depreciation costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list:
-
-
 
 The total depreciation costs per stakeholder are shown on the diagonal of the business case matrix:
 ![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs including fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
 
 NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
 
+## Loads and flows 
 
+Load on the gas network can be viewed at 15 minute values and as yearly totals; this load and flow chart can be found under the `Gas load` tab and looks like the example in the image below.
 
-# Consumption of gas by various stakeholders (including possible costs)
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-gas-loads.png)
+
+The following aspects of the gas network are shown in this chart:
+- **Losses**: how much energy is lost at the connector between the two pressure levels
+- **Feed-in**: how much fed-in gas is flowing through the connector between the two pressure levels
+- **Consumption**: how much consumed gas is flowing through the connector between the two pressure levels
+- **Deficit**: the deficit that occurs at the connector between the two pressure levels due to limited capacities
+- **Flaring**: how much gas has to be flared because of limited capacities of the network components
+
+# Further user input
+
+## Consumption of gas by various stakeholders (including possible costs)
 
 In this section we describe how the consumption of gas as a commodity by stakeholders is taken into account. To do this we need to explain how:
 * Gas-consumption is associated with a stakeholder
 * Gas-consumption is measured
 * Gas-consumption is taken into account in market models and business cases
 
-## Associating gas-consumption with stakeholders
+### Associating gas-consumption with stakeholders
 Consumption can take place at the lowest (125 millibar) pressure level of the gas network. An end-point of the electricity network topology is 'connected' to the gas network *if there is at least one gas-technology attached to that end-point*.
 
 The number of gas-connections is determined similarly to the number of connection for the electricity network: the number of base-load technologies is used as a proxy. 
 
-## Measuring gas-consumption
+### Measuring gas-consumption
 The user can add transactions in the Market Model based on gas-consumption by adding a new line and selecting gas-consumption as a measure:
 ![Gas consumption in the Market Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_consumption_transaction.png)
 
 The gas consumption is measured for all the end-nodes in the electricity topology which are also gas-connections (see previous section) which belong to the stakeholder which is selected under "measured at stakeholder".
 
-## Associating financial transactions to gas-consumption
+### Associating financial transactions to gas-consumption
 Gas-consumption transactions between stakeholders can be based on the following tariffs:
 * Fixed price
 * Price profile
 * Merit-order price (note that this is the electricity Merit-Order price!)
 
-# Production of gas by various stakeholders (including possible benefits)
+## Production of gas by various stakeholders (including possible benefits)
 
 Local production of gas can be fed into the network at the lowest (125 millibar) level by using a power-to-gas (P2G) installation. 
 
@@ -93,11 +107,11 @@ Gas-production transactions between stakeholders can be based on the following t
 * Price profile
 * Merit-order price (note that this is the electricity Merit-Order price!)
 
-# Load on the gas network
+# Modelling approach
 
 In this section we detail how the flow of gas impacts the load on the gas infrastructure. 
 
-## Modelling
+## Load on the gas network
 
 ### Topology
 The topology of the gas-network is very much circular/meshed: 
@@ -134,8 +148,5 @@ The calculation steps are (for each time-step):
 2. check sign of load
   * if net consumption, import from higher level and go to step 4, 
   * if net production, pressurise gas constrained by compressor capacity and subtract losses
-4. keep track of the size of the flow and the losses and store them
-5. go to the next level
-
-## Visualisation
-Load on the gas network can be viewed at 15 minute values and as yearly totals. More details can be found in the [[loads and flows]] section.
+3. keep track of the size of the flow and the losses and store them
+4. go to the next level
