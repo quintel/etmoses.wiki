@@ -1,1 +1,4 @@
-TBW
+ETMoses contains resistive heaters to supply space heating and hot water. As described in [[buffers]], these technologies need to be connected to a buffer. The default technical and cost attributes of these technologies have been researched extensively for the Energy Transition Model and can be found by following the links below.
+
+- [Households space heater electricity](https://github.com/quintel/etsource/blob/master/nodes/households/households_space_heater_electricity.converter.ad)
+- [Households water heater electricity](https://github.com/quintel/etsource/blob/master/nodes/households/households_water_heater_resistive_electricity.converter.ad)
