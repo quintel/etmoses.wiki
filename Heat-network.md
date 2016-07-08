@@ -5,6 +5,7 @@ Heat networks are an interesting alternative to providing space heating and hot 
 # Table of contents
 * [User interface] (https://github.com/quintel/etmoses/wiki/Heat-network#user-interface)
 * [Results] (https://github.com/quintel/etmoses/wiki/Heat-network#results)
+* [Modelling approach] (https://github.com/quintel/etmoses/wiki/Heat-network#modelling-approach)
 
 # User interface
 
