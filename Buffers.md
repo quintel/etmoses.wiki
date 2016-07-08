@@ -1,3 +1,19 @@
+All space heating and hot water demand in ETMoses is supplied through a so-called buffer. ETMoses contains two types of buffers; one for space heating and one for hot water, that can be added in the technology matrix. A profile has to be assigned to these buffers describing the space heating or hot water demand for each time step throughout the year. Several pre-defined profiles are available in ETMoses. In addition to a profile, a (storage) volume needs to be assigned to the buffer to describe how much energy the buffer can store. This volume can be `0` to represent the case when there is no buffer. The user can also assign cost to the buffer.
+
+Heat can be supplied to these buffers by the following heating technologies. Details of these technologies can be found in the respective sections of this Wiki.
+
+- Heat pumps
+- Electric heating technologies
+- Power to heat
+- Gas heating technologies
+- Heat network
+
+These technologies are either boosting or buffering. Boosting technologies fulfill the space heating or hot water demand instantly; buffering technologies fill the buffer, such that the energy content of the buffer can be used to fulfill the demand for space heating or hot water at a later moment. Several [[strategies]] are available to make efficient use of the available storage volume in the buffers.
+
+Note that hybrid heat pumps should be assigned their own buffer as discussed in more detail in https://github.com/quintel/etmoses/issues/1159.
+
+# Modelling approach
+
 Each household generally has **two** buffers that contain heat: one for space heating and one for domestic hot water consumption. 
 The buffers are linked to a demand/use profile which describes how much energy is requested by the household in every time step. This heat can be fulfilled by the buffer and/or other heating technologies. One or more technologies can be attached to a buffer to 'charge' it. The instantaneous temperature of the buffer can vary between T_min and T_max and is called "T_buffer".
 
