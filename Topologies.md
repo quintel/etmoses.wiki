@@ -85,7 +85,7 @@ Any component (node) of the network can have the following attributes:
 * `name`: a string which is enclosed in quotation marks (""). The 'name' attribute is the first one that needs to be specified and is preceded by a single dash.
 * `capacity`: the capacity of the network in kW
 * `investment_cost`: the cost of investment in EUR
-* `yearly_o_and_m_costs`: the yearly operational and management cost for a certain node.
+* `yearly_o_and_m_costs`: the yearly operational and management cost for a certain node in EUR.
 * `technical_lifetime`: the technical lifetime in years; it is assumed that the economic lifetime is the same as the technical lifetime
 * `units`: the number of units of the component
 * `children`: one or more connections to the rest of the network. The 'children' attribute is the **last** to be specified as it must be followed by the definitions of child nodes.
@@ -94,7 +94,7 @@ Any component (node) of the network can have the following attributes:
 Each attribute has a **keyword** (listed above) and a **value** which are seperated by a colon (':')
 
 ## Connecting children
-underneath the 'children' keyword (and the colon), the names of the children can be specified. Preceding the 'name' keyword, the YAML expects a **two-space indentation and a single dash followed by a space**. The indentation makes it possible to nest multiple layers of children (and grandchildren etc.)
+Underneath the 'children' keyword (and the colon), the names of the children can be specified. Preceding the 'name' keyword, the YAML expects a **two-space indentation and a single dash followed by a space**. The indentation makes it possible to nest multiple layers of children (and grandchildren etc.)
 
 Keywords following the 'name' keyword need to have the same indentation. This ensures that they are interpreted as part of the same component (node).
 
