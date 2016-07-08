@@ -57,9 +57,11 @@ The following aspects of the gas network are shown in this chart:
 - **Deficit**: the deficit that occurs at the connector between the two pressure levels due to limited capacities
 - **Flaring**: how much gas has to be flared because of limited capacities of the network components
 
+## Business cases
+
 ## Yearly depreciation and maintenance cost of the gas network
 
-One of the main results of ETMoses are the calculated business cases. An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
+ An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
 ```
 depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
 ```
