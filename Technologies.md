@@ -54,3 +54,7 @@ The default values of these technologies have been researched by Quintel and the
 - **Initial investment**: investment costs per unit of the technology
 - **O&M costs per full load hour*: operation & maintenance costs per full load hour
 - **COP / Efficiency**: coefficient of performance or efficiency of the technology as a decimal number
+
+# Double counting of depreciation costs for space heating and hot water technologies
+
+ETMoses contains several heating technologies that provide both space heating as well as hot water. Both applications of these technologies are modelled separately, meaning that a LES in ETMoses can e.g. contain both a `Households space heater combined network gas` and a `Households water heater combined network gas`, even though in real life this is a single apparatus. By default both 'technologies' in ETMoses will have costs assigned to them, leading to an overestimation of the depreciation costs. One way around it is to change the investment costs of one of the 'technologies' to `0`. Note that the number of units for both 'technologies' is not necessarily the same. We recommend setting the investment costs of the least installed 'technology' to zero.
