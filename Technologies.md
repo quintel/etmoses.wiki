@@ -6,31 +6,31 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
 - Electricity
   - [Battery](https://github.com/quintel/etmoses/wiki/Batteries)
   - Buidings
-  - [Electric car] (https://github.com/quintel/etmoses/wiki/Electric-vehicles)
-  - Heat pump for hot water (air)
-  - Heat pump for hot water (ground)
-  - Heat pump for space heating (air)
-  - Heat pump for space heating (ground)
-  - Household
-  - Households space heater electricity
-  - Households water heater electricity
-  - Hybrid heat pump hot water (electricity)
-  - Hybrid heat pump space heater (electricity)
-  - [Neighbourhood battery] (https://github.com/quintel/etmoses/wiki/Batteries#neighbourhood-battery-buurtbatterij)
-  - Other
-  - [Power-To-Gas] (https://github.com/quintel/etmoses/wiki/Power-to-gas)
-  - [Power-To-Heat] (https://github.com/quintel/etmoses/wiki/Power-to-heat)
-  - [Residential PV] (https://github.com/quintel/etmoses/wiki/Solar-panels)
+  - [Electric car](https://github.com/quintel/etmoses/wiki/Electric-vehicles)
+  - [Heat pump for hot water (air)](https://github.com/quintel/etmoses/wiki/Heat-pumps#heat-pumps)
+  - [Heat pump for hot water (ground)](https://github.com/quintel/etmoses/wiki/Heat-pumps#heat-pumps)
+  - [Heat pump for space heating (air)](https://github.com/quintel/etmoses/wiki/Heat-pumps#heat-pumps)
+  - [Heat pump for space heating (ground)](https://github.com/quintel/etmoses/wiki/Heat-pumps#heat-pumps)
+  - [Household]
+  - [Households space heater electricity]
+  - [Households water heater electricity]
+  - [Hybrid heat pump hot water (electricity)](https://github.com/quintel/etmoses/wiki/Heat-pumps#hybrid-heat-pumps)
+  - [Hybrid heat pump space heater (electricity)](https://github.com/quintel/etmoses/wiki/Heat-pumps#hybrid-heat-pumps)
+  - [Neighbourhood battery](https://github.com/quintel/etmoses/wiki/Batteries#neighbourhood-battery-buurtbatterij)
+  - [Other]
+  - [Power-To-Gas](https://github.com/quintel/etmoses/wiki/Power-to-gas)
+  - [Power-To-Heat](https://github.com/quintel/etmoses/wiki/Power-to-heat)
+  - [[Residential PV]]
 - Gas
-  - Households space heater combined network gas
-  - Households space heater network gas
-  - Households water heater combined network gas
-  - Households water heater network gas
-  - Hybrid heat pump hot water (gas)
-  - Hybrid heat pump space heater (gas)
+  - [Households space heater combined network gas]
+  - [Households space heater network gas]
+  - [Households water heater combined network gas]
+  - [Households water heater network gas]
+  - [Hybrid heat pump hot water (gas)](https://github.com/quintel/etmoses/wiki/Heat-pumps#hybrid-heat-pumps)
+  - [Hybrid heat pump space heater (gas)](https://github.com/quintel/etmoses/wiki/Heat-pumps#hybrid-heat-pumps)
 - Heat
-  - Households space heater district heating
-  - Households water heater district heating 
+  - [Households space heater district heating]
+  - [Households water heater district heating] 
 
 The subsections in this part of the Wiki describe the technologies in more detail.
 
