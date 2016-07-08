@@ -20,7 +20,7 @@ Creating a LES from a scaled scenario in the Energy Transition Model couples the
   - [[Other]]
   - [[Power-To-Gas]]
   - [[Power-To-Heat]]
-  - [[[Residential PV]]
+  - [[Residential PV]]
 - Gas
   - [Households space heater combined network gas](https://github.com/quintel/etmoses/wiki/Gas-heating-technologies)
   - [Households space heater network gas](https://github.com/quintel/etmoses/wiki/Gas-heating-technologies)
