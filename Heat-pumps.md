@@ -2,10 +2,10 @@ The specifications of heat pumps have been researched extensively in the context
 
 # Heat pumps
 
-- [Heat pump for space heating (air)](https://github.com/quintel/etdataset/blob/master/nodes_source_analyses/households/households_space_heater_heatpump_air_water_electricity.converter.xlsx)
-- [Heat pump for space heating (ground)](https://github.com/quintel/etdataset/blob/master/nodes_source_analyses/households/households_space_heater_heatpump_ground_water_electricity.converter.xlsx)
-- [Heat pump for hot water (air)](https://github.com/quintel/etdataset/blob/master/nodes_source_analyses/households/households_water_heater_heatpump_air_water_electricity.converter.xlsx)
-- [Heat pump for hot water (ground)](https://github.com/quintel/etdataset/blob/master/nodes_source_analyses/households/households_water_heater_heatpump_ground_water_electricity.converter.xlsx)
+- [Heat pump for space heating (air)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_space_heater_heatpump_air_water_electricity.converter.xlsx)
+- [Heat pump for space heating (ground)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_space_heater_heatpump_ground_water_electricity.converter.xlsx)
+- [Heat pump for hot water (air)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_water_heater_heatpump_air_water_electricity.converter.xlsx)
+- [Heat pump for hot water (ground)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_water_heater_heatpump_ground_water_electricity.converter.xlsx)
 
 # Hybrid heat pumps
 
