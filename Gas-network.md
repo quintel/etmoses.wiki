@@ -132,7 +132,7 @@ The calculation steps are (for each time-step):
 
 1. start at lowest gas level and add/subtract all load of connected gas-technologies.
 2. check sign of load
-  * if net consumption, import from higher level and go to step 5, 
+  * if net consumption, import from higher level and go to step 4, 
   * if net production, pressurise gas constrained by compressor capacity and subtract losses
 4. keep track of the size of the flow and the losses and store them
 5. go to the next level
