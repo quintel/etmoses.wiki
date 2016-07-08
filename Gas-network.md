@@ -14,7 +14,7 @@ When looking at future energy systems the following questions are relevant in th
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
 * What losses are associated with feeding in upgrading locally produced gas and  to a higher pressure level in the case the capacity or demand in the area is not enough?
 
-The gas section in ETMoses was added to help answer these questions. The user interface related to the gas network in ETMoses and the results are explained first. Other inputs and thee modelling approach  and assumptions of gas are explained at the end of this page.
+The gas section in ETMoses was added to help answer these questions. The user interface in ETMoses related to the gas network  and the results are explained first. Other inputs and the modelling approach  and assumptions of gas are explained at the end of this page.
 
 ## User interface
 
