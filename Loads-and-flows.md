@@ -32,6 +32,13 @@ The gas network follows a different topology that the electricity network (see [
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-gas-loads.png)
 
+The following aspects of the gas network are shown in the chart above:
+- **Losses**: how much energy is lost at the connector between the two pressure levels
+- **Feed-in**: how much fed-in gas is flowing through the connector between the two pressure levels
+- **Consumption**: how much consumed gas is flowing through the connector between the two pressure levels
+- **Deficit**: the deficit that occurs at the connector between the two pressure levels due to limited capacities
+- **Flaring**: how much gas has to be flared because of limited capacities of the network components
+
 ## Heat load
 
 The heat network and the associated results are currently in Beta and only available on the [Beta server](https://beta-moses.energytransitionmodel.com). The heat load can be reviewed under `Heat load` tab in the main page of ETMoses; an example is shown in the image below.
