@@ -6,7 +6,7 @@
 
 # Introduction
 
-When looking at future energy sETMoses can help to answer the following questions relevant in the discussions about gas-infrastructure:
+When looking at future energy systems the following questions relevant in the discussions about the gas-infrastructure:
 
 * When building a new neighbourhood: should we invest in gas infrastructure?
 * For existing neighbourhoods: should we refurbish existing infrastructure?
@@ -14,7 +14,7 @@ When looking at future energy sETMoses can help to answer the following question
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
 * What losses are associated with feeding in upgrading locally produced gas and  to a higher pressure level in the case the capacity or demand in the area is not enough?
 
-Before doing so, we will give a short overview of the user interface related to the gas network in ETMoses.
+The gassection was added to ETMoses to help answer these questions. The user interface a related to the gas network in ETMoses and results are explained first. other inputs and hte modelling approach of gas are explained at the end of this page.
 
 ## User interface
 
