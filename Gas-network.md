@@ -1,7 +1,6 @@
 # Table of contents
 * [Introduction] (https://github.com/quintel/etmoses/wiki/Gas-network#introduction)
 * [Results] (https://github.com/quintel/etmoses/wiki/Gas-network#results)
-* [Further user input] (https://github.com/quintel/etmoses/wiki/Gas-network#further-user-input)
 * [Modelling approach] (https://github.com/quintel/etmoses/wiki/Gas-network#modelling-approach)
 
 # Introduction
@@ -42,6 +41,8 @@ For an explanation see this issue: https://github.com/quintel/etmoses/issues/984
 - drs: drukregelstation = pressure control station
 The connector between 8 bar and 4 bar.  
 
+In the market model, the user can add transactions based on gas-consumption and connections.
+
 # Results
 
 ## Loads and flows 
@@ -74,42 +75,6 @@ The total depreciation costs per stakeholder are shown on the diagonal of the bu
 
 NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
 
-# Further user input
-
-## Consumption of gas by various stakeholders (including possible costs)
-
-In this section we describe how the consumption of gas as a commodity by stakeholders is taken into account. To do this we need to explain how:
-* Gas-consumption is associated with a stakeholder
-* Gas-consumption is measured
-* Gas-consumption is taken into account in market models and business cases
-
-### Associating gas-consumption with stakeholders
-Consumption can take place at the lowest (125 millibar) pressure level of the gas network. An end-point of the electricity network topology is 'connected' to the gas network *if there is at least one gas-technology attached to that end-point*.
-
-The number of gas-connections is determined similarly to the number of connection for the electricity network: the number of base-load technologies is used as a proxy. 
-
-### Measuring gas-consumption
-The user can add transactions in the Market Model based on gas-consumption by adding a new line and selecting gas-consumption as a measure:
-![Gas consumption in the Market Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_consumption_transaction.png)
-
-The gas consumption is measured for all the end-nodes in the electricity topology which are also gas-connections (see previous section) which belong to the stakeholder which is selected under "measured at stakeholder".
-
-### Associating financial transactions to gas-consumption
-Gas-consumption transactions between stakeholders can be based on the following tariffs:
-* Fixed price
-* Price profile
-* Merit-order price (note that this is the electricity Merit-Order price!)
-
-## Production of gas by various stakeholders (including possible benefits)
-
-Local production of gas can be fed into the network at the lowest (125 millibar) level by using a power-to-gas (P2G) installation. 
-
-Similar to the consumption of gas, production of gas (by any stakeholder associated with an end-point of the topology where gas is fed into the network) can be used in market model transactions. 
-
-Gas-production transactions between stakeholders can be based on the following tariffs:
-* Fixed price
-* Price profile
-* Merit-order price (note that this is the electricity Merit-Order price!)
 
 # Modelling approach
 
@@ -154,3 +119,38 @@ The calculation steps are (for each time-step):
   * if net production, pressurise gas constrained by compressor capacity and subtract losses
 3. keep track of the size of the flow and the losses and store them
 4. go to the next level
+
+## Consumption of gas by various stakeholders (including possible costs)
+
+In this section we describe how the consumption of gas as a commodity by stakeholders is taken into account. To do this we need to explain how:
+* Gas-consumption is associated with a stakeholder
+* Gas-consumption is measured
+* Gas-consumption is taken into account in market models and business cases
+
+### Associating gas-consumption with stakeholders
+Consumption can take place at the lowest (125 millibar) pressure level of the gas network. An end-point of the electricity network topology is 'connected' to the gas network *if there is at least one gas-technology attached to that end-point*.
+
+The number of gas-connections is determined similarly to the number of connection for the electricity network: the number of base-load technologies is used as a proxy. 
+
+### Measuring gas-consumption
+The user can add transactions in the Market Model based on gas-consumption by adding a new line and selecting gas-consumption as a measure:
+![Gas consumption in the Market Model](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_consumption_transaction.png)
+
+The gas consumption is measured for all the end-nodes in the electricity topology which are also gas-connections (see previous section) which belong to the stakeholder which is selected under "measured at stakeholder".
+
+### Associating financial transactions to gas-consumption
+Gas-consumption transactions between stakeholders can be based on the following tariffs:
+* Fixed price
+* Price profile
+* Merit-order price (note that this is the electricity Merit-Order price!)
+
+## Production of gas by various stakeholders (including possible benefits)
+
+Local production of gas can be fed into the network at the lowest (125 millibar) level by using a power-to-gas (P2G) installation. 
+
+Similar to the consumption of gas, production of gas (by any stakeholder associated with an end-point of the topology where gas is fed into the network) can be used in market model transactions. 
+
+Gas-production transactions between stakeholders can be based on the following tariffs:
+* Fixed price
+* Price profile
+* Merit-order price (note that this is the electricity Merit-Order price!)
