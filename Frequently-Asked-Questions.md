@@ -2,6 +2,8 @@ ETMoses is constantly evolving, either by new features being added or existing o
 
 This page is intended to list the more frequently asked questions and their answers.
 
+- **How does the units attribute of nodes work witk the undelying children?**
+
 - **What is the effect of changing technology attributes?**
 
 You can change all attributes of all technologies to fit your own needs. These changed attributes will be taken into account in ETMoses. However, when you scale your scenario back into a national scenario (see the Quick start guide on how to do so), these changed attributes will be ignored.
