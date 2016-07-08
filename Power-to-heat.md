@@ -1,4 +1,4 @@
-## P2H
+Power to heat can be used in ETMoses to convert excess electricity into heat that is stored in a buffer for later use (see [[buffers]] for more details). Power to heat can be controlled by using the startegy `Conversion of local PV excess using P2H` (see [[strategies]] for more information). The remainder of this section is used to describe the research behind the default parameters of P2H in ETMoses.
 
 The most feasible way to implement P2H for hot water is to add a small electric boiler (~100 liter) before an existing condensing combi boiler. The water in the electric boiler can be heated with excess (or cheap) electricity, effectively preheating the water that goes into the combi boiler and leaving less heating to be done for the combi boiler. This reduces the gas consumption.
 
