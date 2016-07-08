@@ -78,7 +78,7 @@ NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are at
 
 # Modelling approach
 
-In this section we detail how the flow of gas impacts the load on the gas infrastructure. 
+In this section we detail how the gas system is modelled: the network and the flow of gas, consumption and production and related benefits.  
 
 ## Load on the gas network
 
