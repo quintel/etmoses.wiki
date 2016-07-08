@@ -44,19 +44,6 @@ The connector between 8 bar and 4 bar.
 
 # Results
 
-## Yearly depreciation and maintenance cost of the gas network
-
-One of the main results of ETMoses are the calculated business cases. An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
-```
-depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
-```
-Where the `om_costs_per_year` are the annual fixed operation and maintenance costs. The depreciation costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list:
-
-The total depreciation costs per stakeholder are shown on the diagonal of the business case matrix:
-![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs including fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
-
-NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
-
 ## Loads and flows 
 
 Load on the gas network can be viewed at 15 minute values and as yearly totals; this load and flow chart can be found under the `Gas load` tab and looks like the example in the image below.
@@ -69,6 +56,19 @@ The following aspects of the gas network are shown in this chart:
 - **Consumption**: how much consumed gas is flowing through the connector between the two pressure levels
 - **Deficit**: the deficit that occurs at the connector between the two pressure levels due to limited capacities
 - **Flaring**: how much gas has to be flared because of limited capacities of the network components
+
+## Yearly depreciation and maintenance cost of the gas network
+
+One of the main results of ETMoses are the calculated business cases. An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
+```
+depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
+```
+Where the `om_costs_per_year` are the annual fixed operation and maintenance costs. The depreciation costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list:
+
+The total depreciation costs per stakeholder are shown on the diagonal of the business case matrix:
+![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs including fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
+
+NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
 
 # Further user input
 
