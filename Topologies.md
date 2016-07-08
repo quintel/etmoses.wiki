@@ -102,7 +102,8 @@ Keywords following the 'name' keyword need to have the same indentation. This en
 The 'units' keyword has a special function: it multiplies the capacity and investment cost of the component. This can be used to group many components of the same type. No other attributes of the component are multiplied by the 'units'. This also holds for the 'children'. The user is responsible for keeping things consistent: e.g. if you increase the capacity of a node, the capacities of its children will *not* be increased. If you would like these capacities to increase as well, you need to update them manually.
 
 ## Stakeholders
-Examples of stakeholders are listed below. The names of the stakeholders have to correspond with the names in the market model used.
+Examples of stakeholders are listed below. In principle, you can give the stakeholder any name you want. However, only those stakeholders pre-defined in the [[market models]] can be used within these market models.
+
 * customer
 * cooperation
 * system operator
