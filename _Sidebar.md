@@ -23,7 +23,7 @@
 - [[Technologies]]
   - [[Buffers]]
   - [[Batteries]]
-  - [[Electric vehicles]]
+  - [[Electric car]]
   - [[Heat pumps]]
   - [[Electric heating technologies]]
   - [[Other]]
