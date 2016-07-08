@@ -6,7 +6,7 @@
 
 # Introduction
 
-ETMoses can help to answer the following questions relevant in the discussions about gas-infrastructure:
+When looking at future energy sETMoses can help to answer the following questions relevant in the discussions about gas-infrastructure:
 
 * When building a new neighbourhood: should we invest in gas infrastructure?
 * For existing neighbourhoods: should we refurbish existing infrastructure?
