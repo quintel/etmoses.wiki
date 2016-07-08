@@ -86,7 +86,7 @@ In this section we detail how the flow of gas impacts the load on the gas infras
 The topology of the gas-network is very much circular/meshed: 
 ![et-moses__voorbereiding_sparringsessie_ontwikkeling_gasinfra_-_chael_kruip_quintel_com_-_quintel_intelligence_mail](https://cloud.githubusercontent.com/assets/1303760/13667067/0bfba1b0-e6b5-11e5-8f8d-08b131a2ba1f.png)
 
-Many routes can be taken from one point in the network to another. This suggests the following simplifying assumption: we describe the gas network primarily by its different pressure-levels. 
+Many routes can be taken from one point in the network to another. This suggests the following simplifying assumption: we describe the gas network primarily by its different pressure-levels. Contrary to what the above image suggests, we have decided to use `125 mbar` as the lowest pressure level for now; more details on this can be found in https://github.com/quintel/etmoses/issues/1201.
 
 ### Consumption and production
 At the lowest level, gas can be extracted or fed into the network. Higher levels accommodate the flow subject to possible constraints related to the connections between the levels.
