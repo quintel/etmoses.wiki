@@ -6,7 +6,7 @@
 
 # Introduction
 
-When looking at future energy systems the following questions relevant in the discussions about the gas-infrastructure:
+When looking at future energy systems the following questions are relevant in the discussions about the gas-infrastructure:
 
 * When building a new neighbourhood: should we invest in gas infrastructure?
 * For existing neighbourhoods: should we refurbish existing infrastructure?
