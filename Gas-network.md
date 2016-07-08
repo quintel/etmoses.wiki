@@ -59,7 +59,7 @@ The following aspects of the gas network are shown in this chart:
 
 ## Business cases
 
-The costs realted to the gas network assets and technologies are included in the general business case and also the gas transaction that you have included in your market model.
+The costs realted to the gas network assets and technologies are included in the general business case and also the gas transactions that you have included in your market model.
 
 ### Yearly depreciation and maintenance cost of the gas network
 
