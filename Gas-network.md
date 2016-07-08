@@ -41,7 +41,7 @@ For an explanation see this issue: https://github.com/quintel/etmoses/issues/984
 - drs: drukregelstation = pressure control station
 The connector between 8 bar and 4 bar.  
 
-In the market model, the user can add transactions based on gas-consumption and connections.
+In the market model, the user can add transactions based on gas-consumption and connections.More on this can be found [below] (https://github.com/quintel/etmoses/wiki/Gas-network#measuring-gas-consumption)
 
 # Results
 
