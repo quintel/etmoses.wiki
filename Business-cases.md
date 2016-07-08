@@ -19,3 +19,7 @@ Here you can also compare the business case for your LES with that of another LE
 2. Under the `Business case` tab when editing a LES. An example of the table that can be found there is shown below. This table gives more insight into the payments from one stakeholder to another. In addition, the depreciation costs for all technologies in the nodes belonging to a specific stakeholder are shown. Finally, you can add freeform costs, e.g. to take un-modelled avoided costs into account. These freeform costs are shown as the `Correction` in the business case table described under 1.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
+
+# Combined heating technologies
+
+ETMoses contains several heating technologies that provide both space heating as well as hot water. Both applications of these technologies are modelled separately, meaning that a LES in ETMoses can e.g. contain both a `Households space heater combined network gas` and a `Households water heater combined network gas`, even though in real life this is a single apparatus. By default both 'technologies' in ETMoses will have costs assigned to them, leading to an overestimation of the depreciation costs. One way around it is to change the investment costs of one of the 'technologies' to `0`. Note that the number of units for both 'technologies' is not necessarily the same. We recommend setting the investment costs of the least installed 'technology' to zero.
