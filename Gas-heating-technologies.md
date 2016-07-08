@@ -1,1 +1,6 @@
-TBW
+ETMoses contains two different gas-fired heating technologies that can both be used for two applications: space heating and hot water. As described in [[buffers]] these technologies always need to be connected to a buffer. The default parameters of these technologies have been extensively researched within the context of ETMoses. This research is described in so-called node source analyses that can be accessed by following the links below:
+
+- [Households space heater combined network gas](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_space_heater_combined_network_gas.converter.xlsx)
+- [Households water heater combined network gas](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_water_heater_combined_network_gas.converter.xlsx)
+- [Households space heater network gas](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_space_heater_network_gas.converter.xlsx)
+- [Households water heater network gas](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_water_heater_network_gas.converter.xlsx)
