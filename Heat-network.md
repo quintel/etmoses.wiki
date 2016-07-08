@@ -56,3 +56,15 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 The heat load can be reviewed under `Heat load` tab in the main page of ETMoses; an example is shown in the image below.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-loads.png)
+
+# Modelling approach
+
+A short summary of the modelling approach can be found below. As this is work in progress, it is recommended to keep an eye on the [overview issue on GitHub](https://github.com/quintel/etmoses/issues/862).
+
+- demand: defined by profiles, associated with buffers at the end-points of the electricity topology (nothing new)
+- supply: (in order of precedence)
+  - **heat network must-run**. These sources supply the heat network with heat. The amount is defined by a yearly budget and the instantaneous production is described by a profile. The production profile for must-run sources is simply the profile scaled with the yearly production (similar to electricity demand profiles). The profile is taken from the load-profiles of the merit order calculation in the ETM, interpolated to 15 minutes. NOTE: The user can choose another profile.
+  - **heat network dispatchable sources**. These are also feeding the heat network but only if needed (if demand surpasses must-run supply)
+  - **de-central heat sources** (heat pumps, gas-fired heaters etc., these are already in ETMoses) which might be used to fill in the gaps if the heat network (both must-run and dispatchables) have insufficient production capacity to fulfil demand.
+
+Note that because the heat network has a certain buffering volume, say 10 kWh per connection, the must-run sources can input some heat at times when there might not be a matching demand. So, the must-run sources just fill up the heat network buffer and any remaining heat that cannot be put in the buffer, even after demand is subtracted from the buffer in this time-step, is thrown away (curtailed).
