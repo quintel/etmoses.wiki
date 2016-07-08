@@ -1,4 +1,4 @@
-The specifications of heat pumps have been researched extensively in the context of the Energy Transition Model. In ETMoses we use the same specifications. Below are the links to the sources of the heat pumps.
+Heat pumps are used to supply space heating and hot water. In ETMoses, heat pumps always need to be connected to a buffer (see [[buffers]] for more details). The specifications of heat pumps have been researched extensively in the context of the Energy Transition Model. In ETMoses we use the same specifications. Below are the links to the sources of the heat pumps. A [dedicated section](https://github.com/quintel/etmoses/wiki/Heat-pumps/_edit#hybrid-heat-pumps) is available to describe the way hybrid heat pumps are modelled in ETMoses.
 
 # Heat pumps
 
