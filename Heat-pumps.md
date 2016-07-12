@@ -97,7 +97,7 @@ It seems necessary to give heating technologies, buffers and demand profiles a t
 
 ### Strategies
 
-The hybrid heat pump (both of them) are subject to several strategies:
+The hybrid heat pump (both of them) are subject to several strategies. These strategies are described in more detail in the [[strategies]] section of this Wiki.
 
 * The boiler takes over if the network (one or multiple parent nodes) is congested
 * The boiler takes over if the source-temperature (outside) is lower than a certain threshold value at which the COP of the heat pump would become too low. 
