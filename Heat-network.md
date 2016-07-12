@@ -1,12 +1,19 @@
 Table of Contents
 =================
 
+  * [Table of Contents](#table-of-contents)
   * [Introduction](#introduction)
   * [User interface](#user-interface)
   * [Results](#results)
     * [Cost calculation](#cost-calculation)
     * [Heat load](#heat-load)
   * [Modelling approach](#modelling-approach)
+    * [Infrastructure](#infrastructure)
+    * [Calculation](#calculation)
+      * [Energy](#energy)
+      * [Number of heat network connections](#number-of-heat-network-connections)
+      * [Costs](#costs)
+      * [Default parameters](#default-parameters)
 
 # Introduction
 
