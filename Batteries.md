@@ -26,7 +26,9 @@ All other specifications can be found in the [P2P node source analysis](https://
 
 # Neighbourhood battery ("Buurtbatterij")
 
-The neighbourhood battery is a P2P storage technology which is located somewhere higher up in the network (typically not at the level of residences). Its main functions are:
+The neighbourhood battery is a P2P storage technology which is located somewhere higher up in the network (typically not at the level of residences). A neighbourhood battery typically has a larger storage volume than a home battery. At the moment we assume that the neighbourhood battery has a capacity of 10 kW and a storage volume of 100 kWh. The other specifications are still being researched, but the user can adjust them to his own insight.
+
+The main functions of a neighbourhood battery are:
 
 * Balancing supply and demand by storing electricity in times of excess production and discharging in times of demand
 * Preventing congestion of the transformer(s) and cable(s) of which it is a descendant node
