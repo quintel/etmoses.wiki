@@ -25,6 +25,10 @@ Heat pumps are used to supply space heating and hot water. In ETMoses, heat pump
 - [Heat pump for space heating (ground)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_space_heater_heatpump_ground_water_electricity.converter.xlsx)
 - [Heat pump for hot water (air)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_water_heater_heatpump_air_water_electricity.converter.xlsx)
 - [Heat pump for hot water (ground)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_water_heater_heatpump_ground_water_electricity.converter.xlsx)
+- [Hybrid heat pump hot water (electricity)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_water_heater_hybrid_heatpump_air_water_electricity.converter.xlsx)
+- [Hybrid heat pump space heating (electricity)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_space_heater_hybrid_heatpump_air_water_electricity.converter.xlsx)
+- [Hybrid heat pump hot water (gas)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_water_heater_hybrid_heatpump_air_water_electricity.converter.xlsx)
+- [Hybrid heat pump space heating (gas)](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_space_heater_hybrid_heatpump_air_water_electricity.converter.xlsx)
 
 # Hybrid heat pumps
 
