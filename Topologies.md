@@ -1,7 +1,16 @@
-# Table of contents
-* [Introduction] (https://github.com/quintel/etmoses/wiki/Topologies#introduction)
-* [The topology YAML] (https://github.com/quintel/etmoses/wiki/Topologies#the-topology-yaml)
-* [Review the network topology parameters] (https://github.com/quintel/etmoses/wiki/Topologies#Review-the-network-topology-parameters)
+Table of Contents
+=================
+
+  * [Table of contents](#table-of-contents)
+  * [Introduction](#introduction)
+  * [The topology YAML](#the-topology-yaml)
+    * [Attributes of network components](#attributes-of-network-components)
+    * [Attributes](#attributes)
+    * [Connecting children](#connecting-children)
+    * [Units](#units)
+    * [Stakeholders](#stakeholders)
+    * [Business cases](#business-cases)
+  * [Review the network topology parameters](#review-the-network-topology-parameters)
 
 # Introduction
 
