@@ -17,6 +17,7 @@ Table of Contents
     * [Editing your LES](#editing-your-les)
   * [Step 4: Scale up](#step-4-scale-up)
     * [Scale the testing ground scenario up to national size](#scale-the-testing-ground-scenario-up-to-national-size)
+    * [Included technologies](#included-technologies)
   * [Step 5: Merge your national scenario with another scenario or scenarios](#step-5-merge-your-national-scenario-with-another-scenario-or-scenarios)
 
 # Introduction
@@ -110,6 +111,7 @@ Once you are satisfied with your LES, you can see what would happen if the entir
 
 ![Scale up your LES to national scale](https://github.com/quintel/etmoses/blob/master/documentation/images/20160419-screenshot-scale-up.png)
 
+## Included technologies
 Hitting the `Create national scenario` button opens a new interface showing you the settings derived from your LES. Currently only the settings for solar PV panels, heat pumps and electric vehicles are translated to slider settings in the ETM interface, but this feature is being extended to include the other technologies in ETMoses as well (see https://github.com/quintel/etmoses/issues/1107 for the current status of the included technologies). Optionally excluded sectors are re-introduced from the original national scenario. You can create a national scenario by hitting the `Create national scenario` button.
 
 ![Create national scenario](https://github.com/quintel/etmoses/blob/master/documentation/images/20160419-screenshot-create-national-scenario.png)
