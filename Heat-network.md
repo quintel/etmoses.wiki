@@ -71,12 +71,51 @@ The heat load can be reviewed under `Heat load` tab in the main page of ETMoses;
 
 # Modelling approach
 
-A short summary of the modelling approach can be found below. As this is work in progress, it is recommended to keep an eye on the [overview issue on GitHub](https://github.com/quintel/etmoses/issues/862).
+## Infrastructure
+The heat network is modelled as two main components which are kept quite abstract:
+* Primary (transmission) infrastructure. This contains one or more pipes from the source to the secondary network.
+* Secondary infrastructure. This contains the distribution pipes and the connections to the households including heat exchangers. 
 
-- demand: defined by profiles, associated with buffers at the end-points of the electricity topology (nothing new)
+The reason to split up the costs of the heat network infrastructure in these two parts is that:
+* The cost of primary (transport) infrastructure, the main pipe leading from the source to the feed-in point of the network is mainly determined by the distance between source and feed-in point. Possible other factors include the type (thickness, insulation etc.) of pipe and if it has to be buried or not.
+* The cost of the secondary infrastructure will be mainly determined by the distribution and the type of the houses connected. ETMoses has eight pre-defined house types:
+* rural_detached
+* rural_terraced
+* village_detached
+* village_terraced
+* village_apartment
+* city_terraced
+* city_apartment
+* city_flat
+The default parameters for both the primary and the secondary infrastructure have been researched by Alliander and can be found in [this spreadsheet](http://refman.energytransitionmodel.com/publications/2039).
+
+## Calculation
+
+### Energy
+The heat network is modelled energetically (kW and kWh), meaning that temperature is not modelled explicitly.
+
+The energy calculation works as follows:
+
+- demand: defined by profiles, associated with buffers at the end-points of the electricity topology
 - supply: (in order of precedence)
   - **heat network must-run**. These sources supply the heat network with heat. The amount is defined by a yearly budget and the instantaneous production is described by a profile. The production profile for must-run sources is simply the profile scaled with the yearly production (similar to electricity demand profiles). The profile is taken from the load-profiles of the merit order calculation in the ETM, interpolated to 15 minutes. NOTE: The user can choose another profile.
   - **heat network dispatchable sources**. These are also feeding the heat network but only if needed (if demand surpasses must-run supply)
   - **de-central heat sources** (heat pumps, gas-fired heaters etc., these are already in ETMoses) which might be used to fill in the gaps if the heat network (both must-run and dispatchables) have insufficient production capacity to fulfil demand.
 
 Note that because the heat network has a certain buffering volume, say 10 kWh per connection, the must-run sources can input some heat at times when there might not be a matching demand. So, the must-run sources just fill up the heat network buffer and any remaining heat that cannot be put in the buffer, even after demand is subtracted from the buffer in this time-step, is thrown away (curtailed).
+
+### Number of heat network connections
+Connections to the heat network are, physically speaking, heat exchangers which need to be associated with buffers in ETMoses. In this case, the buffer-size should be reduced to something very small because houses with a connection to a heat network typically don't have buffers.
+
+From the settings in the (scaled) ETM scenario, the number of heat network connections for space heating and hot water are extracted. As with all other heating technologies in the household sector, they are counted twice while in real life, the same connection to the heat network would suffice for both space heating and hot water. For connections to the heat network, this double counting is even more problematic than for the normal technologies because the number_of_heat_connections is one of the 'measures' in the [[market models]]. We decided to import the heat network connections in the same way as all other heating technologies, i.e. we separately take the following 'technologies' into account from the Energy Transition Model:
+
+- `households_space_heater_district_heating_steam_hot_water`
+- `households_water_heater_district_heating_steam_hot_water`
+
+Although the above works fine for the technology matrix, the `number_of_heat_connections` measure in the market model transactions should not be the sum of `households_space_heater_district_heating_steam_hot_water` and `households_water_heater_district_heating_steam_hot_water` because houses typically only pay once for their connection to the heat network. Instead we take the maximum of heat/hot water connections as the `number_of_heat_connections`.
+
+### Costs
+Depreciation costs for the heat network components and the heat technologies are calculated similarly to all other depreciation costs, see [the results section](https://github.com/quintel/etmoses/wiki/Business-cases#introduction) for more details.
+
+### Default parameters
+All default parameters related to the heat network are based on research by Alliander. [This spreadsheet](http://refman.energytransitionmodel.com/publications/2039) summarizes the results of that research.
