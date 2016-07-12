@@ -1,8 +1,17 @@
+Table of Contents
+=================
+
+  * [Introduction](#introduction)
+  * [Small Endpoints](#small-endpoints)
+  * [Large Endpoints](#large-endpoints)
+
+# Introduction
+
 The network simulation explicitly models some technologies, such as electric vehicles, solar panels, and heat pumps. These have their own load profiles and custom behaviours, which may depend on network constraints like capacity and availability of excess production.
 
 However, households and buildings contain many other electrical devices – such as TVs, washing machines, and computers – not modelled as discrete objects. These are combined together as a "base load", the characteristics of which depend on the size of the [endpoint](https://github.com/quintel/etmoses/wiki/Terminology#endpoint) node to which the technology is attached.
 
-## Small Endpoints
+# Small Endpoints
 
 Endpoints with fewer than 30 households use an "individual" base load profile. These base load technologies consist of two parts:
 
@@ -14,7 +23,7 @@ Endpoints with fewer than 30 households use an "individual" base load profile. T
 
   If the user opts to disable postponing of base loads, the flexible part becomes inflexible.
 
-## Large Endpoints
+# Large Endpoints
 
 Endpoints containing 30 or more households use an aggregated EDSN (Energie Data Service Nederland) profile. Like small nodes, the base load technology is split into two:
 
