@@ -1,11 +1,18 @@
+Table of Contents
+=================
+
+  * [Introduction](#introduction)
+  * [User interface](#user-interface)
+  * [Results](#results)
+    * [Cost calculation](#cost-calculation)
+    * [Heat load](#heat-load)
+  * [Modelling approach](#modelling-approach)
+
+# Introduction
+
 *The heat network is currently still in Beta and therefore only available on the [Beta server](https://beta-moses.energytransitionmodel.com).*
 
 Heat networks are an interesting alternative to providing space heating and hot water to households as they avoid local CO2-emissions and can be fed by heat from industry that would otherwise be wasted. Also, it is possible to feed heat networks with renewable heat, e.g. by a geothermal plant.
-
-# Table of contents
-* [User interface] (https://github.com/quintel/etmoses/wiki/Heat-network#user-interface)
-* [Results] (https://github.com/quintel/etmoses/wiki/Heat-network#results)
-* [Modelling approach] (https://github.com/quintel/etmoses/wiki/Heat-network#modelling-approach)
 
 # User interface
 

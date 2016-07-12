@@ -1,9 +1,37 @@
-ETMoses relies on the use of time profiles to describe both the load that technologies exert on the network as well as the financial properties of the network over time. Profiles are currently provided with a time resolution of 15 minutes, but the calculation is versatile enough to deal with different time resolutions. The profiles heavily determine the meaningfulness the results from ETMoses.
+Table of Contents
+=================
 
-# Table of Contents 
-* [Types of profiles] (https://github.com/quintel/etmoses/wiki/Profiles#types-of-profiles)
-* [Creating new profiles] (https://github.com/quintel/etmoses/wiki/Profiles#creating-new-profiles)
-* [Default profiles] (https://github.com/quintel/etmoses/wiki/Profiles#default-profiles)
+  * [Introduction](#introduction)
+  * [Types of profiles](#types-of-profiles)
+    * [Load Profiles](#load-profiles)
+    * [Financial Profiles](#financial-profiles)
+    * [Behavior profiles](#behavior-profiles)
+  * [Creating new profiles](#creating-new-profiles)
+    * [Load profiles](#load-profiles-1)
+    * [Financial profiles](#financial-profiles-1)
+    * [Behavior profile](#behavior-profile)
+  * [Default profiles](#default-profiles)
+    * [Load Profiles](#load-profiles-2)
+      * [Technology profiles](#technology-profiles)
+        * [Base load](#base-load)
+          * [Individual](#individual)
+            * [households](#households)
+            * [buildings](#buildings)
+          * [Aggregated](#aggregated)
+            * [households](#households-1)
+            * [buildings](#buildings-1)
+        * [Electric vehicles](#electric-vehicles)
+        * [Heat pumps](#heat-pumps)
+          * [Hot water](#hot-water)
+          * [Space heating](#space-heating)
+        * [Solar PV](#solar-pv)
+        * [Deprecated](#deprecated)
+        * [Miscellaneous](#miscellaneous)
+        * [Power-to-heat](#power-to-heat)
+
+# Introduction
+
+ETMoses relies on the use of time profiles to describe both the load that technologies exert on the network as well as the financial properties of the network over time. Profiles are currently provided with a time resolution of 15 minutes, but the calculation is versatile enough to deal with different time resolutions. The profiles heavily determine the meaningfulness the results from ETMoses.
 
 # Types of profiles
 

@@ -1,3 +1,39 @@
+Table of Contents
+=================
+
+  * [Introducition](#introducition)
+  * [Modelling approach](#modelling-approach)
+  * [Profiles for buffers (space heating and hot water)](#profiles-for-buffers-space-heating-and-hot-water)
+  * [Technologies](#technologies)
+    * [Space heating](#space-heating)
+    * [Hot water](#hot-water)
+  * [Rules](#rules)
+  * [Mathematical relations](#mathematical-relations)
+    * [Relations between volume, temperature and energy](#relations-between-volume-temperature-and-energy)
+    * [Other relations](#other-relations)
+  * [Regimes](#regimes)
+    * [The 'mixing' regime](#the-mixing-regime)
+    * [The 'cooling' regime](#the-cooling-regime)
+    * [The 'heating/cooling' regime](#the-heatingcooling-regime)
+      * [The 'heating' regime](#the-heating-regime)
+  * [Regimes within the time step](#regimes-within-the-time-step)
+    * [The 'mixing' regime](#the-mixing-regime-1)
+    * [The 'cooling' regime](#the-cooling-regime-1)
+      * [Case 1: T_low is not reached](#case-1-t_low-is-not-reached)
+      * [Case 2: T_low is reached](#case-2-t_low-is-reached)
+    * [The 'heating/cooling' regime](#the-heatingcooling-regime-1)
+      * [Case 1: C_hp &gt; C_d](#case-1-c_hp--c_d)
+      * [Case 1: C_hp &lt; C_d](#case-1-c_hp--c_d-1)
+    * [The 'heating' regime](#the-heating-regime-1)
+  * [Warnings](#warnings)
+  * [Example #1: E_d &lt; E_b (T_b - T_low), T_d &lt; T_low](#example-1-e_d--e_b-t_b---t_low-t_d--t_low)
+      * [Setup:](#setup)
+      * [What happens:](#what-happens)
+  * [Example #2: E_d &lt; E_b (T_b - T_low), T_d &gt; T_low](#example-2-e_d--e_b-t_b---t_low-t_d--t_low)
+      * [Setup:](#setup-1)
+
+# Introducition
+
 All space heating and hot water demand in ETMoses is supplied through a so-called buffer. ETMoses contains two types of buffers; one for space heating and one for hot water which can be added in the technology matrix. A profile has to be assigned to these buffers describing the space heating or hot water demand for each time step throughout the year. Several pre-defined profiles are available in ETMoses. In addition to a profile, a (storage) volume needs to be assigned to the buffer to describe how much energy the buffer can store. This volume can be `0` to represent the case when there is no buffer. The user can also assign cost to the buffer.
 
 Heat can be supplied to these buffers by the following heating technologies. Details of these technologies can be found in the respective sections of this Wiki.

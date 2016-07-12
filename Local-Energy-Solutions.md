@@ -1,10 +1,18 @@
-A Local Energy Solution (LES) is a locally defined energy system for which ETMoses performs load and financial calculations. A LES contains data on the local electricity,  gas and heat infrastructure as well as the technologies that are connected to these infrastructures. In addition, the user can define several strategies to deal with potential congestion of the electricity network as well as to make most use of locally produced electricity. Finally, one can specify market models and apply these to the stakeholders within the LES. ETMoses gives the resulting businesscase for these stakeholders.
+Table of Contents
+=================
 
-# Table of contents
-* [Scaling ETM scenarios to testing ground level] (https://github.com/quintel/etmoses/wiki/Local-Energy-Solutions#scaling-etm-scenarios-to-testing-ground-level)
-* [Connecting technologies to the network] (https://github.com/quintel/etmoses/wiki/Local-Energy-Solutions#connecting-technologies-to-the-network)
-* [Loads, flows and business cases] (https://github.com/quintel/etmoses/wiki/Local-Energy-Solutions#loads,-flows-and-business-cases)
-* [Editing your LES] (https://github.com/quintel/etmoses/wiki/Local-Energy-Solutions#editing-your-les)
+  * [Local Energy Solution](#local-energy-solution)
+  * [Scaling ETM scenarios to testing ground level](#scaling-etm-scenarios-to-testing-ground-level)
+    * [Scaling the national scenario to testing ground level](#scaling-the-national-scenario-to-testing-ground-level)
+    * [Excluding sectors from the testing ground](#excluding-sectors-from-the-testing-ground)
+    * [Adapting the testing ground scenario](#adapting-the-testing-ground-scenario)
+  * [Connecting technologies to the network](#connecting-technologies-to-the-network)
+  * [Loads, flows and business cases](#loads-flows-and-business-cases)
+  * [Editing your LES](#editing-your-les)
+
+# Local Energy Solution
+
+A Local Energy Solution (LES) is a locally defined energy system for which ETMoses performs load and financial calculations. A LES contains data on the local electricity,  gas and heat infrastructure as well as the technologies that are connected to these infrastructures. In addition, the user can define several strategies to deal with potential congestion of the electricity network as well as to make most use of locally produced electricity. Finally, one can specify market models and apply these to the stakeholders within the LES. ETMoses gives the resulting businesscase for these stakeholders.
 
 # Scaling ETM scenarios to testing ground level
 

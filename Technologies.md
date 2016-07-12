@@ -1,3 +1,12 @@
+Table of Contents
+=================
+
+  * [Technologies](#technologies)
+  * [Attributes](#attributes)
+  * [Double counting of depreciation costs for space heating and hot water technologies](#double-counting-of-depreciation-costs-for-space-heating-and-hot-water-technologies)
+
+# Technologies
+
 Creating a LES from a scaled scenario in the Energy Transition Model couples the technologies in that scenario to the chosen network topology. All technologies are taken into account in ETMoses, but not all are modelled explicitly. ETMoses models the following technologies explicitly, you can follow the links for more detailed information. All other electrical technologies (like lighting, appliances, etc.) are aggregated in base load profiles (see [[Base loads]] for more details):
 
 - Buffers

@@ -1,3 +1,11 @@
+Table of Contents
+=================
+
+  * [Introduction](#introduction)
+  * [Combined heating technologies](#combined-heating-technologies)
+
+# Introduction
+
 One of the key features of ETMoses is its ability to determine the business cases for the stakeholders in a local energy solution (LES). These business cases are calculated based on the technologies, networks and strategies available in the LES ad well as on the market model. The latter is described in the [[market models]] section.
 
 Two types of costs are taken into account in the business case:

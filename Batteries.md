@@ -1,3 +1,18 @@
+Table of Contents
+=================
+
+  * [Introduction](#introduction)
+  * [Home battery](#home-battery)
+  * [Neighbourhood battery ("Buurtbatterij")](#neighbourhood-battery-buurtbatterij)
+    * [What the user can adjust](#what-the-user-can-adjust)
+    * [Specification of reservation for congestion management](#specification-of-reservation-for-congestion-management)
+    * [Examples](#examples)
+      * [Example 1](#example-1)
+      * [Example 2](#example-2)
+      * [Example 3](#example-3)
+
+# Introduction
+
 Users can add two types of batteries to ETMoses: a [home battery](https://github.com/quintel/etmoses/wiki/Batteries/_edit#home-battery) and a larger scale [neighbourhood battery](https://github.com/quintel/etmoses/wiki/Batteries/_edit#neighbourhood-battery-buurtbatterij). Home batteries are also available in the Energy Transition Model and the number of home batteries installed in the local energy scenario will be imported in the LES. Neighbourhood batteries are not yet available in the ETM and can therefore only be added in ETMoses. When scaling a LES back to a national energy scenario, the neighbourhood batteries will be ignored.
 
 Batteries can be used to store electricity and supply this electricity at a later moment in time. Batteries are controlled through various [[Strategies]]. The remainder of this section is dedicated to the technical parameters of batteries in ETMoses.

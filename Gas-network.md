@@ -1,7 +1,24 @@
-# Table of contents
-* [Introduction] (https://github.com/quintel/etmoses/wiki/Gas-network#introduction)
-* [Results] (https://github.com/quintel/etmoses/wiki/Gas-network#results)
-* [Modelling approach] (https://github.com/quintel/etmoses/wiki/Gas-network#modelling-approach)
+Table of Contents
+=================
+
+  * [Introduction](#introduction)
+    * [User interface](#user-interface)
+  * [Results](#results)
+    * [Loads and flows](#loads-and-flows)
+    * [Business cases](#business-cases)
+      * [Yearly depreciation and maintenance cost of the gas network](#yearly-depreciation-and-maintenance-cost-of-the-gas-network)
+  * [Modelling approach](#modelling-approach)
+    * [Load on the gas network](#load-on-the-gas-network)
+      * [Topology](#topology)
+      * [Consumption and production](#consumption-and-production)
+      * [Storage of gas](#storage-of-gas)
+    * [Calculator: flow trough levels](#calculator-flow-trough-levels)
+    * [Calculation steps](#calculation-steps)
+    * [Consumption of gas by various stakeholders (including possible costs)](#consumption-of-gas-by-various-stakeholders-including-possible-costs)
+      * [Associating gas-consumption with stakeholders](#associating-gas-consumption-with-stakeholders)
+      * [Measuring gas-consumption](#measuring-gas-consumption)
+      * [Associating financial transactions to gas-consumption](#associating-financial-transactions-to-gas-consumption)
+    * [Production of gas by various stakeholders (including possible benefits)](#production-of-gas-by-various-stakeholders-including-possible-benefits)
 
 # Introduction
 

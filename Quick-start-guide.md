@@ -1,10 +1,23 @@
-# Table of contents
-* [Introduction] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#introduction)
-* [Step 1: Creating the national context] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-1-creating-the-national-context)
-* [Step 2: Create your LES] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-2-create-your-les)
-* [Step 3: Explore your LES] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-3-explore-your-les)
-* [Step 4: Scale up] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-4-scale-up)
-* [Step 5: Merge your national scenario with another scenario or scenarios] (https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-5-merge-your-national-scenario-with-another-scenario-or-scenarios)
+Table of Contents
+=================
+
+  * [Introduction](#introduction)
+  * [Step 1: Creating the national context](#step-1-creating-the-national-context)
+  * [Step 2: Create your LES](#step-2-create-your-les)
+    * [Scale the national scenario to the size of your LES](#scale-the-national-scenario-to-the-size-of-your-les)
+    * [Open your scenario in ETMoses](#open-your-scenario-in-etmoses)
+    * [Specify the topology (i.e. the electricity network)](#specify-the-topology-ie-the-electricity-network)
+    * [Specify the market model](#specify-the-market-model)
+    * [Scenario](#scenario)
+    * [Connect the testing ground scenario to the network](#connect-the-testing-ground-scenario-to-the-network)
+  * [Step 3: Explore your LES](#step-3-explore-your-les)
+    * [Calculated  load on the network](#calculated--load-on-the-network)
+    * [Business case](#business-case)
+    * [Strategies](#strategies)
+    * [Editing your LES](#editing-your-les)
+  * [Step 4: Scale up](#step-4-scale-up)
+    * [Scale the testing ground scenario up to national size](#scale-the-testing-ground-scenario-up-to-national-size)
+  * [Step 5: Merge your national scenario with another scenario or scenarios](#step-5-merge-your-national-scenario-with-another-scenario-or-scenarios)
 
 # Introduction
 As the urgency of energy transition is becoming widely recognized, the energy debate is shifting from the global/national scope to a local one. ETMoses allows the various stakeholders to gain insights into the effects of the (local) energy transition. By giving insight into the total social business case of the different stakeholders and the limitations of local infrastructure, better informed choices can be made for efficient local energy systems.

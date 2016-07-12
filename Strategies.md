@@ -1,8 +1,23 @@
-# Table of contents
-* [List of definitions] (https://github.com/quintel/etmoses/wiki/Strategies#list-of-definitions)
-* [Priority of strategies] (https://github.com/quintel/etmoses/wiki/Strategies#priority-of-strategies)
-* [Strategies] (https://github.com/quintel/etmoses/wiki/Strategies#strategies)
+Table of Contents
+=================
 
+  * [Introduction](#introduction)
+  * [List of definitions](#list-of-definitions)
+  * [Priority of strategies](#priority-of-strategies)
+  * [Stategies](#stategies)
+    * [Storage in batteries prioritising local PV production](#storage-in-batteries-prioritising-local-pv-production)
+    * [Only buffer EVs if network has spare capacity](#only-buffer-evs-if-network-has-spare-capacity)
+    * [Only buffer EVs with excess PV production](#only-buffer-evs-with-excess-pv-production)
+    * [Storage in electric vehicles](#storage-in-electric-vehicles)
+    * [Conversion of local PV excess using P2H](#conversion-of-local-pv-excess-using-p2h)
+    * [Conversion of local PV excess using P2G](#conversion-of-local-pv-excess-using-p2g)
+    * [Only buffer using heat humps if network has spare capacity](#only-buffer-using-heat-humps-if-network-has-spare-capacity)
+    * [Postponing of individual base-load](#postponing-of-individual-base-load)
+    * [Saving of aggregated base-load](#saving-of-aggregated-base-load)
+    * [Capping of solar PV](#capping-of-solar-pv)
+    * [Switch HHP to gas if congested](#switch-hhp-to-gas-if-congested)
+
+# Introduction
 
 ETMoses features a list of strategies which change the behaviour of the technologies in your local energy solution (LES). The strategies can be selected in the main page of ETMoses as shown in the image below. By hitting apply, the selected strategies will be applied to the entire LES, in other words to all nodes in that LES.
 

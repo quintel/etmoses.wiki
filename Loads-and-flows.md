@@ -1,3 +1,14 @@
+Table of Contents
+=================
+
+  * [Loads on the electricity network](#loads-on-the-electricity-network)
+    * [Load chart](#load-chart)
+    * [Stacked load chart](#stacked-load-chart)
+    * [Individual load](#individual-load)
+    * [Strategies](#strategies)
+  * [Loads on the gas network](#loads-on-the-gas-network)
+    * [Heat load](#heat-load)
+
 # Loads on the electricity network
 
 ## Load chart

@@ -1,10 +1,15 @@
-As the technologies and the associated networks in a local energy solution change, so will the business cases for the different stakeholders. These business cases will very likely determine the willingness of stakeholders to participate in a specific solution and thus determine the success of that solution. In addition to modelling the technical details of a local energy solution, ETMoses has the capability to define financial relations between the different stakeholders in a local energy solution. These financial relations constitute a so called market model. Based on the technical properties of a LES and the market model, the business case for each stakeholder is calculated. The [[business cases]] are described in a separate section. This section is all about the market models themselves.
+Table of Contents
+=================
 
-# Table of contents
-- [Market models](https://github.com/quintel/etmoses/wiki/Market-Models#Market-models)
-- [Attributes](https://github.com/quintel/etmoses/wiki/Market-Models#attributes)
-- [Measures](https://github.com/quintel/etmoses/wiki/Market-Models#measures)
-- [Tariffs](https://github.com/quintel/etmoses/wiki/Market-Models#tariffs)
+  * [Introduction](#introduction)
+  * [Market models](#market-models)
+  * [Attributes](#attributes)
+  * [Measures](#measures)
+  * [Tariffs](#tariffs)
+
+# Introduction
+
+As the technologies and the associated networks in a local energy solution change, so will the business cases for the different stakeholders. These business cases will very likely determine the willingness of stakeholders to participate in a specific solution and thus determine the success of that solution. In addition to modelling the technical details of a local energy solution, ETMoses has the capability to define financial relations between the different stakeholders in a local energy solution. These financial relations constitute a so called market model. Based on the technical properties of a LES and the market model, the business case for each stakeholder is calculated. The [[business cases]] are described in a separate section. This section is all about the market models themselves.
 
 # Market models
 
