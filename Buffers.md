@@ -1,7 +1,7 @@
 Table of Contents
 =================
 
-  * [Introducition](#introducition)
+  * [Introduction](#introduction)
   * [Modelling approach](#modelling-approach)
   * [Profiles for buffers (space heating and hot water)](#profiles-for-buffers-space-heating-and-hot-water)
   * [Technologies](#technologies)
@@ -32,7 +32,7 @@ Table of Contents
   * [Example #2: E_d &lt; E_b (T_b - T_low), T_d &gt; T_low](#example-2-e_d--e_b-t_b---t_low-t_d--t_low)
       * [Setup:](#setup-1)
 
-# Introducition
+# Introduction
 
 All space heating and hot water demand in ETMoses is supplied through a so-called buffer. ETMoses contains two types of buffers; one for space heating and one for hot water which can be added in the technology matrix. A profile has to be assigned to these buffers describing the space heating or hot water demand for each time step throughout the year. Several pre-defined profiles are available in ETMoses. In addition to a profile, a (storage) volume needs to be assigned to the buffer to describe how much energy the buffer can store. This volume can be `0` to represent the case when there is no buffer. The user can also assign cost to the buffer.
 
@@ -45,6 +45,11 @@ Heat can be supplied to these buffers by the following heating technologies. Det
 - [[Heat network]]
 
 These technologies are either boosting or buffering. Boosting technologies fulfill the space heating or hot water demand instantly; buffering technologies fill the buffer, such that the energy content of the buffer can be used to fulfill the demand for space heating or hot water at a later moment. Several [[strategies]] are available to make efficient use of the available storage volume in the buffers.
+
+Three attributes are important in describing a buffer: the output capacity, the demand and the volume.
+- The output capacity is defined as the amount of energy that can be extracted from the buffer per unit of time; the default value is `10 kW`.
+- It is difficult to set a default value for the annual space heating or hot water demand per buffer. If the buffers are inherited from the energy scenario in the Energy Transition Model, the demand is set to the average annual space heating or hot water demand per households. If a new buffer is added, the demand is left blank and it is up to the user to fill out this attribute
+- The volume per buffer (in kWh) is the equivalent of heating 100 liter of water from 15 degrees centigrade to 40 degrees and 50 degrees centigrade for space heating and hot water respectively
 
 Note that hybrid heat pumps should be assigned their own buffer as discussed in more detail in https://github.com/quintel/etmoses/issues/1159.
 
