@@ -1,4 +1,4 @@
-ETMoses is constantly evolving, either by new features being added or existing ones being improved. The terminology used within ETMoses, [the ETMoses GitHub issues](https://github.com/quintel/etmoses/issues) and this wiki has been refined over the course of the development of ETMoses. Below is a non-exhaustive list of terms used within ETMoses, some of which might be out-dated.
+ETMoses is constantly evolving, either by new features being added or existing ones being improved. The terminology used within ETMoses, [the ETMoses GitHub issues](https://github.com/quintel/etmoses/issues) and this Wiki has been refined over the course of the development of ETMoses. Below is a non-exhaustive list of terms used within ETMoses, some of which might be out-dated.
 
 # Conditional consumption
 

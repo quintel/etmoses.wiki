@@ -51,6 +51,6 @@ It is possible to select one of three tariffs for each financial relation in the
 
 1. **Fixed-rate**: a user-defined fixed rate assigned to the measure.
 
-2. **Price curve**: a time dependent price curve is assigned to the measure. These price curves or financial profiles are described in detail in the [[profiles]] page of this wiki.
+2. **Price curve**: a time dependent price curve is assigned to the measure. These price curves or financial profiles are described in detail in the [[profiles]] page of this Wiki.
 
 3. **Merit price**: the merit order price is calculated based on the electricity producers that were transferred from the local energy scenario to the LES. If the electricity consumption or production changes, the merit order is re-run to determine the price per **kWh** on a 15 minute basis. Note that when you have created a local energy solution from a scaled scenario that does not include the energy sector, selecting the merit price will not give meaningful results as the merit order is not available. 

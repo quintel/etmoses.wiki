@@ -11,7 +11,7 @@ The high-voltage (HV) net is assumed to lie outside of the testing ground and se
 
 # Topologies
 
-You can define the exact layout of the electricity network in your LES with a so-called topology. You can use an existing topology or create a new one. The details for this are described in the [[topologies]] section of this wiki.
+You can define the exact layout of the electricity network in your LES with a so-called topology. You can use an existing topology or create a new one. The details for this are described in the [[topologies]] section of this Wiki.
 
 # Calculating loads
 

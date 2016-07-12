@@ -1,4 +1,4 @@
-ETMoses is constantly evolving, either by new features being added or existing ones being improved. You can keep track of the current developments by looking at the [list of open GitHub issues](https://github.com/quintel/etmoses/issues). This wiki will be updated to reflect these changes and can therefore be considered as a living document.
+ETMoses is constantly evolving, either by new features being added or existing ones being improved. You can keep track of the current developments by looking at the [list of open GitHub issues](https://github.com/quintel/etmoses/issues). This Wiki will be updated to reflect these changes and can therefore be considered as a living document.
 
 This page is intended to list the more frequently asked questions and their answers.
 
