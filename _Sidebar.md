@@ -31,4 +31,5 @@
   - [[Power to heat]]
   - [[Residential PV]]
   - [[Gas heating technologies]]
+  - [[District heating]]
 - [[Frequently asked questions]]
