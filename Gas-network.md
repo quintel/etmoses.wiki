@@ -73,7 +73,7 @@ The following aspects of the gas network are shown in this chart:
 - **Feed-in**: how much fed-in gas is flowing through the connector between the two pressure levels
 - **Consumption**: how much consumed gas is flowing through the connector between the two pressure levels
 - **Deficit**: the deficit that occurs at the connector between the two pressure levels due to limited capacities
-- **Flaring**: how much gas has to be flared because of limited capacities of the network components
+- **Flaring**: The amount of gas that exceeds the capacity limits of the network. The term flaring is used, because flaring is a method that is used in these situations, but this hardly happens in practice.
 
 ## Business cases
 
