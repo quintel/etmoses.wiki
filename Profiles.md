@@ -42,7 +42,7 @@ The load profiles determine the electricity load of baseloads and other technolo
 
 The financial profiles determine the price of electricity on a 15 minute basis. Various profiles are available by default. These financial profiles can be used in a market model when the `Price curve` option under `Tariff` is selected.
 
-* Day-and-night tariff curves: there are several curves available to represent electricity prices that vary in time. Users can add their own profile for use in the market model.
+* Day-and-night tariff curves: there are several curves available to represent electricity prices that vary in time. Users can add their own profile for use in the market model. Currently, the curves have been uploaded by users of the model and are not researched or documented by Quintel.
 
 ## Behavior profiles
 
