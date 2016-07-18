@@ -8,7 +8,7 @@ ETMoses allows the various stakeholders to gain insights into the effects of the
 
 ETMoses is integrated with the Energy Transition Model and derives its data from the Energy Transition Model dataset and real-life local energy solutions from our partners.
 
-Creating and exploring a local energy solution can be a complex process. This Wiki is intended to describe the different steps in that process, starting with a [[Quick start guide]]. Where necessary the different steps in the process have a dedicated, more detailed page, which can be accessed from the sidebar menu. The [[ETMoses menu]] section provides a good starting point for this.
+Creating and exploring a local energy solution can be a time consuming process. This Wiki is intended to describe the different steps in that process, starting with a [[Quick start guide]]. Where necessary the different steps in the process have a dedicated, more detailed page, which can be accessed from the sidebar menu. The [[ETMoses menu]] section provides a good starting point for this.
 
 The reliability of the results from ETMoses highly depends on the quality of the input data. Quintel and its partners have spent significant effort in researching this input data, which are described in more detail in the [[modelling approach]] and [[technologies]] sections. ETMoses is, however, highly customizable and users can enter their own parameters for technologies and networks, use their own profiles and create custom market models to build a local energy solution that reflects their ideas.
 
