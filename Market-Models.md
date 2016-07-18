@@ -29,7 +29,7 @@ Each node in the topology of a local energy solution can be assigned to a stakeh
 
 4. **Applied to stakeholder**: each node in a local energy solution belongs to a stakeholder. The *applied to stakeholder* attribute allows you to select to which stakeholder, and thus the associated node, this measure is applied. More than one node can be assigned to a stakeholder; in that case the measure will return the sum of the results of that measure for all these nodes. The selected stakeholder does not necessarily have to be the same as the payer or payee.
 
-5. **Tariff**: ETMoses contains three different tariff: a fixed tariff, a user-defined price curve or the merit order price curve as calculated for your local scenario in the Energy Transition Model (see the [tariffs](https://github.com/quintel/etmoses/wiki/Market-Models#tariffs) section for more details).
+5. **Tariff**: ETMoses contains three different tariffs: a fixed tariff, a user-defined price curve or the merit order price curve as calculated for your local scenario in the Energy Transition Model (see the [tariffs](https://github.com/quintel/etmoses/wiki/Market-Models#tariffs) section for more details).
 
 # Measures
 
