@@ -19,7 +19,7 @@ Table of Contents
 
 # Introduction
 
-ETMoses features a list of strategies which change the behaviour of the technologies in your local energy solution (LES). The strategies can be selected in the main page of ETMoses as shown in the image below. By hitting apply, the selected strategies will be applied to the entire LES, in other words to all nodes in that LES.
+ETMoses features a list of strategies which change the behaviour of the technologies in your local energy solution (LES). The strategies can be selected in the main page of ETMoses as shown in the image below. By hitting apply, the selected strategies will be applied to the entire LES, in other words to all nodes in that LES.The technolgoes can only work if the related technologies are available in the LES'technology table.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160705-screenshot-strategies.png)
 
@@ -64,7 +64,7 @@ This strategy tries to use local excess PV production only to buffer EV batterie
 If this strategy is active, EVs will also be able to discharge part of their electricity to the grid. They will retain enough electricity to make the upcoming trip.
 
 ## Conversion of local PV excess using P2H
-With this strategy enabled, local excess production (currently only solar PV) is converted to heat which is stored in a buffer for hot water.
+With this strategy enabled, local excess production (currently only solar PV) is converted to heat which is stored in a buffer for hot water. P2H is implemented in ETMoses as a small electric boiler before an existing condensing combi boiler.
 
 ## Conversion of local PV excess using P2G
 With this strategy enabled, local excess production (currently only solar PV) is converted to hydrogen gas which is stored in the local gas network or used instantaneously in the end-point.
