@@ -25,7 +25,7 @@ Heat networks are an interesting alternative to providing space heating and hot 
 
 Modelling a heat network in ETMoses starts in the Energy Transition Model and involves several steps that are described below. 
 
-- First the user has to set which percentage of space heating and hot water is is provided by a heat-network (a.k.a. district heating). Below is a screenshot showing how to set this percentage for space heating. As similar slider is available for hot water.
+- First the user has to set which percentage of space heating and hot water is provided by a heat-network (a.k.a. district heating). Below is a screenshot showing how to set this percentage for space heating. As similar slider is available for hot water.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-network.png)
 
