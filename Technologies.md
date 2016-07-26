@@ -61,7 +61,7 @@ The default values of these technologies have been researched by Quintel and the
 - **Demand [kWh]**: amount of energy produced or consumed annually by the technology
 - **Volume [kWh]**: amount of energy that can be stored in the technology
 - **Initial investment**: investment costs per unit of the technology
-- **O&M costs per full load hour*: operation & maintenance costs per full load hour
+- **O&M costs per full load hour**: operation & maintenance costs per full load hour
 - **COP / Efficiency**: coefficient of performance or efficiency of the technology as a decimal number
 
 # Double counting of depreciation costs for space heating and hot water technologies
