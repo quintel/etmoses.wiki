@@ -44,6 +44,6 @@ A LES contains 5 EVs, and there are 10 possible EV-profiles available to ETMoses
 
 A LES contains 50 EVs, and there are 10 possible EV-profiles available to ETMoses. All EVs are connected to the same end-point.
 
-* Maximum concurrency: all 50 EVs use the same profile. They are treated as one group with units=5
+* Maximum concurrency: all 50 EVs use the same profile. They are treated as one group with units=50
 * Minimum concurrency: the 50 EVs are split into 5 groups with units=10 and one profile per group
 
