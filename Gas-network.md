@@ -51,6 +51,7 @@ These three are the most common used materials at the 100 mbar level.
 - pe_hp: a gas pipe at 4 or 8 bar made out of PE
 - ductile_iron_hp: a gas pipe at 4 or 8 bar made out of ductile iron
 - steel_hp: a gas pipe at 4 or 8 bar made out of steel
+
 These are the most common used materials for gas pipes at 4 and 8 bar. 
 
 - as: afleverstation = delivery station
