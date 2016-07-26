@@ -49,6 +49,7 @@ These three are the most common used materials at the 100 mbar level.
 
 - pe_hp: a gas pipe at 4 or 8 bar made out of PE
 - ductile_iron_hp: a gas pipe at 4 or 8 bar made out of ductile iron
+
 These together with the steel pipes are the most common used materials for gas pipes at 4 and 8 bar. 
 
 - as: afleverstation = delivery station
@@ -56,6 +57,7 @@ These together with the steel pipes are the most common used materials for gas p
 For an explanation see this issue: https://github.com/quintel/etmoses/issues/984 
 
 - drs: drukregelstation = pressure control station
+
 The connector between 8 bar and 4 bar.  
 
 In the market model, the user can add transactions based on gas-consumption and connections. More on this can be found in the section about the [modelling approach] (https://github.com/quintel/etmoses/wiki/Gas-network#measuring-gas-consumption) below.
