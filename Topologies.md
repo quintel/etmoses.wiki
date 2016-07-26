@@ -110,6 +110,42 @@ Keywords following the 'name' keyword need to have the same indentation. This en
 ## Units
 The 'units' keyword has a special function: it multiplies the capacity and investment cost of the component. This can be used to group many components of the same type. No other attributes of the component are multiplied by the 'units'. This also holds for the 'children'. The user is responsible for keeping things consistent: e.g. if you increase the capacity of a node, the capacities of its children will *not* be increased. If you would like these capacities to increase as well, you need to update them manually.
 
+### Example 1
+
+Consider e.g. the following excerpt from the example above. If you would change the capacity of `HV-MV Trafo` (at arrow 1), this not change the capacity of its children. In case you also want to change the capacity of its child `MV-LV Trafo #1`, you need to do this by updating the capacity at arrow 2.
+
+```
+- name: HV-MV Trafo
+  capacity: 16000 <--- 1
+  technical_lifetime: 30
+  investment_cost: 150000
+  stakeholder: system operator
+  children:
+  - name: 'MV-LV Trafo #1'
+    capacity: 2000 <--- 2
+    technical_lifetime: 30
+    investment_cost: 50000
+    stakeholder: system operator
+    children:
+```
+
+### Example 2
+
+
+
+```
+  - name: 'MV-LV Trafo #1'
+    capacity: 2000
+    technical_lifetime: 30
+    investment_cost: 50000
+    stakeholder: system operator
+    children:
+    - name: Households 1
+      capacity: 17.25
+      units: 33 <--- 3
+      stakeholder: customer
+```
+
 ## Stakeholders
 Examples of stakeholders are listed below. In principle, you can give the stakeholder any name you want. However, only those stakeholders pre-defined in the [[market models]] can be used within these market models.
 
