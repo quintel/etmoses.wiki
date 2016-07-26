@@ -42,6 +42,8 @@ The user can select the assets at each pressure level and adjust their propertie
 
 The acronyms used in the gas asset table are explained below:
 
+### Pipes
+
 - pe_lp: a gas pipe at 100 mbar made out of PE
 - pvc_lp: a gas pipe at 100 mbar made out of PVC
 - steel_lp: a gas pipe at 100 mbar made out of steel
@@ -52,7 +54,9 @@ These three are the most common used materials at the 100 mbar level.
 - ductile_iron_hp: a gas pipe at 4 or 8 bar made out of ductile iron
 - steel_hp: a gas pipe at 4 or 8 bar made out of steel
 
-These are the most common used materials for gas pipes at 4 and 8 bar. 
+These are the most common used materials for gas pipes at 4 and 8 bar.
+
+### Connectors
 
 - as: afleverstation = delivery station
 - has: hoofd afleverstation = main delivery station
@@ -60,6 +64,10 @@ These are the most common used materials for gas pipes at 4 and 8 bar.
 For an explanation see this issue: https://github.com/quintel/etmoses/issues/984 
 
 - drs: drukregelstation = pressure control station (The connector between 8 bar and 4 bar).  
+
+### Compressors
+
+
 
 In the market model, the user can add transactions based on gas-consumption and connections. More on this can be found in the section about the [modelling approach] (https://github.com/quintel/etmoses/wiki/Gas-network#measuring-gas-consumption) below.
 
