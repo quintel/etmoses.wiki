@@ -45,6 +45,7 @@ The acronyms used in the gas asset table are explained below:
 - pe_lp: a gas pipe at 100 mbar made out of PE
 - pvc_lp: a gas pipe at 100 mbar made out of PVC
 - steel_lp: a gas pipe at 100 mbar made out of steel
+
 These three are the most common used materials at the 100 mbar level. 
 
 - pe_hp: a gas pipe at 4 or 8 bar made out of PE
@@ -54,6 +55,7 @@ These together with the steel pipes are the most common used materials for gas p
 
 - as: afleverstation = delivery station
 - has: hoofd afleverstation = main delivery station
+
 For an explanation see this issue: https://github.com/quintel/etmoses/issues/984 
 
 - drs: drukregelstation = pressure control station
