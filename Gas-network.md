@@ -3,6 +3,9 @@ Table of Contents
 
   * [Introduction](#introduction)
     * [User interface](#user-interface)
+      * [Pipes](#pipes)
+      * [Connectors](#connectors)
+      * [Compressors](#compressors)
   * [Results](#results)
     * [Loads and flows](#loads-and-flows)
     * [Business cases](#business-cases)
