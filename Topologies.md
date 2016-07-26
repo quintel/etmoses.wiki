@@ -8,6 +8,8 @@ Table of Contents
     * [Attributes](#attributes)
     * [Connecting children](#connecting-children)
     * [Units](#units)
+      * [Example 1](#example-1)
+      * [Example 2](#example-2)
     * [Stakeholders](#stakeholders)
     * [Business cases](#business-cases)
   * [Review the network topology parameters](#review-the-network-topology-parameters)
@@ -108,7 +110,7 @@ Underneath the 'children' keyword (and the colon), the names of the children can
 Keywords following the 'name' keyword need to have the same indentation. This ensures that they are interpreted as part of the same component (node).
 
 ## Units
-The 'units' keyword has a special function: it multiplies the capacity and investment cost of the component. This can be used to group many components of the same type. No other attributes of the component are multiplied by the 'units'. This also holds for the 'children'. The user is responsible for keeping things consistent: e.g. if you increase the capacity of a node, the capacities of its children will *not* be increased. If you would like these capacities to increase as well, you need to update them manually.
+The 'units' keyword has a special function: it multiplies the capacity and investment cost of the component. This can be used to group many components of the same type. No other attributes of the component are multiplied by the 'units'. The user is responsible for keeping things consistent: e.g. if you increase the capacity of a node, the capacities of its children will *not* be increased. If you would like these capacities to increase as well, you need to update them manually.
 
 ### Example 1
 
@@ -131,17 +133,17 @@ Consider e.g. the following excerpt from the example above. If you would change 
 
 ### Example 2
 
-
+Consider the second excerpt from the same example above. The capacity of the node `Households 1` is `33 * 17.25 kW` (i.e. the value of `units` (arrow 3) times the value of `capacity` (arrow). Changing the number of units or the capacity will result in a different capacity for this node; it will however not affect the capacity of the node `MV-LV Trafo #1` (arrow 5).
 
 ```
   - name: 'MV-LV Trafo #1'
-    capacity: 2000
+    capacity: 2000 <--- 5
     technical_lifetime: 30
     investment_cost: 50000
     stakeholder: system operator
     children:
     - name: Households 1
-      capacity: 17.25
+      capacity: 17.25 <--- 4
       units: 33 <--- 3
       stakeholder: customer
 ```
