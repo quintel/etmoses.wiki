@@ -37,6 +37,8 @@ The gas section in ETMoses was added to help answer these questions. The user in
 
 ## User interface
 
+### Gas asset list
+
 When editing a LES, the user is shown the following gas asset list:
 
 ![Gas asset list](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_asset_list.png)
@@ -45,7 +47,7 @@ The user can select the assets at each pressure level and adjust their propertie
 
 The acronyms used in the gas asset table are explained below:
 
-### Pipes
+#### Pipes
 
 - pe_lp: a gas pipe at 100 mbar made out of PE
 - pvc_lp: a gas pipe at 100 mbar made out of PVC
@@ -59,7 +61,7 @@ These three are the most common used materials at the 100 mbar level.
 
 These are the most common used materials for gas pipes at 4 and 8 bar.
 
-### Connectors
+#### Connectors
 
 - as: afleverstation = delivery station
 - has: hoofd afleverstation = main delivery station
@@ -68,9 +70,11 @@ For an explanation see this issue: https://github.com/quintel/etmoses/issues/984
 
 - drs: drukregelstation = pressure control station (The connector between 8 bar and 4 bar).  
 
-### Compressors
+#### Compressors
 
 
+
+### Market model
 
 In the market model, the user can add transactions based on gas-consumption and connections. More on this can be found in the section about the [modelling approach] (https://github.com/quintel/etmoses/wiki/Gas-network#measuring-gas-consumption) below.
 
