@@ -1,6 +1,7 @@
 Table of Contents
 =================
 
+  * [Table of Contents](#table-of-contents)
   * [Introduction](#introduction)
   * [Types of profiles](#types-of-profiles)
     * [Load Profiles](#load-profiles)
@@ -24,11 +25,8 @@ Table of Contents
         * [Solar PV](#solar-pv)
         * [Deprecated](#deprecated)
         * [Miscellaneous](#miscellaneous)
-* [Space heating](#space-heating) 
-         
-* [Hot water](#hot-water)
-          
-
+        * [Space heating](#space-heating)
+        * [Hot water](#hot-water)
 
 # Introduction
 
