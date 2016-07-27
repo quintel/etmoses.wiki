@@ -48,9 +48,7 @@ The following aspects of the gas network are shown in the chart above:
 - **Feed-in**: how much fed-in gas is flowing through the connector between the two pressure levels
 - **Consumption**: how much consumed gas is flowing through the connector between the two pressure levels
 - **Deficit**: the deficit that occurs at the connector between the two pressure levels due to limited capacities
-- **Flaring**: The amount of gas that exceeds the capacity limits of the network.
-
-Locally produced gas can be fed into the 125 mbar pressure level. If not all this gas is consumed at this level, it is compressed and moved to a higher pressure level. If the capacity of the compressor is not sufficient to compress all gas, the remaining gas is surplus. This item shows how much gas would be needed to be flared at the interface between two pressure levels. The term flaring is used, because flaring is a method that can be used in these situations, but this hardly happens in practice. Instead the producer will need to feed less into the grid.
+- **Flaring**: The amount of gas that exceeds the capacity limits of the network. - Locally produced gas can be fed into the 125 mbar pressure level. If not all this gas is consumed at this level, it is compressed and moved to a higher pressure level. If the capacity of the compressor is not sufficient to compress all gas, the remaining gas is surplus. This item shows how much gas would be needed to be flared at the interface between two pressure levels. The term flaring is used, because flaring is a method that can be used in these situations, but this hardly happens in practice. Instead the producer will need to feed less into the grid.
 
 ## Heat load
 
