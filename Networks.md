@@ -17,7 +17,8 @@ ETMoses determines the number of connections to the electricity, gas and heat ne
 
 ## Number of electricity connections
 
-ETMoses determines the number of electricity connections per node from the total number of base load units (i.e. the sum of the number of units `Buildings` and `Households) for that node. If, e.g., a node has 10 units of `Buildings` and 50 units of `Households`, the number of electricity connections for that node is 60. In order to use this number of connections in a market model, the node has to be assigned to a stakeholder. The number of electricity connections for that stakeholder is equal to the sum of the number of electricity connections for all nodes belonging to that stakeholder.
+ETMoses determines the number of electricity connections per node from the total number of base load units (i.e. the sum of the number of units `Buildings` and `Households`) for that node. If, e.g., a node has 10 units of `Buildings` and 50 units of `Households`, the number of electricity connections for that node is 60. In order to use this number of connections in a market model, the node has to be assigned to a stakeholder. The number of electricity connections for that stakeholder is equal to the sum of the number of electricity connections for all nodes belonging to that stakeholder.
+If you want to assign different prices for different connections for customer groups and buildings, you have to make different nodes for them and assign different stakeholders.
 
 ## Number of gas connections
 
