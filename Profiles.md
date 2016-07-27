@@ -21,13 +21,14 @@ Table of Contents
             * [households](#households-1)
             * [buildings](#buildings-1)
         * [Electric vehicles](#electric-vehicles)
-        * [Heat pumps](#heat-pumps)
-          * [Hot water](#hot-water)
-          * [Space heating](#space-heating)
         * [Solar PV](#solar-pv)
         * [Deprecated](#deprecated)
         * [Miscellaneous](#miscellaneous)
-        * [Power-to-heat](#power-to-heat)
+* [Space heating](#space-heating) 
+         
+* [Hot water](#hot-water)
+          
+
 
 # Introduction
 
@@ -138,35 +139,6 @@ The availability profiles are used to determine the absolute minimum charge that
 
 The availability is expressed as a percentage of the battery volume (i.e. 25 kWh).
 
-#### Heat pumps
-
-##### Hot water
-
-As we could not find any reliable, measured load profiles for heat pumps, we generated several load profiles ourselves.
-
-In ETMoses, heat pumps for how water are considered to always have a buffer tank. The heat pump is used to store energy in the tank by heating up the water in it. Hot water consumption extracts energy (i.e. heat) from the tank.
-
-Like with EV, the profiles for heat pumps are used to describe more than just the instantaneous load exerted on the network by heat pumps. In fact heat pumps are described by two profiles: a use profile describing the instanteneous hot water demand (expressed as a fraction of the maximum amount of energy that can be stored in the tank) and an availability profile describing how much energy needs to be stored in the tank to fulfill future demand. If the tank does not contain enough energy to meet the demand, we assume that a (non-electric) back-up burner will meet the remaining demand.
-
-We generate typical domestic hot water (DHW) profiles for a period of one year and time steps of 15 minutes. The script is based in great part on Realistic Domestic Hot-Water Profiles in Different Time Scales, Jordan (2001)](http://sel.me.wisc.edu/trnsys/trnlib/iea-shc-task26/iea-shc-task26-load-profiles-description-jordan.pdf). This study assumes a daily average DHW use of 200 liters and distinguishes four types of DHW consumption, each with an associated volume and average daily occurence:
-
-- type A: short load (1 liter per event, 28 occurences per day)
-- type B: medium load (6 liter per event, 12 occurences per day)
-- type C: bath (140 liter per event, 0.143 occurences per day (once a week))
-- type D: shower (40 liter per event, 2 occurences per day)
-
-According to Jordan (2001), the duration of each of these types is shorter than 15 minutes (i.e. the time resolution of our simulation). Hence we decided to only model the probability that an event occurs within each 15 minute time step and assign the entire volume of that event to that 15 minute bin. The probability of each type of event varies throughout the year (i.e. slightly more DHW consumption in winter), throughout the week (more in the
-weekend) and throughout the day (e.g. no DHW consumption during the night). We calculate the overall probability that events of all four types occur at a specific 15 minutes time window. From these probability functions we generate random DHW patterns.
-
-The script returns two types of profiles:
-
-- use profiles: randomly generated profiles with a time resolution of 15. To match the needs of ETMoses these exported profiles are scaled to the maximal storage volume of the boiler used in ETM for P2H
-- availability profiles: the profiles indicate how full the boiler has to be in order to meet future demands. The profiles are derived from the use profile by and are also expressed as a fraction of the maximal storage volume
-
-##### Space heating
-
-As we could not find any reliable, measured load profiles for heat pumps, we generated several load profiles ourselves. This script generates load profiles for heat pumps based on the outdoor temperature profile measured in De Bilt and downloaded from the [KNMI website](http://www.knmi.nl/nederland-nu/klimatologie/uurgegevens), the solar irradiance in Maastricht, also downloaded from the [SoDa website](http://www.soda-is.com/eng/services/services_radiation_free_eng.php) and some simple characteristics of the house like thermostat temperature, surface areas and insulation values. The temperature and solar data for 2013 have been used.
-
 #### Solar PV
 
 The solar PV load profiles have been downloaded from the [SoDa website](http://www.soda-is.com/eng/services/services_radiation_free_eng.php) for the year 2013. To match the needs of ETMoses these profiles have been scaled such that their peak load is equal to 1.
@@ -179,10 +151,24 @@ This category contains older profiles that are needed for previously created LES
 
 Contains profiles that do not fall in any of the other categories.
 
-#### Power-to-heat
+#### Space heating
 
-Power-to-heat is implemented in ETMoses as a small electric boiler (~100 liter) before an existing condensing combi boiler. The water in the electric boiler can be heated with excess (or cheap) electricity, effectively preheating the water that goes into the combi boiler and leaving less heating to be done for the combi boiler. This reduces the gas consumption.
+These profiles can be associated with a space heating buffer and determine how this buffer will be 'emptied'. The technologies connected to this buffer need to make sure that the buffer is filled in time (see [[buffers]] for more details). 
 
-In order to describe how much energy is drawn from the boiler, ETMoses contains use profiles. These profiles have been constructed in the same way as the use profiles for heat pumps for hot water (see detailed description above).
+The default space heating profiles have been created by [ECN](https://www.ecn.nl/) and have been used by [Ecofys](http://www.ecofys.com/) in their study [Waarde van slimme netten](http://www.ecofys.com/nl/projects/waarde-van-slimme-netten/).
 
+#### Hot water
 
+These profiles can be associated with a water heating buffer and determine how this buffer will be 'emptied'. The technologies connected to this buffer need to make sure that the buffer is filled in time (see [[buffers]] for more details). 
+
+As we could not find any reliable, measured load profiles for domestic hot water (DHW) consumption, we generated several load profiles ourselves.
+
+We generated typical domestic hot water (DHW) profiles for a period of one year and time steps of 15 minutes. The script is based in great part on [Realistic Domestic Hot-Water Profiles in Different Time Scales, Jordan (2001)](http://sel.me.wisc.edu/trnsys/trnlib/iea-shc-task26/iea-shc-task26-load-profiles-description-jordan.pdf). This study assumes a daily average DHW use of 200 liters and distinguishes four types of DHW consumption, each with an associated volume and average daily occurence:
+
+- type A: short load (1 liter per event, 28 occurences per day)
+- type B: medium load (6 liter per event, 12 occurences per day)
+- type C: bath (140 liter per event, 0.143 occurences per day (once a week))
+- type D: shower (40 liter per event, 2 occurences per day)
+
+According to Jordan (2001), the duration of each of these types is shorter than 15 minutes (i.e. the time resolution of our simulation). Hence we decided to only model the probability that an event occurs within each 15 minute time step and assign the entire volume of that event to that 15 minute bin. The probability of each type of event varies throughout the year (i.e. slightly more DHW consumption in winter), throughout the week (more in the
+weekend) and throughout the day (e.g. no DHW consumption during the night). We calculate the overall probability that events of all four types occur at a specific 15 minutes time window. From these probability functions we generate random DHW patterns. We generated ten random DHW consumption profiles (DHW Demand #1 through #10).
