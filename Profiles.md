@@ -70,7 +70,7 @@ The following attributes have to be supplied when creating a new load profile:
 
 Note that the unit of the profile should be `kW`.
 
-* Some attributes have to used with caution as the overwrite the corresponding attribute of the technology to which it is assigned and may therefore lead to unexpected results.
+* Some attributes have to be used with caution as they overwrite the corresponding attribute of the technology to which it is assigned and may therefore lead to unexpected results.
 
 ## Financial profiles
 
