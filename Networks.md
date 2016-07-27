@@ -17,14 +17,15 @@ ETMoses determines the number of connections to the electricity, gas and heat ne
 
 ## Number of electricity connections
 
-
+ETMoses determines the number of electricity connections per node from the total number of base load units (i.e. the sum of the number of units `Buildings` and `Households) for that node. If, e.g., a node has 10 units of `Buildings` and 50 units of `Households`, the number of electricity connections for that node is 60. In order to use this number of connections in a market model, the node has to be assigned to a stakeholder. The number of electricity connections for that stakeholder is equal to the sum of the number of electricity connections for all nodes belonging to that stakeholder.
 
 ## Number of gas connections
 
+The number of gas connections for a node in ETMoses follows the number of electricity connections, provided that a gas technology is connected. If a node has 10 electricity connections and at least 1 gas technology, the number of gas connections will be 10. If that same node (10 electricity connections) has no gas technologies installed, the number of gas connections will be 0. In order to use this number of connections in a market model, the node has to be assigned to a stakeholder. The number of gas connections for that stakeholder is equal to the sum of the number of gas connections for all nodes belonging to that stakeholder.
 
 ## Number of heat connections
 
-The number of heat connections belonging to a specific stakeholder is determined as the maximum of the number of units `Households space heater district heating` and `Households water heater district heating` in the technology matrix for all nodes that are associated with that stakeholder.
+The number of heat connections for a node is determined as the maximum of the number of units `Households space heater district heating` and `Households water heater district heating` in the technology matrix for that node. In order to use this number of heat connections in a market model, the node has to be assigned to a stakeholder. The number of heat connections for that stakeholder is equal to the sum of the number of heat connections for all nodes associated with that stakeholder.
 
 For more details see [here](https://github.com/quintel/etmoses/wiki/Heat-network#number-of-heat-network-connections).
 
