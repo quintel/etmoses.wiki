@@ -33,7 +33,7 @@ When looking at future energy systems the following questions are relevant in th
 * For existing neighbourhoods: should we refurbish existing infrastructure?
 * How big are the investments in the electricity network that we can prevent if we keep the current gas network operational? And what would that cost?
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
-* What losses are associated with feeding in upgrading locally produced gas and  to a higher pressure level in the case the capacity or demand in the area is not enough?
+* What losses are associated with feeding in locally produced and upgraded gas? What happens when the capacity or demand at the pressure level where the gas is fed in is not sufficient?
 
 The gas section in ETMoses was added to help answer these questions. The user interface in ETMoses related to the gas network is discussed first and the results thereafter. The modelling approach  and assumptions related to the gasnetwork are explained at the end of this page.
 
