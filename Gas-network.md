@@ -108,7 +108,7 @@ The costs related to the gas network assets and technologies are included in the
 
 ### Yearly depreciation and maintenance cost of the gas network
 
- An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure is calculated as:
+ An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure are calculated as:
 ```
 depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
 ```
