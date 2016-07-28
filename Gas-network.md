@@ -70,7 +70,9 @@ These are the most common used materials for gas pipes at 4 and 8 bar.
 
 For an explanation see this issue: https://github.com/quintel/etmoses/issues/984 
 
-- drs: drukregelstation = pressure control station (The connector between 8 bar and 4 bar).  
+- drs: "drukregelstation" = pressure control station (the connector between 125 mbar and 4 bar).  
+- os: "overslagstation" = transfer station (the connector between 4 and 8 bar).
+- gos: "gas ontvangst station" = gas reception station (the connector between 8 and 40 bar). 
 
 #### Compressors
 
