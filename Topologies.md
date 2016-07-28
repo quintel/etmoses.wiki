@@ -30,7 +30,8 @@ Topologies in ETMoses are defined in a simple nested textfile (YML format). With
 
 * the number of MV networks in the testing ground
 * the number of LV networks connected to the MV networks
-* the number of direct connections to the MV net (for wind-turbines or larger CHP)
+* the number of direct connections to the MV net 
+* the capacities of the network components
 * investment costs and technical lifetimes for network components
 * the stakeholder that owns the network component
 
