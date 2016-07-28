@@ -145,7 +145,7 @@ In order to calculate the potential for storing gas and the losses associated wi
 
 * capacity for extraction (consumption) [kW]: The capacity of extraction is assumed to be unlimited
 * capacity for feed-in [kW]: The capacity for feed-in is limited by the installed capacity of compressors
-* losses for compression of feed-in [kW] due to capacity or demand contraints at the lower level: Losses are taken to be 3% per compression-step
+* losses for compression of feed-in [kW]: These are caused by capacity or demand constraints at the lower pressure level. Losses are assumed to be 3% per compression-step
 
 Contrary to the load calculation for electricity, there is no flexible network topology but rather a static 'stack' of buffers which communicate with each other. The gas topology can be visualised as follows:
 
@@ -158,11 +158,11 @@ The levels, and the connectors have the same structure and functionality at all 
 The calculation steps are (for each time-step):
 
 1. start at lowest gas level and add/subtract all load of connected gas-technologies.
-2. check sign of load
+2. check sign of load:
   * if net consumption, import from higher level and go to step 4, 
-  * if net production, pressurise gas constrained by compressor capacity and subtract losses
-3. keep track of the size of the flow and the losses and store them
-4. go to the next level
+  * if net production, pressurise gas constrained by compressor capacity and subtract losses.
+3. keep track of the size of the flow and the losses and store them.
+4. go to the next level.
 
 ## Consumption of gas by various stakeholders (including possible costs)
 
@@ -172,7 +172,7 @@ In this section we describe how the consumption of gas as a commodity by stakeho
 * Gas-consumption is taken into account in market models and business cases
 
 ### Associating gas-consumption with stakeholders
-Consumption can take place at the lowest (125 millibar) pressure level of the gas network. An end-point of the electricity network topology is 'connected' to the gas network *if there is at least one gas-technology attached to that end-point*.
+Consumption takes place at the lowest (125 millibar) pressure level of the gas network. An end-point of the electricity network topology is 'connected' to the gas network *if there is at least one gas-technology attached to that end-point*.
 
 The number of gas-connections is determined similarly to the number of connection for the electricity network: the number of base-load technologies is used as a proxy. 
 
