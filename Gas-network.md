@@ -51,11 +51,11 @@ The acronyms used in the gas asset table are explained below:
 
 #### Pipes
 
-- pe_lp: a gas pipe at 100 mbar made out of PE
-- pvc_lp: a gas pipe at 100 mbar made out of PVC
-- steel_lp: a gas pipe at 100 mbar made out of steel
+- pe_lp: a gas pipe at 125 mbar made out of PE
+- pvc_lp: a gas pipe at 125 mbar made out of PVC
+- steel_lp: a gas pipe at 125 mbar made out of steel
 
-These three are the most common used materials at the 100 mbar level. 
+These three are the most common used materials at the 125 mbar level. 
 
 - pe_hp: a gas pipe at 4 or 8 bar made out of PE
 - ductile_iron_hp: a gas pipe at 4 or 8 bar made out of ductile iron
