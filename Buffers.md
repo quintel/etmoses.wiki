@@ -86,6 +86,8 @@ Buffers must be associated with profiles which describe the demand. Profiles des
 
 Profiles also are characterised by a temperature (T_demand): that of the water thats is required to fulfill the demand. This temperature is fixed throughout the year. Currently we will fix these temperatures to 50 degrees for hot water and 40 degrees for space heating. Later, they can become flexible. 
 
+The default profiles in ETMoses are described in the Profiles section.
+
 # Technologies 
 
 There are various technologies which can fill the buffer **or** heat the water to higher temperatures **after** it leaves the buffer. This is often needed as the buffer may cool down because heat is extracted from it and T_buffer falls below T_low.
