@@ -169,4 +169,4 @@ In order to take the depreciation costs of a node into account in the business c
 
 # Review the network topology parameters
 
-This is especially relevant when you create a LES with an existing topology. You can review and modify the properties of the topology by going to the `Topology` tab under the `Edit LES` button. The syntax described above can be applied here as well.
+This is especially relevant when you create a LES with an existing topology. You can review and modify the properties of the topology by going to the `Topology` tab under the `Edit LES` button. The syntax described above can be applied here as well. Also note that the LES only will give meaningful results about congestion when the capacities in the topology are somewhat related to the number of residences.
