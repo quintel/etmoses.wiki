@@ -131,11 +131,27 @@ We generated 11 different EV availability profiles for 11 different drivers. We 
 weekend days. The commute to work follows the same pattern every workday (i.e. the same departure and arrival times and distance travelled). In order to avoid the charging to start on exactly the same time every workday, we add a random time to the departure and arrival times in the interval [-30, 30] minutes. We do the same for weekend days. For weekend days we pick a random trip from a list of 14 'other' activities. Both the work and othe data come from table D.1 in the [PhD thesis of Remco Verzijlbergh (2013)](http://repository.tudelft.nl/view/ir/uuid%3A47c8faa7-94de-40fe-8be7-fccec6ee07bb/). Finally we take into account (public) 
 holidays and sick leave by assuming that the EV stays at home for about 18% of the work days, selected randomly.
 
-The script assumes a charging power of 3.7 kW. Depending on the required charge the script works out when charging needs to start in order to fulfill future demand.
+The script assumes a charging power of 3.7 kW. Depending on the required charge the script works out when charging needs to start in order to fulfil future demand.
 
 The availability profiles are used to determine the absolute minimum charge that needs to be present in the car battery to have enough "fuel" to run the next trip. The remaining battery volume could be used to store electricity (and use it later). From the required charge for the next trip and the charging rate, we calculate when the car has to start charging.
 
 The availability is expressed as a percentage of the battery volume (i.e. 25 kWh).
+
+As described above, the main difference between profiles is in the distance of the commute. Hence, the names of the profiles are `EV availability profile <S/M/L> commute <#>`, where `<S/M/L>` is short, medium or large and `<#>` is a number. The table below specifies the exact distance of the commute for each profile.
+
+| Profile name | Commute distance (km) |
+|---|---|
+| `EV availability profile short commute 1` | `4.3` |
+| `EV availability profile medium commute 1` | `24.8` |
+| `EV availability profile medium commute 2` | `31.0` |
+| `EV availability profile medium commute 3` | `35.2` |
+| `EV availability profile medium commute 4` | `40.1` |
+| `EV availability profile long commute 1` | `50.8` |
+| `EV availability profile long commute 2` | `58.8` |
+| `EV availability profile long commute 3` | `65.9` |
+| `EV availability profile long commute 4` | `77.0` |
+| `EV availability profile long commute 5` | `91.8` |
+| `EV availability profile long commute 6` | `109.2` |
 
 #### Solar PV
 
