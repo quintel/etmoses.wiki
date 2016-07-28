@@ -122,7 +122,7 @@ NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are at
 
 # Modelling approach
 
-In this section we detail how the gas system is modelled: the network and the flow of gas, consumption and production and related benefits.  
+In this section we explain how the gas system is modelled: the network and the flow of gas, consumption and production, related costs and benefits.  
 
 ## Load on the gas network
 
