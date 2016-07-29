@@ -19,7 +19,7 @@ Table of Contents
 
 *The heat network is currently still in Beta and therefore only available on the [Beta server](https://beta-moses.energytransitionmodel.com).*
 
-Heat networks are an interesting alternative to providing space heating and hot water to households as they avoid local CO2-emissions and can be fed by heat from industry that would otherwise be wasted. Also, it is possible to feed heat networks with renewable heat, e.g. by a geothermal plant.
+Heat networks are an interesting alternative for providing space heating and hot water to households as they avoid local CO2-emissions and can be fed by heat from industry that would otherwise be wasted. Also, it is possible to feed heat networks with renewable heat, e.g. by a geothermal plant.
 
 # User interface
 
@@ -29,16 +29,16 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-network.png)
 
-- Next, the user can select the sources that feed this heat network, which is shown in the image below. Note that the heat network can also be supplied with heat from excesses in agriculture, industry and central production!
+- Next, the user can select the sources that feed this heat network, which is shown in the image below. Note that the heat network can also be supplied with excess heat from agriculture, industry and central production!
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-district-heating.png)
 
--  When the user opens the (scaled) ETM scenario in ETMoses, the percentage of space heating and hot water that is supplied by heat networks is translated into a number of households that are connected to the heat network by multiplying these percentages by the number of households in the LES. These connections show up in the technology table as `Households water heater district heating` and `Households space heater district heating`. Note that the number of connections for space heating and hot water is not necessarily the same, as they are set by separate sliders in the ETM.
-- The different sources for heat that feed the heat network are also imported and shown in a table. This table can be found when editing the LES under `Heat source list` and looks like shown in the image below
+-  When the user opens the scaled ETM scenario in ETMoses, the percentage of space heating and hot water supplied by heat networks is converted into the amount of households connected to the heat network by multiplying these percentages with the amount of households in the LES. These connections show up in the technology table as `Households water heater district heating` and `Households space heater district heating`. Note that the number of connections for space heating and hot water is not necessarily the same, as they are set by separate sliders in the ETM.
+- The different heat sources feeding the heat network are also imported from ETM and shown in a table. This table can be found when editing the LES in the tab `Heat source list` and is shown in the image below
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-sources.png)
 
-- The user can edit several things:
+- The user can edit several parameters:
   - Installed capacities or total production
   - Owner (stakeholder that pays for the production asset)
   - Profiles (for the non-dispatchables, plants without a profile should be dispatchable)
