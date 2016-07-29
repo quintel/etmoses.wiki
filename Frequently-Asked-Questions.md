@@ -12,7 +12,5 @@ The 'units' keyword has a special function: it multiplies the capacity and inves
 
 You can change all attributes of all technologies to fit your own needs. These changed attributes will be taken into account in ETMoses. However, when you scale your scenario back into a national scenario (see the Quick start guide on how to do so), these changed attributes will be ignored.
 
-- **What are the advantages of making separate nodes for separate houses and what for one node for a group of houses / When can you better ... in the topology and when in the technology tabel**
 
-If you model de houses separately as a node, you can specify the capacity and investment cost and the like individually, when you take them as a group at a node you have to add up the capacities/ investment of the houses. ...
 
