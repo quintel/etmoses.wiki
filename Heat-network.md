@@ -4,8 +4,8 @@ Table of Contents
   * [Introduction](#introduction)
   * [User interface](#user-interface)
   * [Results](#results)
-    * [Costs](#costs)
-    * [Heat load](#heat-load)
+    *[Heat load](#heat-load)
+    *[Business case](#business-case)
   * [Modelling approach](#modelling-approach)
     * [Infrastructure](#infrastructure)
     * [Calculation](#calculation)
@@ -61,16 +61,15 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 
 # Results
 
-## Costs
-See the modelling approach for more information on the cost calculation. 
-The investement and O&M cost are taken into account similarly to the 'depreciation' costs of the electricity infrastructure and taken into account in the business case, see [the results section](https://github.com/quintel/etmoses/wiki/Business-cases#introduction) for more details. 
-
-
 ## Heat load
 
 The heat load is shown at the `Heat load` tab on the main page of ETMoses; an example is shown in the image below.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-loads.png)
+
+## Business case
+The heat costs and related prices in the market model are taken into account in the total business case.   
+See the modelling approach for more information on the cost calculation.
 
 # Modelling approach
 
