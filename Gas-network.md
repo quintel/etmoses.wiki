@@ -190,7 +190,7 @@ Gas-consumption transactions between stakeholders can be based on the following 
 
 ## Production of gas by various stakeholders (including possible benefits)
 
-Local production of gas can be fed into the network at the lowest (125 millibar) level by using a [[power to gas]] (P2G) installation. Power to gas produces hydrogen. For now, it is assumed that this hydrogen can be fed into the gas network direclty. We treat hydrogen (and other gas) purely energetically at this moment. The mixing fraction, Wobbe index etc. are not taken into account.
+Local production of gas can be fed into the network at the lowest (125 millibar) level by using a [[power to gas]] (P2G) installation. Power to gas produces hydrogen. For now, it is assumed that this hydrogen can be fed into the gas network direclty. We treat hydrogen (and other gas) purely energetically at this moment. The mixing fraction, Wobbe index etc. are not taken into account. In reality hydrogen cannot be directly fed back into the grid. Extra upgrading or mixing with natural gas is needed, as the network can only accomodate gas within certain limits / composition.
 
 Similar to the consumption of gas, production of gas (by any stakeholder associated with an end-point of the topology where gas is fed into the network) can be used in market model transactions. 
 
