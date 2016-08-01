@@ -122,6 +122,8 @@ Although the above works fine for the technology matrix, the `number_of_heat_con
 - O&M costs can be used to quantify the yearly cost for the sources (which the owner must pay)
 - The cost of the secondary  infrastructure (distribution) follows from the number of connections and some basic assumptions on the types of houses and the geography of the area.
 - Depreciation costs for the heat network components and the heat technologies are calculated similarly to all other depreciation costs, see [the results section](https://github.com/quintel/etmoses/wiki/Business-cases#introduction) for more details.
+
+
 - After the user has specified which buffers are connected to the heat network and what sources feed the network, the heat-load is calculated: the non-dispatchables (excess heat from electricity production and must-run) will input heat into the network (which has a certain buffer size), the demand will extract heat, the mismatch will be covered (if possible) by the dispatchables of the heat-network.
 
 ### Default parameters
