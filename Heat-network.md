@@ -1,7 +1,6 @@
 Table of Contents
 =================
 
-  * [Table of Contents](#table-of-contents)
   * [Introduction](#introduction)
   * [User interface](#user-interface)
   * [Results](#results)
