@@ -39,7 +39,7 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 
 - The user can edit several parameters:
   - Installed capacities or total production
-  - Owner (stakeholder that pays for the production asset)
+  - Stakeholder (the actor that pays for the production asset)
   - Profiles (for the non-dispatchables, heat sources without a profile are dispatchable)
   - Investment costs
   - Technical lifetime
