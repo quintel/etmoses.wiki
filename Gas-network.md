@@ -30,7 +30,7 @@ Table of Contents
 When looking at future energy systems the following questions are relevant in the discussions about the gas-infrastructure:
 
 * When building a new neighbourhood: should we invest in gas infrastructure?
-* For existing neighbourhoods: should we refurbish existing infrastructure?
+* For existing neighbourhoods: should we keep investing in the existing infrastructure? ( in the case of other heating options (e.g. area's with all-electric houses, heat networks)
 * How big are the investments in the electricity network that we can prevent if we keep the current gas network operational? And what would that cost?
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
 * What losses are associated with feeding in locally produced and upgraded gas? What happens when the capacity or demand at the pressure level where the gas is fed in is not sufficient?
