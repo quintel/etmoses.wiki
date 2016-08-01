@@ -4,7 +4,7 @@ Table of Contents
   * [Introduction](#introduction)
   * [User interface](#user-interface)
   * [Results](#results)
-    * [Cost calculation](#cost-calculation)
+    * [Costs](#costs)
     * [Heat load](#heat-load)
   * [Modelling approach](#modelling-approach)
     * [Infrastructure](#infrastructure)
