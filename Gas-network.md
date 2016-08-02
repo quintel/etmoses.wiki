@@ -42,7 +42,7 @@ When editing a LES, the user is shown the following gas asset list:
 
 ![Gas asset list](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_asset_list.png)
 
-The user can select the assets at each pressure level and adjust their properties, such as the type an quantity. The system operator is the default stakholder. The building year (together with the costs) is used to  calculate the equity value of the gas assets and with the lifetime, when re-investment is needed.
+The user can select the assets at each pressure level and adjust their properties, such as the type an quantity. The system operator is the default stakeholder. The building year (together with the costs) is used to  calculate the equity value of the gas assets and with the lifetime, when re-investment is needed.
  The default parameters for these assets are derived from the total national gas assets scaled down to the number of gas connections in the LES. The research behind this is documented in this [spreadsheet](http://refman.energytransitionmodel.com/publications/2038).
 Note: lifetime, initial investment cost and O&M costs are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
 
@@ -198,4 +198,14 @@ The total yearly costs are added to the [[business cases]] for the stakeholder(s
 The total yearly costs per stakeholder are shown on the diagonal of the business case matrix:
 ![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs plus fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
 
-NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
+NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on [internal research from Alliander](http://refman.energytransitionmodel.com/publications/2038). Currently, the user cannot change these attributes in the front-end.
+
+The cost attributes for different types of pipes are summarised in the table below:
+|Attribute|Investment [EUR/m]|Yearly O&M costs [EUR/y/m]|Lifetime [y]|Pressure level(s) [bar]| 
+|---|---|---|---|---|
+|PE-hp|210|1|55|4, 8|
+|steel-hp|290|1|55|4, 8|
+|ductile-iron-hp|?|1|55|4, 8|
+|PE-lp|130|1|45|0.1|
+|PVC-lp|120|0.5|45|0.1|
+|steel-lp|?|0.5|45|0.1|
