@@ -158,8 +158,7 @@ In this section we describe how the consumption of gas as a commodity by stakeho
 
 ### Associating gas-consumption with stakeholders
 Consumption takes place at the lowest (125 millibar) pressure level of the gas network. An end-point of the electricity network topology is 'connected' to the gas network *if there is at least one gas-technology attached to that end-point*.
-
-The number of gas-connections is determined similarly to the number of connection for the electricity network: the number of base-load technologies is used as a proxy. 
+The number of gas-connections is determined similarly to the number of connection for the electricity network: the number of base-load technologies is used as a proxy. More information on the number of gas connections can be found [here] (https://github.com/quintel/etmoses/wiki/Networks#number-of-gas-connections)
 
 ### Measuring gas-consumption
 The user can add transactions in the Market Model based on gas-consumption by adding a new line and selecting gas-consumption as a measure:
