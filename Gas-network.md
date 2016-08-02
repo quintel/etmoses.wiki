@@ -2,7 +2,7 @@ Table of Contents
 =================
 
   * [Introduction](#introduction)
-    * [User interface](#user-interface)
+  * [User interface](#user-interface)
       * [Gas asset list](#gas-asset-list)
       * [Market model](#market-model)
   * [Results](#results)
@@ -34,9 +34,9 @@ When looking at future energy systems the following questions are relevant in th
 
 The gas section in ETMoses was added to help answer these questions. The user interface in ETMoses related to the gas network is discussed first and the results thereafter. The modelling approach  and assumptions related to the gas network are explained at the end of this page.
 
-## User interface
+# User interface
 
-### Gas asset list
+## Gas asset list
 
 When editing a LES, the user is shown the following gas asset list:
 
@@ -77,7 +77,7 @@ For an explanation see this issue: https://github.com/quintel/etmoses/issues/984
 
 Locally produced gas can be fed into the gas network at the lowest pressure level (125 mbar) (see [below](#production-of-gas-by-various-stakeholders-including-possible-benefits) for details). If this production exceeds the consumption at this level, the gas needs to be compressed before it can be transported to the 4 bar level. The same is true for this 4 bar level and for the 8 bar level. In order to compress the gas, a compressor needs to be added to the gas asset list. This compressor needs to be connected to the lower pressure level, i.e. if you want a compressor between the 125 mbar and the 4 bar pressure levels, the compressor needs to be connected to the 125 mbar level. Compressors come in a wide range of capacities and are usually tailored to very specific pressure levels. We found that the specifications that are relevant for ETMoses do not differ that much for these specific pressure levels and decided to base all compressors on the compressor that has been researched within the context of the Energy Transition Model. This research can be found [here](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/energy/energy_compressor_network_gas.converter.xlsx). 
 
-### Market model
+## Market model
 
 In the market model, the user can add transactions based on gas-consumption and connections. More on this can be found in the section [[market models]] and the [modelling approach] (https://github.com/quintel/etmoses/wiki/Gas-network#measuring-gas-consumption) below.
 
