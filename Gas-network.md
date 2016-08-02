@@ -120,7 +120,7 @@ Many routes can be taken from one point in the network to another. This suggests
 ### Consumption and production
 At the lowest level, gas can be extracted or fed into the network. Higher levels accommodate the flow subject to possible constraints related to the connections between the levels. Compressors have limited capacity, but for now we assume that the capacity of all connectors is infinite, so the deficit will be zero.
 
-### Storage of gas
+### Storage of gas and bi-directional flow through compressors
 In practice the potential for 'passive buffering', that is storing gas in the pipes of a pressure level without using compression, is negligible compared to the potential for 'dynamic buffering', which uses compression.
 ETMoses therefore compresses locally fed-in gas using compressors to move gas upward from the lowest to the highest level, unless the gas is consumed again at an intermediate level. In reality there are no compressors between different pressure levels in the grid, as local infeed of gas has been limited and compression has high costs. 
 
