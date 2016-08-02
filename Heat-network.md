@@ -18,7 +18,7 @@ Table of Contents
 
 *The heat network is currently still in Beta and therefore only available on the [Beta server](https://beta-moses.energytransitionmodel.com).*
 
-Heat networks are an interesting alternative for providing space heating and hot water to households as they avoid local CO2-emissions and can be fed by heat from industry that would otherwise be wasted. Also, it is possible to feed heat networks with renewable heat, e.g. by a geothermal plant.
+Heat networks are an interesting alternative for providing space heating and hot water to households as they reduce CO2-emissions and can be fed by heat from industry that would otherwise be wasted. Also, it is possible to feed heat networks with renewable heat, e.g. by a geothermal plant.
 
 # User interface
 
