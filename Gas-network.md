@@ -210,3 +210,31 @@ The cost attributes for different types of pipes are summarised in the table bel
 |PE-lp|130|1|45|0.1|
 |PVC-lp|120|0.5|45|0.1|
 |steel-lp|?|0.5|45|0.1|
+
+The costs attributes for connectors between pressure levels are summarised in the table below:
+
+Asset|	Investment [EUR]| Yearly O&M costs [EUR/y]|	Lifetime [y]|
+|---|---|---|---|---|
+|GOS *|	100|	3850|	- |
+|OS|	35000|	730|	30|
+|DRS| 	35000|	730|	30|
+|AS|	7600|	210|	30|
+|HAS|	7600|	210|	30|
+
+\* The equipment is owned by the TSO, the building and surrounding area is owned and maintained by the DSO
+
+The following table indicates at which pressure levels the various connectors operate:
+
+| Abbreviation | Name                     | Connection                         | 
+|--------------|--------------------------|------------------------------------| 
+| GOS          | Gas Transfer Station     | 40 bar --> 8 bar                   | 
+|              | Gas Overslag Station     |                                    | 
+| OS           | Transfer Station         | 8 bar --> 4 bar                    | 
+|              | Overslag Station         |                                    | 
+| DRS          | District Contral Station | 4+ bar --> 100 mbar                | 
+|              | District Regel Station   |                                    | 
+| HAS          | Main Delivery Station    | Bulk Consumers (Grootverbruikers)  | 
+|              | Hoofd Aflever Station    |                                    | 
+| AS           | Delivery Station         | Small Consumers (Kleinverbruikers) | 
+|              | Aflever Station          |                                    | 
+
