@@ -24,6 +24,7 @@ Table of Contents
       * [Associating financial transactions to gas-consumption](#associating-financial-transactions-to-gas-consumption)
     * [Production of gas by various stakeholders (including possible benefits)](#production-of-gas-by-various-stakeholders-including-possible-benefits)
     * [Yearly depreciation and maintenance cost of the gas network](#yearly-depreciation-and-maintenance-cost-of-the-gas-network)
+
 # Introduction
 
 When looking at future energy systems the following questions are relevant in the discussions about the gas-infrastructure:
