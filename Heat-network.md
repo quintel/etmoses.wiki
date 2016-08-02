@@ -56,7 +56,7 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
   - [Biogas CHP households](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_collective_chp_biogas.central_producer.xlsx)
   - [Biomass CHP households](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/households/households_collective_chp_wood_pellets.central_producer.xlsx)
 
-- ETMoses also determines the heat network in the LES based on default parameters as provided by Liandon. These parameters can be found in [this spreadsheet](http://refman.energytransitionmodel.com/publications/2039). The heat asset list can be found under the `Heat asset list` tab and is shown in the image below. As with all input data in ETMoses, the parameters can be adjusted by the user.
+- ETMoses also determines the heat network in the LES based on default parameters as provided by ETM and Liandon. These parameters can be found in [this spreadsheet](http://refman.energytransitionmodel.com/publications/2039). The heat asset list can be found under the `Heat asset list` tab and is shown in the image below. As with all input data in ETMoses, the parameters can be adjusted by the user.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-assets.png)
 
