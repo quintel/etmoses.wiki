@@ -106,21 +106,7 @@ The `Yearly gas flow` chart shows all aforementioned aspects of the gas network:
 
 ## Business cases
 
-The costs related to the gas network assets and technologies are included in the general business case, just as the gas transactions that you have included in your market model.
-
-### Yearly depreciation and maintenance cost of the gas network
-
- An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure are calculated as:
-```
-depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
-```
-Where the `om_costs_per_year` are the annual fixed operation and maintenance costs. The depreciation costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list:
-
-The total depreciation costs per stakeholder are shown on the diagonal of the business case matrix:
-![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs including fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
-
-NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
-
+The costs related to the gas network assets and technologies are included in the general business case, just as the gas transactions that you have included in your [[market model]].
 
 # Modelling approach
 
@@ -200,3 +186,16 @@ Gas-production transactions between stakeholders can be based on the following t
 * Fixed price
 * Price profile
 * Merit-order price (note that this is the electricity Merit-Order price!)
+
+## Yearly depreciation and maintenance cost of the gas network
+
+ An important aspect of these business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure are calculated as:
+```
+depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
+```
+Where the `om_costs_per_year` are the annual fixed operation and maintenance costs. The depreciation costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list:
+
+The total depreciation costs per stakeholder are shown on the diagonal of the business case matrix:
+![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs including fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
+
+NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
