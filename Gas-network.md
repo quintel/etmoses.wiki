@@ -82,7 +82,7 @@ Locally produced gas can be fed into the gas network at the lowest pressure leve
 
 ### Market model
 
-In the market model, the user can add transactions based on gas-consumption and connections. More on this can be found in the section about the [modelling approach] (https://github.com/quintel/etmoses/wiki/Gas-network#measuring-gas-consumption) below.
+In the market model, the user can add transactions based on gas-consumption and connections. More on this can be found in the section [[market models]] and the [modelling approach] (https://github.com/quintel/etmoses/wiki/Gas-network#measuring-gas-consumption) below.
 
 # Results
 
