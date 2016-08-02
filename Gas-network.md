@@ -30,7 +30,7 @@ Table of Contents
 When looking at future energy systems the following questions are relevant in the discussions about the gas-infrastructure:
 
 * When building a new neighbourhood: should we invest in gas infrastructure?
-* For existing neighbourhoods: should we keep investing in the existing infrastructure? ( in the case of other heating options (e.g. area's with all-electric houses, heat networks)
+* For existing neighbourhoods: should we keep investing in the existing infrastructure? (E.g. in the case of other heating options (e.g. area's with all-electric houses, heat networks)).
 * How big are the investments in the electricity network that we can prevent if we keep the current gas network operational? And what would that cost?
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
 * What losses are associated with feeding in locally produced and upgraded gas? What happens when the capacity or demand at the pressure level where the gas is fed in is not sufficient?
@@ -45,7 +45,8 @@ When editing a LES, the user is shown the following gas asset list:
 
 ![Gas asset list](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_asset_list.png)
 
-The user can select the assets at each pressure level and adjust their properties. The default parameters for these assets are derived from the total national gas assets scaled down to the number of gas connections in the LES. The research behind this is documented in this [spreadsheet](http://refman.energytransitionmodel.com/publications/2038).
+The user can select the assets at each pressure level and adjust their properties, such as the type an quantity. The system operator is the default stakholder. The building year (together with the costs) is used to  calculate the equity value of the gas assets and with the lifetime, when re-investment is needed.
+ The default parameters for these assets are derived from the total national gas assets scaled down to the number of gas connections in the LES. The research behind this is documented in this [spreadsheet](http://refman.energytransitionmodel.com/publications/2038).
 
 The acronyms used in the gas asset table are explained below:
 
