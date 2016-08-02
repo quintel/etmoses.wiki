@@ -185,13 +185,17 @@ Gas-production transactions between stakeholders can be based on the following t
 
 ## Yearly depreciation and maintenance cost of the gas network
 
- An important aspect of the business cases are the depreciation costs. Similar to the depreciation costs of other technologies and assets, the depreciation costs for gas infrastructure are calculated as:
+ An important aspect of the business cases are the yearly costs due to depreciation and fixed yearly operation and maintenance. Similar to the yearly costs of other technologies and assets, the yearly costs for gas infrastructure are calculated as:
 ```
-depreciation_costs = initial_investment / technical_lifetime + om_costs_per_year
+yearly_costs = depreciation_costs + om_costs_per_year
 ```
-Where the `om_costs_per_year` are the annual fixed operation and maintenance costs. The depreciation costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list:
+Where the `om_costs_per_year` are the annual fixed operation and maintenance costs. The depreciation costs are defined as
+```
+depreciation_costs = initial_investment / technical_lifetime
+```
+The total yearly costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list:
 
-The total depreciation costs per stakeholder are shown on the diagonal of the business case matrix:
-![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs including fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
+The total yearly costs per stakeholder are shown on the diagonal of the business case matrix:
+![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs plus fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
 
 NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
