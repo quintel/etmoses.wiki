@@ -12,7 +12,7 @@ Table of Contents
     * [Load on the gas network](#load-on-the-gas-network)
       * [Topology](#topology)
       * [Consumption and production](#consumption-and-production)
-      * [Storage of gas and bi-directional flow through compressors](#storage-of-gas-and-bi-directional-flow-through-compressorss)
+      * [Storage of gas and bi-directional flow through compressors](#storage-of-gas-and-bi-directional-flow-through-compressors)
     * [Calculator: flow trough levels](#calculator-flow-trough-levels)
     * [Calculation steps](#calculation-steps)
     * [Consumption of gas by various stakeholders (including possible costs)](#consumption-of-gas-by-various-stakeholders-including-possible-costs)
