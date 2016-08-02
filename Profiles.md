@@ -177,12 +177,66 @@ These profiles can be associated with a water heating buffer and determine how t
 
 As we could not find any reliable, measured load profiles for domestic hot water (DHW) consumption, we generated several load profiles ourselves.
 
-We generated typical domestic hot water (DHW) profiles for a period of one year and time steps of 15 minutes. The script is based in great part on [Realistic Domestic Hot-Water Profiles in Different Time Scales, Jordan (2001)](http://sel.me.wisc.edu/trnsys/trnlib/iea-shc-task26/iea-shc-task26-load-profiles-description-jordan.pdf). This study assumes a daily average DHW use of 200 liters and distinguishes four types of DHW consumption, each with an associated volume and average daily occurence:
+This script is used to generate typical time profiles for domestic hot water
+(DHW) demand. These profiles are generated for a period of one year and time
+resolution of 15 minutes. The script is based in great part on the study 
+`Realistic Domestic Hot-Water Profiles in Different Time Scales` by Jordan
+(2001). Within this study the DHW demand is divided in four categories or
+types of events:
 
-- type A: short load (1 liter per event, 28 occurences per day)
-- type B: medium load (6 liter per event, 12 occurences per day)
-- type C: bath (140 liter per event, 0.143 occurences per day (once a week))
-- type D: shower (40 liter per event, 2 occurences per day)
+type A: short load (washing hands, washing food)
+type B: medium load (doing the dishes, hot water for cleaning)
+type C: bath
+type D: shower
 
-According to Jordan (2001), the duration of each of these types is shorter than 15 minutes (i.e. the time resolution of our simulation). Hence we decided to only model the probability that an event occurs within each 15 minute time step and assign the entire volume of that event to that 15 minute bin. The probability of each type of event varies throughout the year (i.e. slightly more DHW consumption in winter), throughout the week (more in the
-weekend) and throughout the day (e.g. no DHW consumption during the night). We calculate the overall probability that events of all four types occur at a specific 15 minutes time window. From these probability functions we generate random DHW patterns. We generated ten random DHW consumption profiles (DHW Demand #1 through #10).
+Jordan (2001) defines probability curves for each type of events (see [below](https://github.com/quintel/etmoses/wiki/Profiles/#probability-curves) for plots of the probability curves): these
+curves specify the probability of such an event to occur at every 15 minute
+time step. Combined with a typical volume per type of event and a typical
+number of occurrences per day, these probability curves are used to generate
+random DHW demand profiles. We have refined the method described in the study
+in three ways:
+
+1. we have adapted the volumes and occurrences to the Dutch situation as derived
+   from other sources
+   
+   | type | volume per event | daily occurrence per person |
+   | ---- | ---------------- | --------------------------- |
+   | A    | 1                | 5                           |
+   | B    | 9                | 1                           |
+   | C    | 120              | 0.143 <sup>1</sup>          |
+   | D    | 50               | 1                           |
+
+   <sup>1</sup> once a week provided that the household has a bath, which we assume is true
+   for 1 in every 7 households
+2. we have added the option to include events of type C (bath) in the DHW
+   demand profile or not; these events represent relatively high hot water
+   demands resulting in 'spiky' profiles which are not representative for most
+   households as only 1 in 7 owns a bath 
+3. we have made it possible to adapt the profiles to represent households
+   with different numbers of people in it; some events happen more often when
+   this number of people increases (e.g. showers), other events increase in volume
+   (e.g. doing the dishes).
+
+In addition we make the following two assumptions:
+
+1. we assume that all events occur entirely within a single timestep.
+2. we assume that all types of events require water at the same temperature;
+   this means that the DHW demand in kWh is proportional to the DWH in liters.
+   The script returns a normalized DWH demand profile that is scaled when used
+   in ETMoses or ETModel. 
+
+The script returns randomly generated, normalized DHW demand profiles named
+`DHW_demand_profile_<n>p_<b>_<i>.csv`
+where `<n>` is the number of persons in the household, `<b>` is bath or no_bath
+and `<i>` is the number of the profile. In order to make sure that the same
+profile can be recreated, `<i>` is also used as a random seed while
+generating the profile.
+The script also returns a aggregated profile which takes into account the
+average number of people per household and the fact that only 1 in around 7
+households has a bath.
+
+##### Probability curves
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160801_probability_day.png)
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160801_probability_week.png)
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160801_probability_year.png)
