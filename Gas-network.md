@@ -118,7 +118,7 @@ The topology of the gas-network is very much circular/meshed:
 Many routes can be taken from one point in the network to another. This suggests the following simplifying assumption: we describe the gas network primarily by its different pressure-levels. Contrary to what the above image suggests, we have decided to use `125 mbar` as the lowest pressure level for now; more details on this can be found in https://github.com/quintel/etmoses/issues/1201.
 
 ### Consumption and production
-At the lowest level, gas can be extracted or fed into the network. Higher levels accommodate the flow subject to possible constraints related to the connections between the levels.
+At the lowest level, gas can be extracted or fed into the network. Higher levels accommodate the flow subject to possible constraints related to the connections between the levels. Compressors have limited capacity, but for now we assume that the capacity of all connectors is infinite, so the deficit will be zero.
 
 ### Storage of gas
 In practice the potential for 'passive buffering', that is storing gas in the pipes of a pressure level without using compression, is negligible compared to the potential for 'dynamic buffering', which uses compression.
