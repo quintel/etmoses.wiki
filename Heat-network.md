@@ -129,4 +129,4 @@ Although the above works fine for the technology matrix, the `number_of_heat_con
 - After the user has specified which buffers are connected to the heat network and what sources feed the network, the heat-load is calculated: the non-dispatchables (excess heat from electricity production and must-run) will input heat into the network (which has a certain buffer size), the demand will extract heat, the mismatch will be covered (if possible) by the dispatchables of the heat-network.
 
 ### Default parameters
-All default parameters of the heat network are based on research by Liandon. [This spreadsheet](http://refman.energytransitionmodel.com/publications/2039) summarizes the results of that research.
+Default parameters of the heat network are based on research by Liandon. [This spreadsheet](http://refman.energytransitionmodel.com/publications/2039) summarizes the results of that research. Other deafult parameters follow from ETM.
