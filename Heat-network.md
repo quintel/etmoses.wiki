@@ -68,7 +68,7 @@ The heat load is shown at the `Heat load` tab on the main page of ETMoses; an ex
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-loads.png)
 
 ## Business case
-The heat costs and related prices in the market model are taken into account in the total business case.   
+The heat costs and prices related to heat in the market model are taken into account in the total business case.   
 See the modelling approach for more information on the [cost calculation] (https://github.com/quintel/etmoses/wiki/Heat-network#costs).
 
 # Modelling approach
