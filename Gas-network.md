@@ -201,6 +201,7 @@ The total yearly costs per stakeholder are shown on the diagonal of the business
 NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on [internal research from Alliander](http://refman.energytransitionmodel.com/publications/2038). Currently, the user cannot change these attributes in the front-end.
 
 The cost attributes for different types of pipes are summarised in the table below:
+
 |Attribute|Investment [EUR/m]|Yearly O&M costs [EUR/y/m]|Lifetime [y]|Pressure level(s) [bar]| 
 |---|---|---|---|---|
 |PE-hp|210|1|55|4, 8|
