@@ -33,7 +33,7 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-district-heating.png)
 
 -  When the user opens the scaled ETM scenario in ETMoses, the percentage of space heating and hot water supplied by heat networks is converted into the amount of households connected to the heat network by multiplying these percentages with the amount of households in the LES. These connections show up in the technology table as `Households water heater district heating` and `Households space heater district heating`. Note that the number of connections for space heating and hot water is not necessarily the same, as they are set by separate sliders in the ETM.
-- The different heat sources feeding the heat network are also imported from ETM and shown in a table. This table can be found when editing the LES in the tab `Heat source list` and is shown in the image below. The differene between must run and dispatchable sources is explained at [calculation](#calculation) 
+- The different heat sources feeding the heat network are also imported from ETM and shown in a table. This table can be found when editing the LES in the tab `Heat source list` and is shown in the image below. The difference between must run and dispatchable sources is explained below at [calculation](#calculation). 
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-sources.png)
 
