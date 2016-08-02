@@ -189,7 +189,7 @@ type B: medium load (doing the dishes, hot water for cleaning)
 type C: bath
 type D: shower
 
-Jordan (2001) defines probability curves for each type of events (see [below](https://github.com/quintel/etmoses/wiki/Profiles/#probability-curves) for plots of the probability curves): these
+Jordan (2001) defines probability curves for each type of events (see [below](https://github.com/quintel/etmoses/wiki/Profiles#probability-curves) for plots of the probability curves): these
 curves specify the probability of such an event to occur at every 15 minute
 time step. Combined with a typical volume per type of event and a typical
 number of occurrences per day, these probability curves are used to generate
