@@ -106,7 +106,7 @@ The `Yearly gas flow` chart shows all aforementioned aspects of the gas network:
 
 ## Business cases
 
-The costs related to the gas network assets and technologies are included in the general business case, just as the gas transactions that you have included in your [[market model]].
+The costs related to the gas network assets and technologies are included in the general business case, just as the gas transactions that you have included in your [[market models]].
 
 # Modelling approach
 
