@@ -82,14 +82,15 @@ The heat network is modelled as two main components which are kept quite abstrac
 The reason to split up the costs of the heat network infrastructure in these two parts is that:
 * The cost of primary (transport) infrastructure, the main pipe leading from the source to the feed-in point of the network is mainly determined by the distance between source and feed-in point. Possible other factors include the type (thickness, insulation etc.) of pipe and if it has to be buried or not.
 * The cost of the secondary infrastructure will be mainly determined by the distribution and the type of the houses connected. ETMoses has eight pre-defined house types:
-* rural_detached
-* rural_terraced
-* village_detached
-* village_terraced
-* village_apartment
-* city_terraced
-* city_apartment
-* city_flat
+  * rural_detached
+  * rural_terraced
+  * village_detached
+  * village_terraced
+  * village_apartment
+  * city_terraced
+  * city_apartment
+  * city_flat
+
 The default parameters for both the primary and the secondary infrastructure have been researched by Alliander and can be found in [this spreadsheet](http://refman.energytransitionmodel.com/publications/2039).
 
 ## Calculation
