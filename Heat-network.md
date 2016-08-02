@@ -38,6 +38,7 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-sources.png)
 
 - The user can edit several parameters:
+  - Plant type and number of units
   - Installed capacities or total production
   - Stakeholder (the actor that pays for the production asset)
   - Profiles (for the non-dispatchables, heat sources without a profile are dispatchable)
