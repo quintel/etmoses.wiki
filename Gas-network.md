@@ -11,7 +11,6 @@ Table of Contents
   * [Results](#results)
     * [Loads and flows](#loads-and-flows)
     * [Business cases](#business-cases)
-      * [Yearly depreciation and maintenance cost of the gas network](#yearly-depreciation-and-maintenance-cost-of-the-gas-network)
   * [Modelling approach](#modelling-approach)
     * [Load on the gas network](#load-on-the-gas-network)
       * [Topology](#topology)
@@ -24,7 +23,7 @@ Table of Contents
       * [Measuring gas-consumption](#measuring-gas-consumption)
       * [Associating financial transactions to gas-consumption](#associating-financial-transactions-to-gas-consumption)
     * [Production of gas by various stakeholders (including possible benefits)](#production-of-gas-by-various-stakeholders-including-possible-benefits)
-
+    * [Yearly depreciation and maintenance cost of the gas network](#yearly-depreciation-and-maintenance-cost-of-the-gas-network)
 # Introduction
 
 When looking at future energy systems the following questions are relevant in the discussions about the gas-infrastructure:
