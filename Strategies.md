@@ -78,6 +78,10 @@ This strategy tries to postpone (shift) certain demand peaks forward in time if 
 ## Saving of aggregated base-load
 This strategy allows a lowering of the aggregated base-load with maximally 10% if the network is congested. The limit of 10% has been suggested by flexibility experts from Alliander and TU/e.
 
+*Example*:
+
+In the absence of other consumption/production: If your base-load tries to consume 10kW but the network only has, say, 5kW capacity, your base-load consumption is lowered to 90% of 10kW = 9kW. If the network has 9.5kW capacity, your base-load would consume 9.5kW as well.
+
 ## Capping of solar PV
 Selecting this strategy allows the capping (curtailment) of excess production of solar PV if the network is congested by excess feed-in. The user can choose which percentage of installed capacity can be curtailed.
 
