@@ -38,13 +38,13 @@ All “mandatory loads” are calculated first. These are loads which must be sa
 Technologies are then processed in this order:
 
 - Flexible parts of large households (those which have more than 30 units, and use EDSN profiles) and buildings are saved/curtailed if there is insufficient network capacity
-- Capping of solar PV
 - Buffering electricity in electric vehicles
 - Buffering in heat pumps
 - Postponing base loads for small numbers of households (less than 30 units) if there is insufficient network capacity
 - Storing energy in P2P batteries
 - Power-to-heat
 - Power-to-gas
+- Capping of solar PV
 
 # Stategies
 
