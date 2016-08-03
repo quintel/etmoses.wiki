@@ -55,13 +55,11 @@ The default values of these technologies have been researched by Quintel and the
 - **Output capacity [kW]**
 - **Input capacity (electricity) [kW]** 
 - **Units**: number of units installed of this technology; all other attributes need to be specified for *one* unit of this technology 
-- **O&M costs for ccs per full load hour**: operation & maintenance costs for carbon capture & storage per full load hour
-- **O&M Costs per year**: operation & maintenance per year
+- **O&M Costs per year**: fixed operation & maintenance per year
 - **Technical lifetime**
 - **Demand [kWh]**: amount of energy produced or consumed annually by the technology
 - **Volume [kWh]**: amount of energy that can be stored in the technology
 - **Initial investment**: investment costs per unit of the technology
-- **O&M costs per full load hour**: operation & maintenance costs per full load hour
 - **COP / Efficiency**: coefficient of performance or efficiency of the technology as a decimal number
 
 # Double counting of depreciation costs for space heating and hot water technologies
