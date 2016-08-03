@@ -64,7 +64,7 @@ This strategy tries to use local excess PV production only to buffer EV batterie
 If this strategy is active, EVs will also be able to discharge part of their electricity to the grid. They will retain enough electricity to make the upcoming trip. This is effectively a 'vehicle-to-grid' strategy where the EV battery is used to supply the local (in the same end-point) demand.
 
 ## Conversion of local PV excess using P2H
-With this strategy enabled, local excess production (currently only solar PV) is converted to heat which is stored in a buffer for hot water. P2H is implemented in ETMoses as a small electric boiler before an existing condensing combi boiler.
+With this strategy enabled, local excess production (currently only solar PV) is converted to heat which is stored in a buffer for hot water. The P2H strategy applies to all electric water heaters installed. Water heating technologies with higher COP are give priority over other technologies.
 
 ## Conversion of local PV excess using P2G
 With this strategy enabled, local excess production (currently only solar PV) is converted to hydrogen gas which is stored in the local gas network or used instantaneously in the end-point.
@@ -76,7 +76,7 @@ This strategy respects the network capacity when buffering hot water for space h
 This strategy tries to postpone (shift) certain demand peaks forward in time if the network is congested. The individual base-load profiles consist of two components, one component can be postponed and the other not. The strategy tries to shift a peak with increments of 15 minutes to see if the network allows its consumption. After 3 hours (12 steps) of postponing, the peak is consumed regardless of network capacity.
 
 ## Saving of aggregated base-load
-This strategy allows a lowering of the aggregated base-load with maximally 10% if the network is congested.
+This strategy allows a lowering of the aggregated base-load with maximally 10% if the network is congested. The limit of 10% has been suggested by flexibility experts from Alliander and TU/e.
 
 ## Capping of solar PV
 Selecting this strategy allows the capping (curtailment) of excess production of solar PV if the network is congested by excess feed-in. The user can choose which percentage of installed capacity can be curtailed.
