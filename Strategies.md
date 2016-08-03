@@ -67,7 +67,7 @@ If this strategy is active, EVs will also be able to discharge part of their ele
 With this strategy enabled, local excess production (currently only solar PV) is converted to heat which is stored in a buffer for hot water. The P2H strategy applies to all electric water heaters installed. Water heating technologies with higher COP are give priority over other technologies.
 
 ## Conversion of local PV excess using P2G
-With this strategy enabled, local excess production (currently only solar PV) is converted to hydrogen gas which is stored in the local gas network or used instantaneously in the end-point. Exees production from another node can also be used to produce gas in the case that it is not used in any other point in the LES and it should otherwise be transported to the HV grid.
+With this strategy enabled, local excess production (currently only solar PV) is converted to hydrogen gas which is stored in the local gas network or used instantaneously in the end-point. Excess production from another node can also be used to produce gas in the case that it is not used in any other point in the LES and it should otherwise be transported to the HV grid.
 
 ## Only buffer using heat humps if network has spare capacity
 This strategy respects the network capacity when buffering hot water for space heating or domestic hot water consumption similar to "Only buffer EVs if network has spare capacity".
