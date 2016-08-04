@@ -6,7 +6,7 @@ This page is intended to list the more frequently asked questions and their answ
 
 The 'units' keyword has a special function: it multiplies the capacity and investment cost of the component. This can be used to group many components of the same type. No other attributes of the component are multiplied by the 'units'. This also holds for the 'children'. The user is responsible for keeping things consistent: e.g. if you increase the capacity of a node, the capacities of its children will not be increased. If you would like these capacities to increase as well, you need to update them manually.
 
-...example should be included here ...
+
 
 - **What is the effect of changing technology attributes?**
 
