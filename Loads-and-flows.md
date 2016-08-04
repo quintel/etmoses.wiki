@@ -7,7 +7,7 @@ Table of Contents
     * [Individual load](#individual-load)
     * [Strategies](#strategies)
   * [Loads on the gas network](#loads-on-the-gas-network)
-    * [Heat load](#heat-load)
+  * [Heat load](#heat-load)
 
 # Loads on the electricity network
 
@@ -52,7 +52,7 @@ The following aspects of the gas network are shown in the chart above:
 
 More information on this can be found in the [gas network section](https://github.com/quintel/etmoses/wiki/Gas-network#loads-and-flows).
 
-## Heat load
+# Heat load
 
 The heat network and the associated results are currently in Beta and only available on the [Beta server](https://beta-moses.energytransitionmodel.com). The heat load can be reviewed under `Heat load` tab in the main page of ETMoses; an example is shown in the image below.
 
