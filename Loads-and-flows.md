@@ -53,7 +53,10 @@ The following aspects of the gas network are shown in the chart above:
 More information on this can be found in the [gas network section](https://github.com/quintel/etmoses/wiki/Gas-network#loads-and-flows).
 
 # Heat load
-
-The heat network and the associated results are currently in Beta and only available on the [Beta server](https://beta-moses.energytransitionmodel.com). The heat load can be reviewed under `Heat load` tab in the main page of ETMoses; an example is shown in the image below.
-
+The heat load can be reviewed under `Heat load` tab in the main page of ETMoses; an example is shown in the image below.
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-loads.png)
+The chart shows consumption of heat (subdivided in space heating and hot water) as positive numbers, production is plotted as negative numbers. If production and consumption do not match, the production deficit is plotted in red. All heat produced 'behind the connection' is aggregated as "Locally produced heat". 
+If a heat network is present in the LES, the heat produced by the various must-run and dispatchable sources that feed the network are shown individually. If buffering technologies (such as heat pumps) are installed, the buffers actively play a role in balancing demand and supply of heat. Buffers can both consume and produce and are shown in green.
+
+The user can view the load of each week of the year and zoom in for higher resolution. 
+A yearly view is not yet supported. 
