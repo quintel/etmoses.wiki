@@ -88,13 +88,11 @@ Each technology is described by a set of attributes which are listed below. The 
 - **Output capacity [kW]**
 - **Input capacity (electricity) [kW]** 
 - **Units**: number of units installed of this technology; all other attributes need to be specified for *one* unit of this technology 
-- **O&M costs for ccs per full load hour**: operation & maintenance costs for carbon capture & storage per full load hour
 - **O&M Costs per year**: operation & maintenance per year
 - **Technical lifetime**
 - **Demand [kWh]**: amount of energy produced or consumed annually by the technology
 - **Volume [kWh]**: amount of energy that can be stored in the technology
 - **Initial investment**: investment costs per unit of the technology
-- **O&M costs per full load hour**: operation & maintenance costs per full load hour
 - **COP / Efficiency**: coefficient of performance or efficiency of the technology as a decimal number
 
 Note that you can change these attributes to fit your own needs. However, when you scale your scenario back into a national scenario (see [the Quick start guide](https://github.com/quintel/etmoses/wiki/Quick-start-guide#step-4-scale-up) on how to do so), these _changed attributes will be ignored_.
