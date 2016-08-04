@@ -50,7 +50,7 @@ The following aspects of the gas network are shown in the chart above:
 * **Deficit**: if the local production of gas is not sufficient to meet the consumption, gas needs to be sourced from higher pressure levels; if the capacity of the connector is limited, it might happen that not all this gas can be sourced, leading to deficits. For now we assume that the capacity of all connectors is infinite
 * **Flaring**: locally produced gas can be fed into the 125 mbar pressure level. If not all this gas is consumed at this level, it can be compressed and flow to a higher pressure level if a compressor is installed in the net. If the capacity of the compressor is not sufficient to compress all gas, the remaining gas is surplus. This item shows how much gas would be needed to be flared at the interface between two pressure levels. The term flaring is used, because flaring is a method that can be used in these situations, but this hardly happens in practice. Instead the producer will need to feed less into the grid.
 
-More information on this can be found in the [gas network section](https://github.com/quintel/etmoses/wiki/Gas-network#loads-and-flows)
+More information on this can be found in the [gas network section](https://github.com/quintel/etmoses/wiki/Gas-network#loads-and-flows).
 
 ## Heat load
 
