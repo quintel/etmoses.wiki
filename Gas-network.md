@@ -78,24 +78,6 @@ These are the most common used materials for gas pipes at 4 and 8 bar.
 
 #### Connectors
 
-- as: afleverstation = delivery station
-- has: hoofd afleverstation = main delivery station
-- drs: "drukregelstation" = pressure control station (the connector between 125 mbar and 4 bar).  
-- os: "overslagstation" = transfer station (the connector between 4 and 8 bar).
-- gos: "gas ontvangst station" = gas reception station (the connector between 8 and 40 bar). 
-
-The costs attributes for connectors between pressure levels are summarised in the table below:
-
-Asset|	Investment [EUR]| Yearly O&M costs [EUR/y]|	Lifetime [y]|
-|---|---|---|---|---|
-|GOS *|	100|	3850|	- |
-|OS|	35000|	730|	30|
-|DRS| 	35000|	730|	30|
-|AS|	7600|	210|	30|
-|HAS|	7600|	210|	30|
-
-\* The equipment is owned by the TSO, the building and surrounding area is owned and maintained by the DSO
-
 The following table indicates at which pressure levels the various connectors operate:
 
 | Abbreviation | Name                     | Connection                         | 
@@ -111,10 +93,25 @@ The following table indicates at which pressure levels the various connectors op
 | AS           | Delivery Station         | Small Consumers (Kleinverbruikers) | 
 |              | Aflever Station          |                                    | 
 
+The costs attributes for connectors between pressure levels are summarised in the table below:
+
+Asset|	Investment [EUR]| Yearly O&M costs [EUR/y]|	Lifetime [y]|
+|---|---|---|---|---|
+|GOS *|	100|	3850|	- |
+|OS|	35000|	730|	30|
+|DRS| 	35000|	730|	30|
+|AS|	7600|	210|	30|
+|HAS|	7600|	210|	30|
+
+\* The equipment is owned by the TSO, the building and surrounding area is owned and maintained by the DSO
 
 #### Compressors
 
-Locally produced gas can be fed into the gas network at the lowest pressure level (125 mbar) (see [below](#production-of-gas-by-various-stakeholders-including-possible-benefits) for details). If this production exceeds the consumption at this level, the gas needs to be compressed before it can be transported to the 4 bar level. The same is true for this 4 bar level and for the 8 bar level. In order to compress the gas, a compressor needs to be added to the gas asset list. This compressor needs to be connected to the lower pressure level, i.e. if you want a compressor between the 125 mbar and the 4 bar pressure levels, the compressor needs to be connected to the 125 mbar level. Compressors come in a wide range of capacities and are usually tailored to very specific pressure levels. We found that the specifications that are relevant for ETMoses do not differ that much for these specific pressure levels and decided to base all compressors on the compressor that has been researched within the context of the Energy Transition Model. This research can be found [here](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/energy/energy_compressor_network_gas.converter.xlsx). 
+Locally produced gas can be fed into the gas network at the lowest pressure level (125 mbar) (see [below](#production-of-gas-by-various-stakeholders-including-possible-benefits) for details). If this production exceeds the consumption at this level, the gas needs to be compressed before it can be transported to the 4 bar level. The same is true for this 4 bar level and for the 8 bar level. 
+
+In order to compress the gas, a compressor needs to be added to the gas asset list. This compressor needs to be connected to the lower pressure level, i.e. if you want a compressor between the 125 mbar and the 4 bar pressure levels, the compressor needs to be connected to the 125 mbar level. 
+
+Compressors come in a wide range of capacities and are usually tailored to very specific pressure levels. We found that the specifications that are relevant for ETMoses do not differ that much for these specific pressure levels and decided to base all compressors on the compressor that has been researched within the context of the Energy Transition Model. This research can be found [here](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/energy/energy_compressor_network_gas.converter.xlsx). 
 
 ## Market model
 
