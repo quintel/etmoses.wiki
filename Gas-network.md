@@ -107,7 +107,7 @@ The 'Load on the gas network' chart shows the net load per 15 minutes on all pre
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160809_weekly_gas_load.png)
 
 ### Yearly gas flow chart
-The yearly gas flow chart shows the aggregated net flows throughout the entire year between two pressure levels (`Endpoints <-> 0.125 bar`, `0.125 bar <-> 4 bar`, `4 bar <-> 8 bar` and `8 bar <-> 40 bar').
+The yearly gas flow chart shows the aggregated net flows throughout the entire year between two pressure levels (`Endpoints <-> 0.125 bar`, `0.125 bar <-> 4 bar`, `4 bar <-> 8 bar` and `8 bar <-> 40 bar`).
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160809_yearly_gas_load.png)
 
