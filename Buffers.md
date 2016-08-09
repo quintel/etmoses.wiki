@@ -36,10 +36,10 @@ The buffers are linked to a demand/use profile which describes how much energy i
 
 The buffers are characterised by the following specifications:
 
-| Buffer |Size| T_min |T_max | T_low | T_high |Profiles | Allowed technologies |
+| Buffer |Size| T_min |T_max |Profiles | Allowed technologies |
 |---|---|---|---|---|---|---|---|
-|Space heating|100 liter *|15|60 |30 |40|heating demand|space heating technologies|
-|Domestic hot water|100 liter *|15|90 |35 |50|hot water demand|hot water technologies|
+|Space heating|100 liter *|15|40|heating demand|space heating technologies|
+|Domestic hot water|100 liter *|15|50|hot water demand|hot water technologies|
 
 # Profiles for buffers (space heating and hot water)
 
