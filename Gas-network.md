@@ -154,7 +154,7 @@ In this section we explain how the gas system is modelled: the network and the f
 
 ### Topology
 The topology of the gas-network is very much circular/meshed: 
-![et-moses__voorbereiding_sparringsessie_ontwikkeling_gasinfra_-_chael_kruip_quintel_com_-_quintel_intelligence_mail](https://cloud.githubusercontent.com/assets/1303760/13667067/0bfba1b0-e6b5-11e5-8f8d-08b131a2ba1f.png)
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160809_gas_network_meshed.png)
 
 Many routes can be taken from one point in the network to another. This suggests the following simplifying assumption: we describe the gas network primarily by its different pressure-levels. We use `125 mbar` throughout the the application to indicate the lowest pressure levels (between 100 and 200 mbar).
 
