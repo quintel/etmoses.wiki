@@ -80,12 +80,37 @@ These are the most common used materials for gas pipes at 4 and 8 bar.
 
 - as: afleverstation = delivery station
 - has: hoofd afleverstation = main delivery station
-
-For an explanation see this issue: https://github.com/quintel/etmoses/issues/984 
-
 - drs: "drukregelstation" = pressure control station (the connector between 125 mbar and 4 bar).  
 - os: "overslagstation" = transfer station (the connector between 4 and 8 bar).
 - gos: "gas ontvangst station" = gas reception station (the connector between 8 and 40 bar). 
+
+The costs attributes for connectors between pressure levels are summarised in the table below:
+
+Asset|	Investment [EUR]| Yearly O&M costs [EUR/y]|	Lifetime [y]|
+|---|---|---|---|---|
+|GOS *|	100|	3850|	- |
+|OS|	35000|	730|	30|
+|DRS| 	35000|	730|	30|
+|AS|	7600|	210|	30|
+|HAS|	7600|	210|	30|
+
+\* The equipment is owned by the TSO, the building and surrounding area is owned and maintained by the DSO
+
+The following table indicates at which pressure levels the various connectors operate:
+
+| Abbreviation | Name                     | Connection                         | 
+|--------------|--------------------------|------------------------------------| 
+| GOS          | Gas Transfer Station     | 40 bar --> 8 bar                   | 
+|              | Gas Overslag Station     |                                    | 
+| OS           | Transfer Station         | 8 bar --> 4 bar                    | 
+|              | Overslag Station         |                                    | 
+| DRS          | District Contral Station | 4+ bar --> 100 mbar                | 
+|              | District Regel Station   |                                    | 
+| HAS          | Main Delivery Station    | Bulk Consumers (Grootverbruikers)  | 
+|              | Hoofd Aflever Station    |                                    | 
+| AS           | Delivery Station         | Small Consumers (Kleinverbruikers) | 
+|              | Aflever Station          |                                    | 
+
 
 #### Compressors
 
@@ -232,30 +257,4 @@ The cost attributes for different types of pipes are summarised in the table bel
 |PVC-lp|120|0.5|45|0.1|
 |steel-lp|?|0.5|45|0.1|
 
-The costs attributes for connectors between pressure levels are summarised in the table below:
-
-Asset|	Investment [EUR]| Yearly O&M costs [EUR/y]|	Lifetime [y]|
-|---|---|---|---|---|
-|GOS *|	100|	3850|	- |
-|OS|	35000|	730|	30|
-|DRS| 	35000|	730|	30|
-|AS|	7600|	210|	30|
-|HAS|	7600|	210|	30|
-
-\* The equipment is owned by the TSO, the building and surrounding area is owned and maintained by the DSO
-
-The following table indicates at which pressure levels the various connectors operate:
-
-| Abbreviation | Name                     | Connection                         | 
-|--------------|--------------------------|------------------------------------| 
-| GOS          | Gas Transfer Station     | 40 bar --> 8 bar                   | 
-|              | Gas Overslag Station     |                                    | 
-| OS           | Transfer Station         | 8 bar --> 4 bar                    | 
-|              | Overslag Station         |                                    | 
-| DRS          | District Contral Station | 4+ bar --> 100 mbar                | 
-|              | District Regel Station   |                                    | 
-| HAS          | Main Delivery Station    | Bulk Consumers (Grootverbruikers)  | 
-|              | Hoofd Aflever Station    |                                    | 
-| AS           | Delivery Station         | Small Consumers (Kleinverbruikers) | 
-|              | Aflever Station          |                                    | 
 
