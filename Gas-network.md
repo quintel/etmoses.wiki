@@ -58,7 +58,7 @@ The charts are updated when the user saves the page or presses 'Apply':
 
 These charts can help the user to get a feeling for when would be a good moment to abandon a gas infrastructure and switch to district heating or an all-electric situation.
 
-### Legend for the gas assets
+### Types of gas assets
 
 The acronyms used in the gas asset table are explained below:
 
