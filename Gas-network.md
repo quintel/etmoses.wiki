@@ -99,21 +99,25 @@ In the market model, the user can add transactions based on gas-consumption and 
 
 ## Loads and flows 
 
-Two separate charts provide insight in the loads on and flows through the gas network. Both can be found under the `Gas load` tab and an example is shown in the image below.
+Two separate charts provide insight in the loads on and flows through the gas network. Both can be found under the `Gas load` tab.
 
-![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-gas-loads.png)
+### Weekly gas load chart
+The 'Load on the gas network` chart shows the net load per 15 minutes on all pressure levels for a selected week. The net load is defined as the net flow per time and expressed in Watts `W`, where net flow is defined as consumption minus production of gas. NOTE: Only if losses occur or the capacity of compressors is insufficient (when feeding in from low levels), show the curves different behaviour. 
 
-The lefthand chart (`Load on the gas network`) shows the net load per 15 minutes on all pressure levels. The net load is defined as the net flow per time and expressed in Watts `W`, where net flow is defined as consumption minus production of gas. The righthand chart (`Yearly gas flow`) shows the aggregated net flows throughout the entire year between two pressure levels (`Endpoints <-> 0.125 bar`, `0.125 bar <-> 4 bar`, `4 bar <-> 8 bar` and `8 bar <-> 40 bar').
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160809_weekly_gas_load.png)
 
-ETMoses determines the consumption of gas per 15 minutes. This consumption is based on the number of endpoints, the chosen technologies for space heating and hot water and demand profiles for the space heating and hot water consumption. Gas can only be consumed at the endpoints. At the moment endpoints are always connected to the 125 mbar pressure level. Gas can be produced locally by power-to-gas. We assume that this gas is fed in at the 125 mbar pressure level. If this local production of gas is not sufficient to meet the consumption, gas needs to be sourced from higher pressure levels (4 bar, 8 bar and 40 bar). This gas flows from higher pressure levels to lower pressure levels through a connector. If the local production of gas exceeds the demand, this gas has to flow 'upwards' to higher pressure levels. In order to do this, the gas needs to be compressed, for which a compressor needs to be added between these pressure levels. The capacities of connectors and compressors might be limited and could therefore limit the flow of gas from higher to lower and lower to higher pressure levels respectively, resulting in deficits and flaring respectively. (For now we assume that the capacity of all connectors is infinite, so the deficit will be zero.) Finally, compressing gas cannot be done without losses.
+### Yearly gas flow chart
+The yearly gas flow chart shows the aggregated net flows throughout the entire year between two pressure levels (`Endpoints <-> 0.125 bar`, `0.125 bar <-> 4 bar`, `4 bar <-> 8 bar` and `8 bar <-> 40 bar').
 
-The `Yearly gas flow` chart shows all aforementioned aspects of the gas network:
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160809_yearly_gas_load.png)
 
-- **Losses**: moving gas from one pressure levels to the other might costs energy, which is modelled as a loss. This item shows how much energy is lost by compressing gas from the lower pressure level to the higher pressure level; we assume that connectors are lossless, i.e. gas flows from higher to lower pressure levels without losses
-- **Feed-in**: gas is fed-in at the 125 mbar pressure level; if not all of this gas is consumed at this level, it will be compressed and moved to a higher pressure level if a compressor is installed in the net . The feed-in bar shows how much of this fed-in gas is flowing between the two pressure levels
-- **Consumption**: gas is consumed at the end-points of the gas network. If this gas cannot be produced locally, it is sourced from higher pressure levels. This item shows how much consumed gas is flowing through the connector between the two pressure levels
+The `Yearly gas flow` chart shows the following aspects of the gas network:
+
+- **Losses**: moving gas from lower pressure levels to higher ones costs energy, which is modelled as a loss. We assume that connectors are lossless, i.e. gas flows from higher to lower pressure levels without losses.
+- **Feed-in**: gas is fed-in at the 125 mbar pressure level; if not all of this gas is consumed at this level, it will be compressed and moved to a higher pressure level if a compressor is installed in the net. The feed-in bar shows how much of this fed-in gas is flowing between the two pressure levels
+- **Consumption**: gas is consumed at the end-points of the gas network. If this gas cannot be produced locally, it is sourced from higher pressure levels. This item shows how much consumed gas is flowing through the connector between the two pressure levels.
 - **Deficit**: if the local production of gas is not sufficient to meet the consumption, gas needs to be sourced from higher pressure levels; if the capacity of the connector is limited, it might happen that not all this gas can be sourced, leading to deficits. For now we assume that the capacity of all connectors is infinite, so the deficit will be zero.
-- **Flaring**: locally produced gas can be fed into the 125 mbar pressure level. If not all this gas is consumed at this level, it is compressed and moved to a higher pressure level if a compressor is installed in the net. If the capacity of the compressor is not sufficient to compress all gas, the remaining gas is surplus. This item shows how much gas would be needed to be flared at the interface between two pressure levels. The term flaring is used, because flaring is a method that can be used in these situations, but this hardly happens in practice. Instead the producer will need to feed less into the grid. 
+- **Surplus**: locally produced gas can be fed into the 125 mbar pressure level. If not all this gas is consumed at this level, it is compressed and moved to a higher pressure level if a compressor is installed in the net. If the capacity of the compressor is not sufficient to compress all gas, the remaining gas is counted as surplus. This item shows how much gas would be needed to be 'flared' at the interface between two pressure levels. 
 
 ## Business cases
 
@@ -132,11 +136,14 @@ The topology of the gas-network is very much circular/meshed:
 Many routes can be taken from one point in the network to another. This suggests the following simplifying assumption: we describe the gas network primarily by its different pressure-levels. Contrary to what the above image suggests, we have decided to use `125 mbar` as the lowest pressure level for now; more details on this can be found in https://github.com/quintel/etmoses/issues/1201.
 
 ### Consumption and production
-At the lowest level, gas can be extracted or fed into the network. Higher levels accommodate the flow subject to possible constraints related to the connections between the levels. Compressors have limited capacity, but for now we assume that the capacity of all connectors is infinite.
 
-### Storage of gas and bi-directional flow through compressors
-In practice the potential for 'passive buffering', that is storing gas in the pipes of a pressure level without using compression, is negligible compared to the potential for 'dynamic buffering', which uses compression.
-ETMoses therefore compresses locally fed-in gas using compressors to move gas upward from the lowest to the highest level, unless the gas is consumed again at an intermediate level. In reality there are no compressors between different pressure levels in the grid yet, as local infeed of gas has been limited and compression has high costs. 
+ETMoses determines the consumption/production of gas per 15 minutes. This consumption is based on the demand for space heating and hot water, the chosen technologies for space heating and hot water and the demand profiles for the space heating and hot water consumption. 
+
+Gas can currently only be consumed at the end-points of the electricity topology (where all technologies and demands are connected to). At the moment endpoints are always connected to the 125 mbar pressure level. 
+
+Gas can be produced locally by power-to-gas (P2G). We assume that this gas is fed in at the 125 mbar pressure level. If this local production of gas is not sufficient to meet the consumption, gas needs to be sourced from higher pressure levels (4 bar, 8 bar and 40 bar). This gas flows from higher pressure levels to lower pressure levels through a connector. 
+
+If the local production of gas exceeds the demand, this gas has to flow 'upwards' to higher pressure levels. In order to do this, the gas needs to be compressed, for which a compressor needs to be added between these pressure levels. The capacities of connectors and compressors might be limited and could therefore limit the flow of gas from higher to lower and lower to higher pressure levels respectively, resulting in deficits and flaring respectively. (For now we assume that the capacity of all connectors is infinite, so the deficit will be zero.) Finally, compressing gas comes at a loss while flow from high to low pressure levels is assumed to be lossless.
 
 ## Calculator: flow trough levels
 
