@@ -111,7 +111,8 @@ Locally produced gas can be fed into the gas network at the lowest pressure leve
 
 In order to compress the gas, a compressor needs to be added to the gas asset list. This compressor needs to be connected to the lower pressure level, i.e. if you want a compressor between the 125 mbar and the 4 bar pressure levels, the compressor needs to be connected to the 125 mbar level. 
 
-Compressors come in a wide range of capacities and are usually tailored to very specific pressure levels. We found that the specifications that are relevant for ETMoses do not differ that much for these specific pressure levels and decided to base all compressors on the compressor that has been researched within the context of the Energy Transition Model. This research can be found [here](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/energy/energy_compressor_network_gas.converter.xlsx). 
+Compressors come in a wide range of capacities and are usually tailored to very specific pressure levels. We found that the specifications that are relevant for ETMoses do not differ that much for these specific pressure levels and decided to base all compressors on the compressor that has been researched within the context of the Energy Transition Model. The compressors used have a capacity of 8.9 MW and an efficiency of 93.1%.
+This research can be found [here](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/energy/energy_compressor_network_gas.converter.xlsx). 
 
 ## Market model
 
