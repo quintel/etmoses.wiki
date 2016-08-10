@@ -64,7 +64,7 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 
 ## Heat load
 
-The heat load is shown at the `Heat load` tab on the main page of ETMoses; an example is shown in the image below.
+The production and consumption of heat and hot water is shown at the `Heat load` tab on the main page of ETMoses; an example is shown in the image below.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-loads.png)
 
