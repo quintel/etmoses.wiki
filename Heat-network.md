@@ -1,3 +1,28 @@
+Table of Contents
+=================
+
+  * [Introduction](#introduction)
+  * [User interface](#user-interface)
+  * [Results](#results)
+    * [Heat load](#heat-load)
+    * [Business case](#business-case)
+  * [Modelling approach](#modelling-approach)
+    * [Infrastructure](#infrastructure)
+    * [Sources](#sources)
+    * [Calculation](#calculation)
+      * [Energy](#energy)
+        * [Buffering in the heat network](#buffering-in-the-heat-network)
+  * [Financial](#financial)
+    * [Costs of heat production and consumption](#costs-of-heat-production-and-consumption)
+      * [Number of heat network connections](#number-of-heat-network-connections)
+    * [Costs of assets](#costs-of-assets)
+      * [Sources](#sources-1)
+        * [Yearly costs for dispatchable sources](#yearly-costs-for-dispatchable-sources)
+        * [Yearly costs for must-run sources](#yearly-costs-for-must-run-sources)
+      * [Primary infrastructure](#primary-infrastructure)
+      * [Secondary infrastructure](#secondary-infrastructure)
+      * [Default parameters](#default-parameters)
+
 # Introduction
 
 *The heat network is currently still in Beta and therefore only available on the [Beta server](https://beta-moses.energytransitionmodel.com).*
