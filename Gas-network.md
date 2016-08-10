@@ -180,7 +180,7 @@ Contrary to the load calculation for electricity, there is no flexible network t
 
 ![20141209_topology_interface_v1_key](https://github.com/quintel/etmoses/blob/master/documentation/images/20160705_gas_flow_levels.png)
 
-The levels, and the connectors have the same structure and functionality at all levels. The attributes included in the above image are variable and are directly determined by the choices the user makes in the [asset page](https://github.com/quintel/etmoses/issues/850#issuecomment-196768311).
+The levels, and the connectors have the same structure and functionality at all levels (8 and 40 bar). The attributes included in the above image are variable and are directly determined by the choices the user makes in the [asset page](https://github.com/quintel/etmoses/issues/850#issuecomment-196768311).
 
 ## Calculation steps
 
