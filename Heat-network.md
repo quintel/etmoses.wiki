@@ -18,7 +18,7 @@ Table of Contents
 
 *The heat network is currently still in Beta and therefore only available on the [Beta server](https://beta-moses.energytransitionmodel.com).*
 
-Heat networks are an interesting alternative for providing space heating and hot water to households as they reduce CO2-emissions and can be fed by heat from industry that would otherwise be wasted. Also, it is possible to feed heat networks with renewable heat, e.g. by a geothermal plant.
+Heat networks are an interesting alternative for providing space heating and hot water to households as they can use excess heat from industry or other facilities such as swimming pools and ice skating rinks that would otherwise be wasted. Moreover, it is possible in some cases to supply heat networks with renewable heat, e.g. by a geothermal plant.
 
 # User interface
 
@@ -106,10 +106,20 @@ The energy calculation works as follows:
   - **heat network dispatchable sources**. These also feed their heat into the network, but only if the heat demand surpasses the must-run supply. 
   - **decentral heat sources** (heat pumps, gas-fired heaters etc., these are already in ETMoses) which might be used to fill in the gaps if the heat network (both must-run and dispatchables) have insufficient production capacity to fulfil demand.
 
-Note that because the heat network has a specific buffering volume, 10 kWh per connection, it is possible to "store" the heat produced by the must-run sources when the demand doesn't match the supply. The must-run sources fill up the heat network buffer and remaining heat that cannot be stored in the buffer and is not used to meet the heat demand during this time-step, is curtailed (thrown away).
+For both the dispatchable and must-run category, a 'generic' option is available which can be customised by the user to represent specific sources such as a local skating rink or swimming pool (must-run) or a utility sized heat pump (dispatchable).
+
+#### Buffering in the heat network
+
+The heat network has a buffering volume of 10 kWh per connection. This allows it to buffer heat when demand doesn't match the supply. 
+
+The buffer has two distinct volumes which are related to how the buffer is used:
+* 10 kWh (dispatchable): The buffer is filled up by dispatchable sources. This volume corresponds to a typical temperature of 60 degrees Celsius and a water volume of 191 liters. This can be seen as a typical 'thermostate'-approach where the heat sources work at a temperature where there COP is favourable.
+* 17.8 kWh (must-run): The must-run sources fill up the heat network buffer to a maximum temperature of 95 degrees Celsius. This approach maximises the (free) heat available even if it is produced at unfavourable COPs. Remaining heat that cannot be stored in the buffer and is not used to meet the heat demand during this time-step, is curtailed (thrown away).
+
+See also [this issue on Github](https://github.com/quintel/etmoses/issues/971) for more background.
 
 ### Number of heat network connections
-Connections to the heat network are, physically speaking, heat exchangers which need to be associated with buffers in ETMoses. In this case, the buffersize should be reduced to a very small number, because houses with a connection to a heat network typically don't have heat buffers.
+Connections to the heat network are, physically speaking, heat exchangers which need to be associated with buffers in ETMoses. In this case, the buffer-size should be reduced to a very small number, because houses with a connection to a heat network typically don't have heat buffers.
 
 The number of heat network connections for space heating are extracted from the settings in the scaled ETM scenario. As with the other heating technologies of the households, the heat network connections are counted twice while in real life, the same connection to the heat network would suffice for both space heating and hot water. For connections to the heat network, this double counting is even more problematic than for the normal technologies because the number_of_heat_connections is one of the 'measures' in the [[market models]]. We decided to import the heat network connections in the same way as all other heating technologies, i.e. we separately take the following 'technologies' into account from the Energy Transition Model:
 
