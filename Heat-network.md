@@ -104,21 +104,30 @@ The reason to split up the costs of the heat network infrastructure in these two
 
 The default parameters for both the primary and the secondary infrastructure have been researched by Alliander and can be found in [this spreadsheet](http://refman.energytransitionmodel.com/publications/2039).
 
+## Sources
+
+The sources that supply the local heat network provide heat in the following order:
+- **heat network must-run**. These sources supply the heat network with heat. The amount is defined by a yearly budget and the instantaneous production is described by a profile. The production profile for must-run sources is the profile scaled with the yearly production (similar to electricity demand profiles). The default profile is a constant profile. NOTE: The user can choose another profile.
+  - **heat network dispatchable sources**. These also feed their heat into the network, but only if the heat demand surpasses the must-run supply. The order in which these sources are dispatched is determined by their priority setting.
+
+If there is still remaining heat demand, optionally installed **decentral heat sources** (heat pumps, gas-fired heaters etc.), will try to supply demand which might be used to fill in the gaps if the heat network (both must-run and dispatchables) have insufficient production capacity to fulfil demand.
+
+For both the dispatchable and must-run category, a 'generic' option is available which can be customised by the user to represent specific sources such as a local skating rink or swimming pool (must-run) or a utility sized heat pump (dispatchable).
+
 ## Calculation
 
 ### Energy
 The heat network is modelled energetically (kW and kWh), meaning that temperature is not modelled explicitly.
 
-The energy calculation works as follows:
+The energy calculation works as follows for every 15 minute time-step:
 
-- demand: defined by profiles, associated with buffers at the end-points of the electricity topology
-- supply: (in order of precedence)
-  - **heat network must-run**. These sources supply the heat network with heat. The amount is defined by a yearly budget and the instantaneous production is described by a profile. The production profile for must-run sources is the profile scaled with the yearly production (similar to electricity demand profiles). The default profile is taken from the load profiles of the merit order calculation in the ETM, interpolated to 15 minutes. NOTE: The user can choose another profile.
-  - **heat network dispatchable sources**. These also feed their heat into the network, but only if the heat demand surpasses the must-run supply. 
-  - **decentral heat sources** (heat pumps, gas-fired heaters etc., these are already in ETMoses) which might be used to fill in the gaps if the heat network (both must-run and dispatchables) have insufficient production capacity to fulfil demand.
-
-For both the dispatchable and must-run category, a 'generic' option is available which can be customised by the user to represent specific sources such as a local skating rink or swimming pool (must-run) or a utility sized heat pump (dispatchable).
-
+1. demand is set at the end-points of the electricity topology: defined by profiles, scaled with yearly demand and associated with buffers
+2. demand is satisfied by using the following options in order of preference:
+  * the heat network
+  * decentral production (heat pumps, gas-fired heaters etc.)
+3. if excess heat is present from must-run, it will be stored in the heat network buffer
+3. if more excess heat is present than can be accommodated in the buffer, it will be curtailed
+  
 #### Buffering in the heat network
 
 The heat network has a buffering volume of 10 kWh per connection. This allows it to buffer heat when demand doesn't match the supply. 
