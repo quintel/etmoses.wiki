@@ -173,8 +173,8 @@ If the local production of gas exceeds the demand, this gas has to flow 'upwards
 In order to calculate the potential for storing gas and the losses associated with feeding-in of locally produced gas, the following attributes have to be known for each pressure level:
 
 * capacity for extraction (consumption) [kW]: The capacity of extraction is assumed to be unlimited
-* capacity for feed-in [kW]: The capacity for feed-in is limited by the installed capacity of compressors
-* losses for compression of feed-in [kW]: These are caused by capacity or demand constraints at the lower pressure level. Losses are assumed to be 3% per compression-step
+* capacity for feed-in [kW]: The capacity for feed-in (after consumption has been subtracted) is limited by the installed capacity of compressors
+* losses for compression of feed-in [kW]: Losses occur every time net feed-in of gas occurs and applies to each crossing from a pressure level to the next. Losses are assumed to be 7% per compression-step
 
 Contrary to the load calculation for electricity, there is no flexible network topology but rather a static 'stack' of buffers which communicate with each other. The gas topology can be visualised as follows:
 
