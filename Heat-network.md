@@ -108,7 +108,7 @@ The default parameters for both the primary and the secondary infrastructure hav
 
 The sources that supply the local heat network provide heat in the following order:
 - **heat network must-run**. These sources supply the heat network with heat. The amount is defined by a yearly budget and the instantaneous production is described by a profile. The production profile for must-run sources is the profile scaled with the yearly production (similar to electricity demand profiles). The default profile is a constant profile. NOTE: The user can choose another profile.
-  - **heat network dispatchable sources**. These also feed their heat into the network, but only if the heat demand surpasses the must-run supply. The order in which these sources are dispatched is determined by their priority setting.
+- **heat network dispatchable sources**. These also feed their heat into the network, but only if the heat demand surpasses the must-run supply. The order in which these sources are dispatched is determined by their priority setting.
 
 If there is still remaining heat demand, optionally installed **decentral heat sources** (heat pumps, gas-fired heaters etc.), will try to supply demand which might be used to fill in the gaps if the heat network (both must-run and dispatchables) have insufficient production capacity to fulfil demand.
 
