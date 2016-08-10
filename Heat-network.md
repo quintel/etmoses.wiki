@@ -184,7 +184,7 @@ where the initial_investment is defined as:
 ```
 initial_investment = total_initial_investment_per_mw * heat_capacity_per_unit * units
 ```
-and the 
+and 
 ```
 om_costs_per_year = om_costs_per_year_per_mw * heat_capacity_per_unit * units
 ```
@@ -199,21 +199,52 @@ where the initial_investment is defined as:
 ```
 initial_investment = total_initial_investment_per_mwh * heat_production_in_mwh
 ```
-and the 
+and 
 ```
 om_costs_per_year = om_costs_per_year_per_mwh * heat_production_in_mwh
 ```
 
 ### Primary infrastructure
 
-- The distance to the source(s) is used to calculate the costs of primary infrastructure (the transmission pipe between the source(s) and the secondary (distribution) network)
-- Investment costs are used to determine for the (fixed) cost of heat in EUR/kWh
+The distance to the source(s) which can be set in the heat source list is used to calculate the costs of primary infrastructure: the transmission pipe between the source(s) and the secondary (distribution) network. The user can assign the following aspects of primary infrastructure:
+
+* Investment [EUR/km]
+* Fixed O&M costs [EUR/km]
+* Technical lifetime [Y]
+* Stakeholder
+
+Yearly costs are calculated as
+```
+yearly_costs = initial_investment / technical_lifetime + om_costs_per_year
+```
+where the initial_investment is defined as:
+```
+initial_investment = total_initial_investment_per_km * distance_in_km
+```
+and 
+```
+om_costs_per_year = om_costs_per_year_per_km * distance_in_km
+```
+
+These yearly costs are assigned to the selected stakeholder.
 
 ### Secondary infrastructure
 
-- The cost of the secondary  infrastructure (distribution) follows from the number of connections and some basic assumptions on the types of houses and the geography of the area.
-- Depreciation costs for the heat network components and the heat technologies are calculated similarly to all other depreciation costs, see [the results section](https://github.com/quintel/etmoses/wiki/Business-cases#introduction) for more details.
+The cost of the secondary  infrastructure (distribution) follows from the number of connections and some basic assumptions on the types of houses and the geography of the area.
+Depreciation costs for the heat network components and the heat technologies are calculated similarly to all other depreciation costs, see [the results section](https://github.com/quintel/etmoses/wiki/Business-cases#introduction) for more details.
 
+The costs for different combinations of types of houses and geography are summarised in the table below:
+
+|type|Investment [EUR]|Fixed O&M costs [EUR/y]|Technical lifetime [y]|
+|---|---|---|---|
+|rural_detached|53300|566|40 |
+|rural_terraced|11800|146|40|
+|village_detached|15800|191|40|
+|village_terraced|8800|116|40|
+|village_apartment|2200|44|40|
+|city_terraced|6800|69|40|
+|city_apartment|2200|44|40|
+|city_flat|1800|36|40|
 
 ### Default parameters
 Default parameters of the heat network are based on research by Liandon. [This spreadsheet](http://refman.energytransitionmodel.com/publications/2039) summarises the results of that research. Other default parameters follow from ETM.
