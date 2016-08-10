@@ -28,14 +28,16 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-network.png)
 
-- Next, the user can select the sources that feed this heat network, which is shown in the image below. The options are:
+- Next, the user can select the sources that feed the local heat network, which is shown in the image below. The options are:
 * Gas CHP
 * Biomass CHP
 * Biogas CHP
 * Geothermal
 * Central heat network (excess heat from agriculture, industry and central production and central large-scale dispatchable heaters)
 
-The first four options are imported into ETMoses with their financial and physical attributes inherited from the ETM. The Central heat network is very heterogeneous and is therefore simplified into two parts: a dispatchable and a must-run part. The financial attributes for these parts are based on research from Liandon and will be described in more detail below.
+The first four options are imported into ETMoses with their financial and physical attributes inherited from the ETM. The 'Central heat network' (CHN) is actually a very heterogeneous group of sources and is therefore simplified into two parts: a dispatchable and a must-run part. The relative importance of the parts is based on the amount of heat delivered in the ETM by dispatchable versus must-run sources contributing to the CHN. The financial attributes for these parts are based on research from Liandon and will be described in more detail below in the costs section.
+
+NOTE: It is not necessary to include the agriculture- or industry sector in order to use the 'Central heat network'. 
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-district-heating.png)
 
@@ -146,4 +148,11 @@ Although the above works fine for the technology matrix, the `number_of_heat_con
 - After the user has specified which buffers are connected to the heat network and what sources feed the network, the heat-load is calculated: the non-dispatchables (excess heat from electricity production and must-run) will input heat into the network (which has a certain buffer size), the demand will extract heat, the mismatch will be covered (if possible) by the dispatchables of the heat-network.
 
 ### Default parameters
-Default parameters of the heat network are based on research by Liandon. [This spreadsheet](http://refman.energytransitionmodel.com/publications/2039) summarizes the results of that research. Other deafult parameters follow from ETM.
+Default parameters of the heat network are based on research by Liandon. [This spreadsheet](http://refman.energytransitionmodel.com/publications/2039) summarises the results of that research. Other default parameters follow from ETM.
+
+The financial default attributes for the 'Central heat network' are based on reasearch by Liandon and summarised in the table below:
+
+|Part of the CHN|Investment [EUR]|Fixed O&M costs [EUR/y]|Technical lifetime [y]|Marginal costs [EUR/kWh]|
+|---|---|---|---|---|
+|Dispatchable|0|0|0|0|
+|Must-run|0|0|0|0|
