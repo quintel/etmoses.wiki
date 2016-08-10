@@ -106,7 +106,7 @@ The energy calculation works as follows:
   - **heat network dispatchable sources**. These also feed their heat into the network, but only if the heat demand surpasses the must-run supply. 
   - **decentral heat sources** (heat pumps, gas-fired heaters etc., these are already in ETMoses) which might be used to fill in the gaps if the heat network (both must-run and dispatchables) have insufficient production capacity to fulfil demand.
 
-Note that because the heat network has a specific buffering volume, say 10 kWh per connection, it is possible to "store" the heat produced by the must-run sources when the demand doesn't match the supply. The must-run sources fill up the heat network buffer and remaining heat that cannot be stored in the buffer and is not used to meet the heat demand during this time-step, is curtailed (thrown away).
+Note that because the heat network has a specific buffering volume, 10 kWh per connection, it is possible to "store" the heat produced by the must-run sources when the demand doesn't match the supply. The must-run sources fill up the heat network buffer and remaining heat that cannot be stored in the buffer and is not used to meet the heat demand during this time-step, is curtailed (thrown away).
 
 ### Number of heat network connections
 Connections to the heat network are, physically speaking, heat exchangers which need to be associated with buffers in ETMoses. In this case, the buffersize should be reduced to a very small number, because houses with a connection to a heat network typically don't have heat buffers.
