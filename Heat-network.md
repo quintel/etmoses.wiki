@@ -77,9 +77,11 @@ NOTE: It is not necessary to include the agriculture- or industry sector in orde
 
 ## Heat load
 
-The production and consumption of heat and hot water is shown at the [`Heat load`](https://github.com/quintel/etmoses/wiki/Loads-and-flows#heat-load) tab on the main page of ETMoses; an example is shown in the image below.
+The production and consumption of heat and hot water is shown at the [Heat load](https://github.com/quintel/etmoses/wiki/Loads-and-flows#heat-load) tab on the main page of ETMoses; an example is shown in the image below.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-loads.png)
+
+In this chart, production is plotted as negative numbers equivalently to the load charts for gas and electricity. This chart shows both production and consumption separately rather than a net result. The user can check if supply and demand is balanced by looking for production deficits (plotted in red). 
 
 ## Business case
 The heat costs and prices related to heat in the market model are taken into account in the total business case.   
