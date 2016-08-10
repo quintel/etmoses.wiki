@@ -174,6 +174,36 @@ As described above, all relevant financial aspects of heat sources can be set in
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-sources.png)
 
+#### Yearly costs for dispatchable sources
+ 
+The `yearly_costs` (what is shown on the diagonal of the business case matrix) is defined as follows:
+```
+yearly_costs = initial_investment / technical_lifetime + om_costs_per_year
+```
+where the initial_investment is defined as:
+```
+initial_investment = total_initial_investment_per_mw * heat_capacity_per_unit * units
+```
+and the 
+```
+om_costs_per_year = om_costs_per_year_per_mw * heat_capacity_per_unit * units
+```
+
+#### Yearly costs for must-run sources
+ 
+The `yearly_costs` (what is shown on the diagonal of the business case matrix) is again defined as follows:
+```
+yearly_costs = initial_investment / technical_lifetime + om_costs_per_year
+```
+where the initial_investment is defined as:
+```
+initial_investment = total_initial_investment_per_mwh * heat_production_in_mwh
+```
+and the 
+```
+om_costs_per_year = om_costs_per_year_per_mwh * heat_production_in_mwh
+```
+
 ### Primary infrastructure
 
 - The distance to the source(s) is used to calculate the costs of primary infrastructure (the transmission pipe between the source(s) and the secondary (distribution) network)
