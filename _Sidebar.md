@@ -7,6 +7,7 @@
   - [[Profiles]]
   - [[Topologies]]
   - [[Market Models]]
+  - [[Options]]
 - [[Results]]
   - [[Loads and flows]]
   - [[Business cases]]
