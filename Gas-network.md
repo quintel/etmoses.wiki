@@ -1,27 +1,3 @@
-Table of Contents
-=================
-
-  * [Introduction](#introduction)
-  * [User interface](#user-interface)
-      * [Gas asset list](#gas-asset-list)
-      * [Market model](#market-model)
-  * [Results](#results)
-    * [Loads and flows](#loads-and-flows)
-    * [Business cases](#business-cases)
-  * [Modelling approach](#modelling-approach)
-    * [Load on the gas network](#load-on-the-gas-network)
-      * [Topology](#topology)
-      * [Consumption and production](#consumption-and-production)
-      * [Storage of gas and bi-directional flow through compressors](#storage-of-gas-and-bi-directional-flow-through-compressors)
-    * [Calculator: flow trough levels](#calculator-flow-trough-levels)
-    * [Calculation steps](#calculation-steps)
-    * [Consumption of gas by various stakeholders (including possible costs)](#consumption-of-gas-by-various-stakeholders-including-possible-costs)
-      * [Associating gas-consumption with stakeholders](#associating-gas-consumption-with-stakeholders)
-      * [Measuring gas-consumption](#measuring-gas-consumption)
-      * [Associating financial transactions to gas-consumption](#associating-financial-transactions-to-gas-consumption)
-    * [Production of gas by various stakeholders (including possible benefits)](#production-of-gas-by-various-stakeholders-including-possible-benefits)
-    * [Yearly depreciation and maintenance cost of the gas network](#yearly-depreciation-and-maintenance-cost-of-the-gas-network)
-
 # Introduction
 
 When looking at future energy systems the following questions are relevant in the discussions about the gas-infrastructure:
