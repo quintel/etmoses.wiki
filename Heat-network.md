@@ -30,15 +30,15 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-network.png)
 
 - Next, the user can select the sources that feed the local heat network, which is shown in the image below. The options are:
-* Gas CHP
-* Biomass CHP
-* Biogas CHP
-* Geothermal
-* Central heat network (excess heat from agriculture, industry and central production and central large-scale dispatchable heaters)
+ * Gas CHP
+ * Biomass CHP
+ * Biogas CHP
+ * Geothermal
+ * Central heat network (excess heat from agriculture, industry and central production and central large-scale dispatchable heaters)
 
 The first four options are imported into ETMoses with their financial and physical attributes inherited from the ETM. The 'Central heat network' (CHN) is actually a very heterogeneous group of sources and is therefore simplified into two parts: a dispatchable and a must-run part. The relative importance of the parts is based on the amount of heat delivered in the ETM by dispatchable versus must-run sources contributing to the CHN. The financial attributes for these parts are based on research from Liandon and will be described in more detail below in the costs section.
 
-NOTE: It is not necessary to include the agriculture- or industry sector in order to use the 'Central heat network'. 
+NOTE: It is not necessary to include the agriculture- or industry sector in order to use the 'Central heat network'.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-district-heating.png)
 
@@ -51,7 +51,7 @@ NOTE: It is not necessary to include the agriculture- or industry sector in orde
   - Plant type and number of units
   - Installed capacities or total production
   - Stakeholder (the actor that pays for the production asset)
-  - Profiles (for the non-dispatchables, heat sources without a profile are dispatchable)
+  - Profiles (for the must-run sources)
   - Investment costs
   - Technical lifetime
   - O&M costs
@@ -113,6 +113,8 @@ The sources that supply the local heat network provide heat in the following ord
 If there is still remaining heat demand, optionally installed **decentral heat sources** (heat pumps, gas-fired heaters etc.), will try to supply demand which might be used to fill in the gaps if the heat network (both must-run and dispatchables) have insufficient production capacity to fulfil demand.
 
 For both the dispatchable and must-run category, a 'generic' option is available which can be customised by the user to represent specific sources such as a local skating rink or swimming pool (must-run) or a utility sized heat pump (dispatchable).
+
+NOTE: Electricity produced with CHP sources that supply the heat network is not used elsewhere in the LES. Therefore, the marginal costs of these CHPs assign all fuel costs to heat production and provide an upper limit for the realistic marginal costs.
 
 ## Calculation
 
