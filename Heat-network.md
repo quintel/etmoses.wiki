@@ -54,9 +54,10 @@ NOTE: It is not necessary to include the agriculture- or industry sector in orde
   - Investment costs
   - Technical lifetime
   - O&M costs
-  - Marginal costs
+  - Marginal costs: the costs of producing one kWh of heat
   - Distance to source
-  - Priority (for dispatchables)
+  - Priority (for dispatchables): the order in which sources will be dispatched, lower numbers mean higher priority
+
 - The default parameters are based on research by Quintel and Liandon and can be found by following the links below. Note that for the three types of CHPs all marginal costs will be assigned to the heat production as it is assumed that they cannot necessarily sell the electricity they produce.
   - [Central heat network must run](http://refman.energytransitionmodel.com/publications/2039)
   - [Geothermal](https://github.com/quintel/etdataset-public/blob/master/nodes_source_analyses/energy/energy_heater_for_heat_network_geothermal.central_producer.xlsx)
