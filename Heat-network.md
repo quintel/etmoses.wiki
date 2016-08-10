@@ -28,7 +28,14 @@ Modelling a heat network in ETMoses starts in the Energy Transition Model and in
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-network.png)
 
-- Next, the user can select the sources that feed this heat network, which is shown in the image below. Note that the heat network can also be supplied with excess heat from agriculture, industry and central production!
+- Next, the user can select the sources that feed this heat network, which is shown in the image below. The options are:
+* Gas CHP
+* Biomass CHP
+* Biogas CHP
+* Geothermal
+* Central heat network (excess heat from agriculture, industry and central production and central large-scale dispatchable heaters)
+
+The first four options are imported into ETMoses with their financial and physical attributes inherited from the ETM. The Central heat network is very heterogeneous and is therefore simplified into two parts: a dispatchable and a must-run part. The financial attributes for these parts are based on research from Liandon and will be described in more detail below.
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-district-heating.png)
 
