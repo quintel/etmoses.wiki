@@ -152,7 +152,9 @@ Default parameters of the heat network are based on research by Liandon. [This s
 
 The financial default attributes for the 'Central heat network' are based on reasearch by Liandon and summarised in the table below:
 
-|Part of the CHN|Investment [EUR]|Fixed O&M costs [EUR/y]|Technical lifetime [y]|Marginal costs [EUR/kWh]|
+|Part of the CHN|Investment |Fixed O&M costs|Technical lifetime [y]|Marginal costs [EUR/kWh]|
 |---|---|---|---|---|
-|Dispatchable|0|0|0|0|
-|Must-run|0|0|0|0|
+|Dispatchable|100 EUR/kW|2 EUR/kW/y|30|0.022|
+|Must-run|0.5 EUR/kWh|0.02 EUR/kWh|30|0.025|
+
+For more background see [issue #1097 on Github](https://github.com/quintel/etmoses/issues/1097).
