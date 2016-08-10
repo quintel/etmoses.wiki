@@ -8,6 +8,7 @@ Table of Contents
     * [Business case](#business-case)
   * [Modelling approach](#modelling-approach)
     * [Infrastructure](#infrastructure)
+    * [Sources](#sources)
     * [Calculation](#calculation)
       * [Energy](#energy)
       * [Number of heat network connections](#number-of-heat-network-connections)
