@@ -182,7 +182,7 @@ Contrary to the load calculation for electricity, there is no flexible network t
 
 The levels, and the connectors have the same structure and functionality at all levels (8 and 40 bar). The attributes included in the above image are variable and are directly determined by the choices the user makes in the [asset page](https://github.com/quintel/etmoses/issues/850#issuecomment-196768311).
 
-## Calculation steps
+### Calculation steps
 
 The calculation steps are (for each time-step):
 
@@ -193,6 +193,7 @@ The calculation steps are (for each time-step):
 3. keep track of the size of the flow and the losses and store them.
 4. go to the next level.
 
+# Financial 
 ## Consumption of gas by various stakeholders (including possible costs)
 
 In this section we describe how the consumption of gas as a commodity by stakeholders is taken into account. To do this we need to explain how:
