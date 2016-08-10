@@ -144,6 +144,16 @@ The buffer has two distinct volumes which are related to how the buffer is used:
 
 See also [this issue on Github](https://github.com/quintel/etmoses/issues/971) for more background.
 
+
+# Financial
+
+## Costs of heat production and consumption
+
+It is possible to use the following heat-related 'measures' in [[Market models]]:
+* kWh of centrally-produced heat: measures the kWh produced by heat sources owned the selected stakeholder
+* kWh of heat consumed: measures the heat consumed from the network at end-points owned by the selected stakeholder
+* number of heat connections: measures the max number of district heating connections for the selected stakeholder (see section below for details)
+
 ### Number of heat network connections
 Connections to the heat network are, physically speaking, heat exchangers which need to be associated with buffers in ETMoses. In this case, the buffer-size should be reduced to a very small number, because houses with a connection to a heat network typically don't have heat buffers.
 
@@ -154,15 +164,26 @@ The number of heat network connections for space heating are extracted from the 
 
 Although the above works fine for the technology matrix, the `number_of_heat_connections` measure in the market model transactions should not be the sum of `households_space_heater_district_heating_steam_hot_water` and `households_water_heater_district_heating_steam_hot_water` because houses typically only pay once for their connection to the heat network. Instead we take the maximum of heat/hot water connections as the `number_of_heat_connections`.
 
-### Costs
+## Costs of assets
+
+The costs of assets are taken into account similarly to those of gas- and electricity assets by adding yearly fixed O&M costs to yearly depreciation costs for the stakeholder that owns the asset.
+
+### Sources
+
+As described above, all relevant financial aspects of heat sources can be set in the heat source table:
+
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-sources.png)
+
+### Primary infrastructure
+
 - The distance to the source(s) is used to calculate the costs of primary infrastructure (the transmission pipe between the source(s) and the secondary (distribution) network)
 - Investment costs are used to determine for the (fixed) cost of heat in EUR/kWh
-- O&M costs can be used to quantify the yearly cost for the sources (which the owner must pay)
+
+### Secondary infrastructure
+
 - The cost of the secondary  infrastructure (distribution) follows from the number of connections and some basic assumptions on the types of houses and the geography of the area.
 - Depreciation costs for the heat network components and the heat technologies are calculated similarly to all other depreciation costs, see [the results section](https://github.com/quintel/etmoses/wiki/Business-cases#introduction) for more details.
 
-
-- After the user has specified which buffers are connected to the heat network and what sources feed the network, the heat-load is calculated: the non-dispatchables (excess heat from electricity production and must-run) will input heat into the network (which has a certain buffer size), the demand will extract heat, the mismatch will be covered (if possible) by the dispatchables of the heat-network.
 
 ### Default parameters
 Default parameters of the heat network are based on research by Liandon. [This spreadsheet](http://refman.energytransitionmodel.com/publications/2039) summarises the results of that research. Other default parameters follow from ETM.
