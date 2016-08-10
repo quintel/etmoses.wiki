@@ -1,20 +1,3 @@
-Table of Contents
-=================
-
-  * [Introduction](#introduction)
-  * [User interface](#user-interface)
-  * [Results](#results)
-    * [Heat load](#heat-load)
-    * [Business case](#business-case)
-  * [Modelling approach](#modelling-approach)
-    * [Infrastructure](#infrastructure)
-    * [Sources](#sources)
-    * [Calculation](#calculation)
-      * [Energy](#energy)
-      * [Number of heat network connections](#number-of-heat-network-connections)
-      * [Costs](#costs)
-      * [Default parameters](#default-parameters)
-
 # Introduction
 
 *The heat network is currently still in Beta and therefore only available on the [Beta server](https://beta-moses.energytransitionmodel.com).*
