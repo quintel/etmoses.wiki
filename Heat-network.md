@@ -48,16 +48,18 @@ NOTE: It is not necessary to include the agriculture- or industry sector in orde
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-sources.png)
 
 - The user can edit several parameters:
-  - Plant type and number of units
-  - Installed capacities or total production
-  - Stakeholder (the actor that pays for the production asset)
-  - Profiles (for the must-run sources)
-  - Investment costs
-  - Technical lifetime
-  - O&M costs
-  - Marginal costs: the costs of producing one kWh of heat
-  - Distance to source
-  - Priority (for dispatchables): the order in which sources will be dispatched, lower numbers mean higher priority
+  - Plant type (several pre-defined types exist, as mentioned above)
+  - number of units: how many of this plant are available. Fractional units are allowed.
+  - Capacity per unit [kW]: how big is the plant in energy terms. Relevant for dispatchables only.
+  - Total production [kWh/y]: relevant for must-run only. Gives the total heat production in kWh per year.
+  - Stakeholder: the actor that pays for the production asset
+  - Profiles: Describes the production as a function of time in 15 minute values. Relevant for the must-run sources only.
+  - Investment costs [EUR/kW] or [EUR/kWh]: The initial investment for a plant. For dispatchables it is relevant to express investment per kW installed capacity. For must-run it is relevant to express the investment per kWh of heat delivered per year.
+  - Technical lifetime [y]: how long the plant is expected to last.
+  - Fixed O&M costs [EUR/kW/y] or [EUR/kWh/y]: the expected costs per year for operation and maintenance. For dispatchables it is relevant to express this per kW installed capacity. For must-run it is relevant to express this per kWh of heat delivered per year.
+  - Marginal costs [EUR/kWh]: the costs of producing one kWh of heat (including fuel costs, variable O&M costs and, possibly, costs for emitting CO2)
+  - Distance to source [km]: how far the source is located from the feed-in point of the local heat network.
+  - Priority (for dispatchables): the order in which sources will be dispatched, lower numbers mean higher priority.
 
 - The default parameters are based on research by Quintel and Liandon and can be found by following the links below. Note that for the three types of CHPs all marginal costs will be assigned to the heat production as it is assumed that they cannot necessarily sell the electricity they produce.
   - [Central heat network must run](http://refman.energytransitionmodel.com/publications/2039)
