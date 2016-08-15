@@ -72,15 +72,11 @@ With this strategy enabled, local excess production (currently only solar PV) is
 ## Only buffer using heat humps if network has spare capacity
 This strategy respects the network capacity when buffering hot water for space heating or domestic hot water consumption similar to "Only buffer EVs if network has spare capacity".
 
-## Postponing of individual base-load
+## Postponing of individual (electricity) base-load
 This strategy tries to postpone (shift) certain demand peaks forward in time if the network is congested. The individual base-load profiles consist of two components, one component can be postponed and the other not. The strategy tries to shift a peak with increments of 15 minutes to see if the network allows its consumption. After 3 hours (12 steps) of postponing, the peak is consumed regardless of network capacity.
 
-## Saving of aggregated base-load
-This strategy allows a lowering of the aggregated base-load with maximally 10% if the network is congested. The limit of 10% has been suggested by flexibility experts from Alliander and TU/e.
-
-*Example*:
-
-In the absence of other consumption/production: If your base-load tries to consume 10kW but the network only has, say, 5kW capacity, your base-load consumption is lowered to 90% of 10kW = 9kW. If the network has 9.5kW capacity, your base-load would consume 9.5kW as well.
+## Saving of aggregated (electricity) base-load
+This strategy allows a lowering of the aggregated base-load with maximally 10% if the network is congested. The limit of 10% has been suggested by flexibility experts from Alliander and TU/e. Examples of saving in base-load include: switching off unnecessary lights and appliances, refraining from washing a car, drying laundry outside instead of in a dryer, boiling water on a gas-stove instead of an electric kettle etc.
 
 ## Capping of solar PV
 Selecting this strategy allows the capping (curtailment) of excess production of solar PV if the network is congested by excess feed-in. The user can choose which percentage of installed capacity can be curtailed.
