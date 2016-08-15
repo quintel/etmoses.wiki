@@ -41,7 +41,7 @@ ETMoses allows the user to apply several strategies to mitigate potential conges
 
 The gas network follows a different topology that the electricity network (see [[gas network]] for more details); only the end-points are the same. The load on the gas network can be viewed by going to the `Gas load` tab.
 
-![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160704-screenshot-gas-loads.png)
+![](https://raw.githubusercontent.com/quintel/etmoses/master/documentation/images/20160809_yearly_gas_load.png)
 
 The following aspects of the gas network are shown in the chart above:
 * **Losses**: moving gas from one pressure levels to the other might costs energy, which is modelled as a loss. This item shows how much energy is lost by compressing gas from the lower pressure level to the higher pressure level; we assume that connectors are lossless, i.e. gas flows from higher to lower pressure levels without losses
