@@ -65,7 +65,7 @@ NOTE: It is not necessary to include the agriculture- or industry sector in orde
   - Investment costs [EUR/kW] or [EUR/kWh]: The initial investment for a plant. For dispatchables it is relevant to express investment per kW installed capacity. For must-run it is relevant to express the investment per kWh of heat delivered per year.
   - Technical lifetime [y]: how long the plant is expected to last.
   - Fixed O&M costs [EUR/kW/y] or [EUR/kWh/y]: the expected costs per year for operation and maintenance. For dispatchables it is relevant to express this per kW installed capacity. For must-run it is relevant to express this per kWh of heat delivered per year.
-  - Marginal costs [EUR/kWh]: the costs of producing one kWh of heat (including fuel costs, variable O&M costs and, possibly, costs for emitting CO2)
+  - Marginal costs [EUR/kWh]: the costs of producing one kWh of heat (including fuel costs, variable O&M costs and, possibly, costs for emitting CO2). NOTE: Marginal costs are not taken into account in the business case automatically. Of course, the user can manually use these marginal costs as fixed tariffs for heat production in Market models.
   - Distance to source [km]: how far the source is located from the feed-in point of the local heat network.
   - Priority (for dispatchables): the order in which sources will be dispatched, lower numbers mean higher priority.
 
