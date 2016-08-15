@@ -85,7 +85,7 @@ These are the most common used materials for gas pipes at 4 and 8 bar.
 
 #### Connectors
 
-The following table indicates at which pressure levels the various connectors operate:
+Connectors are (buildings with) installations that reduce the pressure level of the gas. The following table indicates at which pressure levels the various connectors operate:
 
 | Abbreviation | Name                     | Connection                         | 
 |--------------|--------------------------|------------------------------------| 
