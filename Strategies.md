@@ -8,7 +8,7 @@ Table of Contents
     * [Storage in batteries prioritising local PV production](#storage-in-batteries-prioritising-local-pv-production)
     * [Only buffer EVs if network has spare capacity](#only-buffer-evs-if-network-has-spare-capacity)
     * [Only buffer EVs with excess PV production](#only-buffer-evs-with-excess-pv-production)
-    * [Storage in electric vehicles (V2G)](#storage-in-electric-vehicles)
+    * [Storage in electric vehicles (V2G)](#storage-in-electric-vehicles-v2g)
     * [Conversion of local PV excess using P2H](#conversion-of-local-pv-excess-using-p2h)
     * [Conversion of local PV excess using P2G](#conversion-of-local-pv-excess-using-p2g)
     * [Only buffer using heat humps if network has spare capacity](#only-buffer-using-heat-humps-if-network-has-spare-capacity)
@@ -60,7 +60,7 @@ This is not a guarantee that the EVs don't congest the network, however. If the 
 ## Only buffer EVs with excess PV production
 This strategy tries to use local excess PV production only to buffer EV batteries. Just as with "Only buffer EVs if network has spare capacity", the grid will be used if the battery does not contain enough electricity to make the upcoming trip.
 
-## Storage in electric vehicles
+## Storage in electric vehicles (V2G)
 If this strategy is active, EVs will also be able to discharge part of their electricity to the grid. They will retain enough electricity to make the upcoming trip. This is effectively a 'vehicle-to-grid' strategy where the EV battery is used to supply the local (in the same end-point) demand.
 
 ## Conversion of local PV excess using P2H
