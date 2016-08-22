@@ -53,7 +53,7 @@ The user can select the assets at each pressure level and adjust their propertie
 
  The default parameters for these assets are derived from the total national gas assets scaled down to the number of gas connections in the LES. The research behind this is documented in this [spreadsheet](http://refman.energytransitionmodel.com/publications/2038). With the 'Rescale assets to gas connections'-button, the user can re-initialise the gas asset list using the current number of gas connection in the LES as a multiplier. This resets all fields to their default values for the current number of gas connections.
 
-Note: lifetime, initial investment cost and O&M costs are attributes of the assets and are based on internal research from Alliander. Currently, the user cannot change these attributes in the front-end.
+Note: lifetime, initial investment cost and O&M costs are attributes of the assets and are based on internal research from Alliander. Because for several types of pipe, technical lifetimes are unknown we have used economic lifetimes for default values. Currently, the user cannot change these attributes in the front-end.
 
 ### Equity value and Cumulative investment
 There are two charts visible below the gas asset list showing:
