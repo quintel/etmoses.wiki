@@ -135,7 +135,7 @@ The script assumes a charging power of 3.7 kW. Depending on the required charge 
 
 The availability profiles are used to determine the absolute minimum charge that needs to be present in the car battery to have enough "fuel" to run the next trip. The remaining battery volume could be used to store electricity (and use it later). From the required charge for the next trip and the charging rate, we calculate when the car has to start charging.
 
-The availability is expressed as a percentage of the battery volume (i.e. 25 kWh).
+The availability is expressed as a percentage of the battery volume (i.e. 100 kWh).
 
 As described above, the main difference between profiles is in the distance of the commute. Hence, the names of the profiles are `EV availability profile <S/M/L> commute <#>`, where `<S/M/L>` is short, medium or large and `<#>` is a number. The table below specifies the exact distance of the commute for each profile.
 
