@@ -35,7 +35,7 @@ ETMoses relies on the use of time profiles to describe both the load that techno
 # Types of profiles
 
 ## Load Profiles
-The load profiles determine the electricity load of baseloads and other technologies on a 15 minute basis. Various profiles are available by default.
+The load profiles determine the electricity load of base-loads and other technologies on a 15 minute basis. Various profiles are available by default.
 
 ## Financial Profiles
 
@@ -51,23 +51,23 @@ Examples of the profiles can be found on the website under [Profiles -> Show all
 
 # Creating new profiles
 
-Users can upload their own profiles for use in ETMoses; this works for load, financial and behavior profiles. Each type of profile has its own option in the ETMoses profiles menu. Depending on the type various attributes of the new profile have to be entered.
+Users can upload their own profiles for use in ETMoses; this works for load, financial and behaviour profiles. Each type of profile has its own option in the ETMoses profiles menu. Depending on the type various attributes of the new profile have to be entered.
 
 ## Load profiles
 
+A profile can be uploaded to describe how the load of the technology varies in time. After uploading, the profile is normalized to unity (the area under the curve is 1) so the original units are irrelevant. Later, when creating your LES, the yearly demand or capacity of the technology is used to scale the profile.
+
 The following attributes have to be supplied when creating a new load profile:
-- **Key**: a recognizable name for the profile
+- **Key**: a recognisable name for the profile
 - **Name**: optional display name for the profile
-- **Default capacity**: (*use with caution<sup>1</sup>*) the default capacity (in `kW`) for the technology to which this profile will be assigned; this capacity will overwrite the default capacity of the technology itself
-- **Default volume**: (*use with caution<sup>1</sup>*) the default volume (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default volume of the technology itself 
-- **Default demand**: (*use with caution<sup>1</sup>*) the default demand (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default demand of the technology itself
+- **Default capacity**: (OPTIONAL *use with caution<sup>1</sup>*) the default capacity (in `kW`) for the technology to which this profile will be assigned; this capacity will overwrite the default capacity of the technology itself
+- **Default volume**: (OPTIONAL *use with caution<sup>1</sup>*) the default volume (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default volume of the technology itself 
+- **Default demand**: (OPTIONAL *use with caution<sup>1</sup>*) the default demand (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default demand of the technology itself
 - **Permissions**: select if profile should only be available to you or can be used by everyone
 - **Included in concurrency**: select if the profile can be included in the concurrency feature (see [[concurrency]] for more details)
 - **Load profile category**: select in which category the newly created profile should be listed
 - **Curve**: the actual load profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
 - **Permitted technologies**: select to which technologies the new profile can be assigned by the user
-
-Note that the unit of the profile should be `kW`.
 
 <sup>1</sup> Some attributes have to be used with caution as they overwrite the corresponding attribute of the technology to which it is assigned and may therefore lead to unexpected results.
 
