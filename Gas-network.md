@@ -34,12 +34,12 @@ Table of Contents
 When looking at future energy systems the following questions are relevant in the discussions about the gas-infrastructure:
 
 * When building a new neighbourhood: should we invest in gas infrastructure?
-* For existing neighbourhoods: should we keep investing in the existing infrastructure? (E.g. in the case of other heating options (e.g. area's with all-electric houses, heat networks)).
+* For existing neighbourhoods: should we keep investing in the existing infrastructure? (e.g. in the case of other heating options (e.g. areas with all-electric houses, heat networks)).
 * How big are the investments in the electricity network that we can prevent if we keep the current gas network operational? And what would that cost?
 * What is the capacity for feeding locally produced gas (hydrogen, biogas) back into the network? 
-* What losses are associated with feeding in locally produced and upgraded gas? What happens when the capacity or demand at the pressure level where the gas is fed in is not sufficient?
+* What losses are associated with feeding in locally produced and upgraded gas? What happens when there is insufficient capacity or demand at the pressure level where the gas is fed in?
 
-The gas section in ETMoses was added to help answer these questions. The user interface in ETMoses related to the gas network is discussed first and the results thereafter. The modelling approach  and assumptions related to the gas network are explained at the end of this page.
+The gas section in ETMoses was added to help answer these questions. This section first covers the user interface in ETMoses related to the gas network, after which the possible results are discussed. The modelling approach and assumptions related to the gas network are explained at the end of this section.
 
 # User interface
 
