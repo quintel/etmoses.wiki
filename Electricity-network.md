@@ -32,4 +32,4 @@ The loads on the higher-up nodes (typically MV and HV nodes) are calculated by a
 
 Network congestion, i.e. total load on a network component or node exceeding its capacity, can be mitigated by shifting loads in time, by storing electricity or by converting electricity to gas or heat. ETMoses contains a set of pre-defined strategies to do exactly this; these strategies are described in detail in the [[strategies]] section of this Wiki.
 
-If this still isn't enough, the network can be reinforced / components may have to be replaced. You can do this by creating a new LES and changing the capacity (and costs) in your topology (see [[topologies]]).
+If these strategies do not suffice to mitigate congestion, the network can be reinforced / components may have to be replaced. You can do this by creating a new LES and changing the capacity (and costs) in your topology (see [[topologies]]).
