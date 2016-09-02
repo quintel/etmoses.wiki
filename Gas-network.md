@@ -49,7 +49,7 @@ When editing a LES, the user is shown the following gas asset list:
 
 ![Gas asset list](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_gas_asset_list.png)
 
-The user can select the assets at each pressure level and adjust their properties, such as the type and quantity. The system operator is the default stakeholder. The building year (together with the costs) is used to  calculate the equity value of the gas assets and with the lifetime, when re-investment is needed.
+The user can select the assets at each pressure level and adjust their properties, such as the type and quantity. The system operator is the default stakeholder. The building year (together with the costs) is used to  calculate the equity value of the gas assets. Together with the technical lifetime this determines when re-investment is needed.
 
  The default parameters for these assets are derived from the total national gas assets scaled down to the number of gas connections in the LES. The research behind this is documented in this [spreadsheet](http://refman.energytransitionmodel.com/publications/2038). With the 'Rescale assets to gas connections'-button, the user can re-initialise the gas asset list using the current number of gas connection in the LES as a multiplier. This resets all fields to their default values for the current number of gas connections.
 
