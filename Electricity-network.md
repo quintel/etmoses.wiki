@@ -26,7 +26,7 @@ ETMoses adds the loads for all technologies that are connected to a specific end
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160627-screenshot-network-capacity.png)
 
-The loads on the higher-up nodes (typically MV and HV nodes) are calculated by adding the loads on all there "children" nodes.
+The loads on the higher-up nodes (typically MV and HV nodes) are calculated by adding the loads on all there "child" nodes (children).
 
 # Mitigate network congestion
 
