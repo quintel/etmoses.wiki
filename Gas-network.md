@@ -132,7 +132,7 @@ In the market model, the user can add transactions based on gas-consumption and 
 Two separate charts provide insight in the loads on and flows through the gas network. Both can be found under the `Gas load` tab.
 
 ### Weekly gas load chart
-The 'Load on the gas network' chart shows the net load per 15 minutes on all pressure levels for a selected week. The net load is defined as the net flow per time and expressed in Watts `W`, where net flow is defined as consumption minus production of gas. For higher pressure levels than 125 mbar, this means that the load is defined by how much gas is transported through that level. NOTE: Only if losses occur or the capacity of compressors is insufficient (when feeding in from low levels), show the curves different behaviour. 
+The 'Load on the gas network' chart shows the net load per 15 minutes on all pressure levels for a selected week. The net load is defined as the net flow per time and expressed in Watts `W`, where net flow is defined as consumption minus production of gas. For higher pressure levels than 125 mbar, this means that the load is defined by how much gas is transported through that level. NOTE: Only if losses occur or the capacity of compressors is insufficient (when feeding in from low levels), the show curves different behaviour. 
 
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160809_weekly_gas_load.png)
 
