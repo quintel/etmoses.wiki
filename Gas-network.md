@@ -93,7 +93,7 @@ Connectors are (buildings with) installations that reduce the pressure level of 
 |              | Gas Overslag Station     |                                    | 
 | OS           | Transfer Station         | 8 bar --> 4 bar                    | 
 |              | Overslag Station         |                                    | 
-| DRS          | District Contral Station | 4+ bar --> 100 mbar                | 
+| DRS          | District Control Station | 4+ bar --> 100 mbar                | 
 |              | District Regel Station   |                                    | 
 | HAS          | Main Delivery Station    | Bulk Consumers (Grootverbruikers)  | 
 |              | Hoofd Aflever Station    |                                    | 
