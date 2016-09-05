@@ -147,7 +147,7 @@ The energy calculation works as follows for every 15 minute time-step:
 The heat network has a buffering volume of 10 kWh per connection. This allows it to buffer heat when demand doesn't match the supply. 
 
 The buffer has two distinct volumes which are related to how the buffer is used:
-* 10 kWh (dispatchable): The buffer is filled up by dispatchable sources. This volume corresponds to a typical temperature of 60 degrees Celsius and a water volume of 191 liters. This can be seen as a typical 'thermostate'-approach where the heat sources work at a temperature where there COP is favourable.
+* 10 kWh (dispatchable): The buffer is filled up by dispatchable sources. This volume corresponds to a typical temperature of 60 degrees Celsius and a water volume of 191 liters. This can be seen as a typical 'thermostate'-approach where the heat sources work at a temperature where their COP is favourable.
 * 17.8 kWh (must-run): The must-run sources fill up the heat network buffer to a maximum temperature of 95 degrees Celsius. This approach maximises the (free) heat available even if it is produced at unfavourable COPs. Remaining heat that cannot be stored in the buffer and is not used to meet the heat demand during this time-step, is curtailed (thrown away).
 
 See also [this issue on Github](https://github.com/quintel/etmoses/issues/971) for more background.
