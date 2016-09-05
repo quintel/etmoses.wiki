@@ -6,11 +6,11 @@ Table of Contents
   * [Types of profiles](#types-of-profiles)
     * [Load Profiles](#load-profiles)
     * [Financial Profiles](#financial-profiles)
-    * [Behavior profiles](#behavior-profiles)
+    * [Behaviour profiles](#behaviour-profiles)
   * [Creating new profiles](#creating-new-profiles)
     * [Load profiles](#load-profiles-1)
     * [Financial profiles](#financial-profiles-1)
-    * [Behavior profile](#behavior-profile)
+    * [Behaviour profile](#behaviour-profile)
   * [Default profiles](#default-profiles)
     * [Load Profiles](#load-profiles-2)
       * [Technology profiles](#technology-profiles)
@@ -74,18 +74,18 @@ The following attributes have to be supplied when creating a new load profile:
 ## Financial profiles
 
 A new financial profile requires three attributes:
-- **Key**: a recognizable name for the profile
+- **Key**: a recognisable name for the profile
 - **Name**: optional display name for the profile
 - **Curve**: the actual financial profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
 
 Note that the unit of the profile should be `EUR`.
 
-## Behavior profile 
+## Behaviour profile 
 
-A new behavior profile requires three attributes:
-- **Key**: a recognizable name for the profile
+A new behaviour profile requires three attributes:
+- **Key**: a recognisable name for the profile
 - **Name**: optional display name for the profile
-- **Curve**: the actual behavior profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
+- **Curve**: the actual behaviour profile itself; the profile should have a 15 minute resolution and be specified for an entire year (i.e. contain 35040 data points)
 
 Note that these profile should be binary and can therefore only contain `0` and `1`.
 
@@ -122,13 +122,13 @@ We use Energie Data Services Nederland (EDSN) profiles of type E1x and E2x as ag
 We use Energie Data Services Nederland (EDSN) profiles of type E3x and E4x as aggregated buildings load profiles. The profiles have been downloaded from the [NEDU website](http://nedu.nl/portfolio/verbruiksprofielen/). We use 2013 profiles.
 
 #### Electric vehicles
-Because electric vehicles (EV) may be used for flexibility services (charging preferentially whenever there is local excess, discharging onto the grid etc.), a fixed load profile leaves insufficient freedom for the EV behavior. 
-Therefore, we have used created so-called *availability profiles* based on typical commuting behaviour (inspired by the report [Laadstrategie elektrisch wegvervoer (Movares, 2013)](https://movares.nl/project/laadstrategie-elektrisch-rijden-wegvervoer/)) which leave considerable freedom in charging/discharging behavior.
+Because electric vehicles (EV) may be used for flexibility services (charging preferentially whenever there is local excess, discharging onto the grid etc.), a fixed load profile leaves insufficient freedom for the EV behaviour. 
+Therefore, we have used created so-called *availability profiles* based on typical commuting behaviour (inspired by the report [Laadstrategie elektrisch wegvervoer (Movares, 2013)](https://movares.nl/project/laadstrategie-elektrisch-rijden-wegvervoer/)) which leave considerable freedom in charging/discharging behaviour.
 
 These profiles describe the minimum charge that needs to be present in the battery of the EV at any time and whether the EV is connected to a power outlet for (dis)charging. This information is used to determine when the EV needs to start charging as well as if the battery in the EV can be used to store excess electricity produced by solar PV or to discharge when electricity is required locally, e.g. in the node that the EV is connected to.
 
 We have generated 11 different EV availability profiles for 11 different driver types. We assume that each driver uses his car to commute to work on workdays and to go to other activities on both 
-weekend days. The commute to work follows the same pattern every workday (i.e. the same departure and arrival times and distance travelled). In order to avoid the charging to start on exactly the same time every workday, we add a random time to the departure and arrival times in the interval [-30, 30] minutes. We do the same for weekend days. For weekend days we pick a random trip from a list of 14 'other' activities. Both the work and othe data come from table D.1 in the [PhD thesis of Remco Verzijlbergh (2013)](http://repository.tudelft.nl/view/ir/uuid%3A47c8faa7-94de-40fe-8be7-fccec6ee07bb/). Finally we take into account (public) 
+weekend days. The commute to work follows the same pattern every workday (i.e. the same departure and arrival times and distance travelled). In order to avoid the charging to start on exactly the same time every workday, we add a random time to the departure and arrival times in the interval [-30, 30] minutes. We do the same for weekend days. For weekend days we pick a random trip from a list of 14 'other' activities. Both the work and the data come from table D.1 in the [PhD thesis of Remco Verzijlbergh (2013)](http://repository.tudelft.nl/view/ir/uuid%3A47c8faa7-94de-40fe-8be7-fccec6ee07bb/). Finally we take into account (public) 
 holidays and sick leave by assuming that the EV stays at home for about 18% of the work days, selected randomly.
 
 The profiles assume a charging power of 3.7 kW and battery volume of 100 kWh. Depending on the required charge the script works out when charging needs to start in order to fulfil future demand.
@@ -222,10 +222,10 @@ In addition we make the following two assumptions:
 1. we assume that all events occur entirely within a single timestep.
 2. we assume that all types of events require water at the same temperature;
    this means that the DHW demand in kWh is proportional to the DWH in liters.
-   The script returns a normalized DWH demand profile that is scaled when used
+   The script returns a normalised DWH demand profile that is scaled when used
    in ETMoses or ETModel. 
 
-The script returns randomly generated, normalized DHW demand profiles named
+The script returns randomly generated, normalised DHW demand profiles named
 `DHW_demand_profile_<n>p_<b>_<i>.csv`
 where `<n>` is the number of persons in the household, `<b>` is bath or no_bath
 and `<i>` is the number of the profile. In order to make sure that the same
