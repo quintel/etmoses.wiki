@@ -245,14 +245,14 @@ Where the `om_costs_per_year` are the annual fixed operation and maintenance cos
 ```
 depreciation_costs = initial_investment / technical_lifetime
 ```
-where the `technical_lifetime` has been chosen to represent the time-scale over which an asset will be depreciated. Contrary to using the more subjective `economical_lifetime`, the chosen approach results in a physically motivated and unambiguous estimate of the depreciation costs.
+where the `technical_lifetime` has been chosen to represent the time-scale over which an asset will be depreciated. Contrary to using the more subjective `economic_lifetime`, the chosen approach results in a physically motivated and unambiguous estimate of the depreciation costs.
 
 The total yearly costs are added to the [[business cases]] for the stakeholder(s) which own(s) (part of) the gas network. The stakeholder can be chosen per asset in the gas asset list.
 
 The total yearly costs per stakeholder are shown on the diagonal of the business case matrix:
 ![Business case matrix: the yearly cash-flows between all stakeholders are shown here. Diagonals show the yearly depreciation costs plus fixed operation and maintenance costs.](https://github.com/quintel/etmoses/blob/master/documentation/images/20160604_business_case_matrix.png)
 
-NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on [internal research from Alliander](http://refman.energytransitionmodel.com/publications/2038). Alliander has provided economical lifetimes for several types of gasassets. As the precise technical lifetimes are unknown, we have used economic lifetimes for default values. Currently, the user cannot change these attributes in the front-end.
+NOTE: `technical_lifetime`,  `initial_investment` and `om_costs_per_year` are attributes of the assets and are based on [internal research from Alliander](http://refman.energytransitionmodel.com/publications/2038). Alliander has provided economic lifetimes for several types of gasassets. As the precise technical lifetimes are unknown, we have used economic lifetimes for default values. Currently, the user cannot change these attributes in the front-end.
 
 The cost attributes for different types of pipes are summarised in the table below:
 
