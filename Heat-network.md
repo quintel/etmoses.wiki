@@ -27,7 +27,7 @@ Table of Contents
 
 *The heat network is currently still in Beta and therefore only available on the [Beta server](https://beta-moses.energytransitionmodel.com).*
 
-Heat networks are an interesting alternative for providing space heating and hot water to households as they can use excess heat from industry or other facilities such as swimming pools and ice skating rinks that would otherwise be wasted. Moreover, it is possible in some cases to supply heat networks with renewable heat, e.g. by a geothermal plant.
+Heat networks are an interesting alternative for providing space heating and hot water to households as they can use excess heat from industry or other facilities such as swimming pools and ice skating rinks that would otherwise be wasted. Moreover, it is possible in some cases to supply heat networks with renewable heat, e.g. by a geothermal plant. Heat networks work best in energy systems that have been specifically designed to incorporate them. The best example of extensive implementation of heat networks can be found in Denmark.
 
 # User interface
 
