@@ -19,7 +19,7 @@ Table of Contents
     * [Load on the gas network](#load-on-the-gas-network)
       * [Topology](#topology)
       * [Consumption and production](#consumption-and-production)
-    * [Calculator: flow trough levels](#calculator-flow-trough-levels)
+    * [Calculator: flow through levels](#calculator-flow-through-levels)
       * [Calculation steps](#calculation-steps)
   * [Financial](#financial)
     * [Consumption of gas by various stakeholders (including possible costs)](#consumption-of-gas-by-various-stakeholders-including-possible-costs)
