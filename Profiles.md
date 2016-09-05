@@ -30,7 +30,7 @@ Table of Contents
 
 # Introduction
 
-ETMoses relies on the use of time profiles to describe both the load that technologies exert on the network as well as the financial properties of the network over time. Profiles are currently provided with a time resolution of 15 minutes, but the calculation is versatile enough to deal with different time resolutions. The profiles heavily determine the meaningfulness the results from ETMoses.
+ETMoses relies on the use of time profiles to describe both the load that technologies exert on the network as well as the financial properties of the network over time. Profiles are currently provided with a time resolution of 15 minutes, but the calculation is versatile enough to deal with different time resolutions. The profiles heavily determine the meaningfulness of ETMoses results.
 
 # Types of profiles
 
