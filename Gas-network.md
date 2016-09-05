@@ -169,13 +169,13 @@ Many routes can be taken from one point in the network to another. This suggests
 
 ETMoses determines the consumption/production of gas per 15 minutes. This consumption is based on the demand for space heating and hot water, the chosen technologies for space heating and hot water and the demand profiles for the space heating and hot water consumption. 
 
-Gas can currently only be consumed at the end-points of the electricity topology (where all technologies and demands are connected to). At the moment endpoints are always connected to the 125 mbar pressure level. 
+Gas can currently only be consumed at the end-points of the electricity topology (where all technologies and demands are connected). At the moment endpoints are always connected to the 125 mbar pressure level. 
 
 Gas can be produced locally by power-to-gas (P2G). We assume that this gas is fed in at the 125 mbar pressure level. If this local production of gas is not sufficient to meet the consumption, gas needs to be sourced from higher pressure levels (4 bar, 8 bar and 40 bar). This gas flows from higher pressure levels to lower pressure levels through a connector. 
 
-If the local production of gas exceeds the demand, this gas has to flow 'upwards' to higher pressure levels. In order to do this, the gas needs to be compressed, for which a compressor needs to be added between these pressure levels. The capacities of connectors and compressors might be limited and could therefore limit the flow of gas from higher to lower and lower to higher pressure levels respectively, resulting in deficits and flaring respectively. (For now we assume that the capacity of all connectors is infinite, so the deficit will be zero.) Finally, compressing gas comes at a loss while flow from high to low pressure levels is assumed to be lossless.
+If the local production of gas exceeds the demand, this gas has to flow 'upwards' to higher pressure levels. In order to do this, the gas needs to be compressed, for which a compressor needs to be added between these pressure levels. The capacities of connectors and compressors might be limited and could therefore limit the flow of gas from higher to lower and lower to higher pressure levels respectively, resulting in deficits and flaring respectively. For now, however, we assume that the capacity of all connectors is infinite, so the deficit will be zero. Finally, compressing gas comes at a loss while flow from high to low pressure levels is assumed to be lossless.
 
-## Calculator: flow trough levels
+## Calculator: flow through levels
 
 In order to calculate the potential for storing gas and the losses associated with feeding-in of locally produced gas, the following attributes have to be known for each pressure level:
 
