@@ -41,21 +41,21 @@ The load profiles determine the electricity load of base-loads and other technol
 
 The financial profiles determine the price of electricity on a 15 minute basis. Various profiles are available by default. These financial profiles can be used in a market model when the `Price curve` option under `Tariff` is selected.
 
-* There are several curves available to represent electricity prices that vary in time (e.g. Day-and-night tariff curves). Users can add their own profile for use in the market model. Currently, the curves have been uploaded by users of the model and are not researched or documented by Quintel.
+* There are several curves available to represent electricity prices that vary in time (e.g. Day-and-night tariff curves). Users can add their own profile for use in the market model. Currently, the available curves have been uploaded by users of the model and have not been researched or documented by Quintel.
 
-## Behavior profiles
+## Behaviour profiles
 
-The behavior profiles are binary profiles that can be applied to the hybrid heat pump and specifies when the hybrid heat pumps needs to switch to using gas (i.e. when the profile equals `1`). This is related to the outside temperature; when this temperature drops below 4 degrees, the COP of the electric part of the hybrid heat pump becomes to low. When the profile equals `0`, the the hybrid heat pump can run both on electricity or on gas, depending on the strategies applied and potential congestion of the network.
+The behaviour profiles are binary profiles that can be applied to the hybrid heat pump. They specify when a hybrid heat pump must switch to using gas (i.e. when the profile equals `1`). This is related to the outside temperature; when this temperature drops below 4 degrees, the COP of the electric part of the hybrid heat pump becomes too low. When the profile equals `0`, a hybrid heat pump can run both on electricity or on gas, depending on the strategies applied and potential congestion of the network.
 
 Examples of the profiles can be found on the website under [Profiles -> Show all](https://moses.energytransitionmodel.com/profiles)
 
 # Creating new profiles
 
-Users can upload their own profiles for use in ETMoses; this works for load, financial and behaviour profiles. Each type of profile has its own option in the ETMoses profiles menu. Depending on the type various attributes of the new profile have to be entered.
+Users can upload their own profiles for use in ETMoses; this works for load, financial and behaviour profiles. Each type of profile has its own option in the ETMoses profiles menu. Depending on the type, various attributes of the new profile have to be entered.
 
 ## Load profiles
 
-A profile can be uploaded to describe how the load of the technology varies in time. After uploading, the profile is normalized to unity (the area under the curve is 1) so the original units are irrelevant. Later, when creating your LES, the yearly demand or capacity of the technology is used to scale the profile.
+A profile can be uploaded to describe how the load of the technology varies in time. After uploading, the profile is normalised to unity (the area under the curve is 1) so the original units are irrelevant. Later, when creating your LES, the yearly demand or capacity of the technology is used to scale the profile.
 
 The following attributes have to be supplied when creating a new load profile:
 - **Key**: a recognisable name for the profile
