@@ -174,7 +174,7 @@ The default space heating profiles have been created by [ECN](https://www.ecn.nl
 
 These profiles can be associated with a hot water buffer and determine how this buffer will be 'emptied'. The technologies connected to this buffer need to make sure that the buffer is filled in time (see [[buffers]] for more details). 
 
-As we could not find any reliable, measured load profiles for domestic hot water (DHW) consumption, we generated several load profiles ourselves.
+As we could not find any reliable, measured load profiles for domestic hot water (DHW) consumption, we have generated and uploaded a set of load profiles ourselves. To see which load profiles are available, see [this issue on Github](https://github.com/quintel/etmoses/issues/1337).
 
 [This script](https://github.com/quintel/etmoses/blob/master/scripts/hot_water_demand/hot_water_demand_profile_generator.py) is used to generate typical time profiles for domestic hot water
 (DHW) demand. These profiles are generated for a period of one year and time
