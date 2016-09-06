@@ -91,7 +91,7 @@ Note that these profile should be binary and can therefore only contain `0` and 
 
 # Default profiles
 
-Quintel has researched and modeled various load profiles that are available to all users. In the sections below, the sources and modelling approach behind these profiles are described. The section below follow the same structure as the list of all available profiles that can be found on the [ETMoses website](http://beta.moses.et-model.com/load_profiles). Currently, the financial curves have been uploaded by users of the model and are not researched or documented by Quintel.
+Quintel has researched and modeled various load profiles that are available to all users. In the sections below, the sources and modelling approach behind these profiles are described. The sections below follow the same structure as the list of all available profiles that can be found on the [ETMoses website](http://beta.moses.et-model.com/load_profiles). Currently, the financial curves have been uploaded by users of the model and have not been not researched or documented by Quintel.
 
 ## Load Profiles
 
