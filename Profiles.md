@@ -99,15 +99,15 @@ Quintel has researched and modeled various load profiles that are available to a
 
 #### Base load
 
-Within ETMoses, base load profiles are used to describe the load exerted to the network by all technologies within a household or building other than heat pumps or electric vehicles for which we use separate profiles. We distinguish two types of base load: inflexible and flexible. As the name suggests, the inflexible part cannot be moved in time or changed at all, because the technologies or appliances that cause this load (e.g. electric heaters and kitchen tools) need to be switched on at that time. The flexible profile contains the loads caused by washing machines, dish washers and dryers. The flexible load can be postponed by at most 3 hours (in the case of individual load profiles) or decreased to 0 (in the case of aggregated load profiles).
+Within ETMoses, base load profiles are used to describe the load exerted on the network by all technologies within a household or building other than heat pumps or electric vehicles for which we use separate profiles. We distinguish two types of base load: inflexible and flexible. As the name suggests, the inflexible part cannot be moved in time or changed at all, because the technologies or appliances that cause this load (e.g. electric heaters and kitchen tools) need to be switched on at that time. The flexible profile contains the loads caused by washing machines, dish washers and dryers. The flexible load can be postponed by at most 3 hours (in the case of individual load profiles) or decreased to 0 (in the case of aggregated load profiles).
 
 ##### Individual
 
 ###### households
 
-The individual load profiles for households have been based on measured smart meter data that is downloaded from the [Liander website](https://www.liander.nl/over-liander/innovatie/open-data/data) (under `Slimme meter -> Levering).
+The individual load profiles for households are based on measured smart meter data that has been downloaded from the [Liander website](https://www.liander.nl/over-liander/innovatie/open-data/data) (under `Slimme meter -> Levering).
 
-The smart meter load profiles are processed in order to obtain an inflexible and flexible profile. The script that is used for this processing is available on [GitHub](https://github.com/quintel/etmoses/blob/master/scripts/base_load/anonimous_smart_meter_profiles.py).
+The smart meter load profiles have been processed in order to obtain an inflexible and flexible profile. The script that is used for this processing is available on [GitHub](https://github.com/quintel/etmoses/blob/master/scripts/base_load/anonimous_smart_meter_profiles.py).
 
 ###### buildings
 
@@ -118,7 +118,7 @@ No profiles have been researched or generated for individual buildings yet.
 ###### households
 We use Energie Data Services Nederland (EDSN) profiles of type E1x and E2x as aggregated households load profiles. The profiles have been downloaded from the [NEDU website](http://nedu.nl/portfolio/verbruiksprofielen/). We use 2013 profiles.
 
-###### buildings
+###### buildings 
 We use Energie Data Services Nederland (EDSN) profiles of type E3x and E4x as aggregated buildings load profiles. The profiles have been downloaded from the [NEDU website](http://nedu.nl/portfolio/verbruiksprofielen/). We use 2013 profiles.
 
 #### Electric vehicles
