@@ -61,8 +61,8 @@ The following attributes have to be supplied when creating a new load profile:
 - **Key**: a recognisable name for the profile
 - **Name**: optional display name for the profile
 - **Default capacity**: (OPTIONAL *use with caution<sup>1</sup>*) the default capacity (in `kW`) for the technology to which this profile will be assigned; this capacity will overwrite the default capacity of the technology itself
-- **Default volume**: (OPTIONAL *use with caution<sup>1</sup>*) the default volume (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default volume of the technology itself 
-- **Default demand**: (OPTIONAL *use with caution<sup>1</sup>*) the default demand (in `kWh`) for the technology to which this profile will be assigned; this capacity will overwrite the default demand of the technology itself
+- **Default volume**: (OPTIONAL *use with caution<sup>1</sup>*) the default volume (in `kWh`) for the technology to which this profile will be assigned; this volume will overwrite the default volume of the technology itself 
+- **Default demand**: (OPTIONAL *use with caution<sup>1</sup>*) the default demand (in `kWh`) for the technology to which this profile will be assigned; this demand will overwrite the default demand of the technology itself
 - **Permissions**: select if profile should only be available to you or can be used by everyone
 - **Included in concurrency**: select if the profile can be included in the concurrency feature (see [[concurrency]] for more details)
 - **Load profile category**: select in which category the newly created profile should be listed
