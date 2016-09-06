@@ -176,7 +176,7 @@ These profiles can be associated with a hot water buffer and determine how this 
 
 As we could not find any reliable, measured load profiles for domestic hot water (DHW) consumption, we generated several load profiles ourselves.
 
-This script is used to generate typical time profiles for domestic hot water
+[This script](https://github.com/quintel/etmoses/blob/master/scripts/hot_water_demand/hot_water_demand_profile_generator.py) is used to generate typical time profiles for domestic hot water
 (DHW) demand. These profiles are generated for a period of one year and time
 resolution of 15 minutes. The script is based in great part on the study 
 `Realistic Domestic Hot-Water Profiles in Different Time Scales` by Jordan
