@@ -125,19 +125,18 @@ We use Energie Data Services Nederland (EDSN) profiles of type E3x and E4x as ag
 Because electric vehicles (EV) may be used for flexibility services (charging preferentially whenever there is local excess, discharging onto the grid etc.), a fixed load profile leaves insufficient freedom for the EV behaviour. 
 Therefore, we have used created so-called *availability profiles* based on typical commuting behaviour (inspired by the report [Laadstrategie elektrisch wegvervoer (Movares, 2013)](https://movares.nl/project/laadstrategie-elektrisch-rijden-wegvervoer/)) which leave considerable freedom in charging/discharging behaviour.
 
-These profiles describe the minimum charge that needs to be present in the battery of the EV at any time and whether the EV is connected to a power outlet for (dis)charging. This information is used to determine when the EV needs to start charging as well as if the battery in the EV can be used to store excess electricity produced by solar PV or to discharge when electricity is required locally, e.g. in the node that the EV is connected to.
+These profiles describe the minimum charge that needs to be present in the battery of the EV at any time and whether the EV is connected to a power outlet for (dis)charging. This information is used to determine when the EV needs to start charging as well as whether the battery in the EV can be used to store excess electricity produced by solar PV or to discharge when electricity is required locally, e.g. in the node that the EV is connected to.
 
 We have generated 11 different EV availability profiles for 11 different driver types. We assume that each driver uses his car to commute to work on workdays and to go to other activities on both 
-weekend days. The commute to work follows the same pattern every workday (i.e. the same departure and arrival times and distance travelled). In order to avoid the charging to start on exactly the same time every workday, we add a random time to the departure and arrival times in the interval [-30, 30] minutes. We do the same for weekend days. For weekend days we pick a random trip from a list of 14 'other' activities. Both the work and the data come from table D.1 in the [PhD thesis of Remco Verzijlbergh (2013)](http://repository.tudelft.nl/view/ir/uuid%3A47c8faa7-94de-40fe-8be7-fccec6ee07bb/). Finally we take into account (public) 
-holidays and sick leave by assuming that the EV stays at home for about 18% of the work days, selected randomly.
+weekend days. The commute to work follows the same pattern every workday (i.e. the same departure and arrival times and distance travelled). In order to avoid the charging to start on exactly the same time every workday, we add a random time to the departure and arrival times in the interval [-30, 30] minutes. We do the same for weekend days. For weekend days we pick a random trip from a list of 14 'other' activities. Both the work and the data come from table D.1 in the [PhD thesis of Remco Verzijlbergh (2013)](http://repository.tudelft.nl/view/ir/uuid%3A47c8faa7-94de-40fe-8be7-fccec6ee07bb/). Finally we take into account (public) holidays and sick leave by assuming that the EV stays at home for about 18% of the work days, selected randomly.
 
-The profiles assume a charging power of 3.7 kW and battery volume of 100 kWh. Depending on the required charge the script works out when charging needs to start in order to fulfil future demand.
+The profiles assume a charging power of 3.7 kW and battery volume of 100 kWh, although profiles can be created and uploaded for higher charging capacities (11 kW or 17 kW for example). Depending on the required charge the system works out when charging needs to start in order to fulfil future demand.
 
 The availability profiles are used to determine the absolute minimum charge that needs to be present in the car battery to have enough "fuel" to run the next trip. The remaining battery volume could be used to store electricity (and use it later). From the required charge for the next trip and the charging rate, we calculate when the car has to start charging.
 
 The availability is expressed as a percentage of the battery volume (i.e. 100 kWh).
 
-As described above, the main difference between profiles is in the distance of the commute. Hence, the names of the profiles are `EV availability profile <S/M/L> commute <#>`, where `<S/M/L>` is short, medium or large and `<#>` is a number. The table below specifies the exact distance of the commute for each profile.
+As described above, for a given charging capacity, the main difference between profiles is in the distance of the commute. Hence, the names of the profiles are `EV availability profile <S/M/L> commute <#>`, where `<S/M/L>` is short, medium or long and `<#>` is a number. The table below specifies the exact distance of the commute for each profile.
 
 | Profile name | Commute distance (km) |
 |---|---|
@@ -173,7 +172,7 @@ The default space heating profiles have been created by [ECN](https://www.ecn.nl
 
 #### Hot water
 
-These profiles can be associated with a water heating buffer and determine how this buffer will be 'emptied'. The technologies connected to this buffer need to make sure that the buffer is filled in time (see [[buffers]] for more details). 
+These profiles can be associated with a hot water buffer and determine how this buffer will be 'emptied'. The technologies connected to this buffer need to make sure that the buffer is filled in time (see [[buffers]] for more details). 
 
 As we could not find any reliable, measured load profiles for domestic hot water (DHW) consumption, we generated several load profiles ourselves.
 
