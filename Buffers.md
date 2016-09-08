@@ -24,7 +24,7 @@ These technologies are either boosting or buffering. Boosting technologies fulfi
 
 Three attributes are important in describing a buffer: the output capacity, the demand and the volume.
 - The output capacity is defined as the amount of energy that can be extracted from the buffer per unit of time; the default value is `10 kW`.
-- If the buffers are inherited from the energy scenario in the Energy Transition Model, the demand is set to the average annual space heating or hot water demand per households. If a new buffer is added, the demand is left blank and it is up to the user to fill out this attribute
+- If the buffers are inherited from the energy scenario in the Energy Transition Model, the demand is set to the average annual space heating or hot water demand per household. If a new buffer is added, the demand is left blank and it is up to the user to fill out this attribute
 - The volume per buffer (in kWh) is the equivalent of heating 100 liter of water from 15 degrees centigrade to 40 degrees and 50 degrees centigrade for space heating and hot water respectively
 
 Note that hybrid heat pumps should be assigned their own buffer as discussed in more detail in https://github.com/quintel/etmoses/issues/1159.
