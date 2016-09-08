@@ -20,7 +20,7 @@ Heat can be supplied to these buffers by the following heating technologies. Det
 - [[Gas heating technologies]]
 - [[Heat network]]
 
-These technologies are either boosting or buffering. Boosting technologies fulfill the space heating or hot water demand instantly; buffering technologies fill the buffer, such that the energy content of the buffer can be used to fulfill the demand for space heating or hot water at a later moment. Several [[strategies]] are available to make efficient use of the available storage volume in the buffers.
+These technologies are either boosting or buffering. Boosting technologies fulfill the space heating or hot water demand instantly. Buffering technologies fill the buffer, such that the energy content of the buffer can be used to meet the demand for space heating or hot water at a later moment. Several [[strategies]] are available to make efficient use of the available storage volume in the buffers.
 
 Three attributes are important in describing a buffer: the output capacity, the demand and the volume.
 - The output capacity is defined as the amount of energy that can be extracted from the buffer per unit of time; the default value is `10 kW`.
