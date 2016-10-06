@@ -53,7 +53,7 @@ NOTE: It is not necessary to include the agriculture- or industry sector in orde
 -  When the user opens the scaled ETM scenario in ETMoses, the percentage of space heating and hot water supplied by heat networks is converted into the number of households connected to the heat network by multiplying these percentages with the number of households in the LES (the number of base-load profiles in the technology matrix). These connections show up in the technology table as `Households water heater district heating` and `Households space heater district heating`. Note that the number of connections for space heating and hot water is not necessarily the same, as they are set by separate sliders in the ETM.
 - The different heat sources feeding the heat network are also imported from ETM and shown in a table. This table can be found when editing the LES in the tab `Heat source list` and is shown in the image below. The difference between must-run and dispatchable sources is explained below at [calculation](#calculation). 
 
-![](https://github.com/quintel/etmoses/blob/master/documentation/images/20160706-screenshot-heat-sources.png)
+![](https://github.com/quintel/etmoses/blob/master/documentation/images/20161006_district_heat_sources.png)
 
 - The user can edit several parameters:
   - Plant type (several pre-defined types exist, as mentioned above)
@@ -67,7 +67,7 @@ NOTE: It is not necessary to include the agriculture- or industry sector in orde
   - Fixed O&M costs [EUR/kW/y] or [EUR/kWh/y]: the expected costs per year for operation and maintenance. For dispatchables it is relevant to express this per kW installed capacity. For must-run it is relevant to express this per kWh of heat delivered per year.
   - Marginal costs [EUR/kWh]: the costs of producing one kWh of heat (including fuel costs, variable O&M costs and, possibly, costs for emitting CO2). NOTE: Marginal costs are not taken into account in the business case automatically. Of course, the user can manually use these marginal costs as fixed tariffs for heat production in Market models.
   - Distance to source [km]: how far the source is located from the feed-in point of the local heat network.
-  - Priority (for dispatchables): the order in which sources will be dispatched, lower numbers mean higher priority.
+  - Order (for dispatchables): the order/priority in which sources will be dispatched is determined by the order in which the sources are dragged by the user.
 
 - The default parameters are based on research by Quintel and Liandon and can be found by following the links below. Note that for the three types of CHPs all marginal costs will be assigned to the heat production as it is assumed that they cannot necessarily sell the electricity they produce.
   - [Central heat network must run](http://refman.energytransitionmodel.com/publications/2039)
@@ -120,7 +120,7 @@ The default parameters for both the primary and the secondary infrastructure hav
 
 The sources that supply the local heat network provide heat in the following order:
 - **heat network must-run**. These sources supply the heat network with heat. The amount is defined by a yearly budget and the instantaneous production is described by a profile. The production profile for must-run sources is the profile scaled with the yearly production (similar to electricity demand profiles). The default profile is a constant profile. NOTE: The user can choose another profile.
-- **heat network dispatchable sources**. These also feed their heat into the network, but only if the heat demand surpasses the must-run supply. The order in which these sources are dispatched is determined by their priority setting.
+- **heat network dispatchable sources**. These also feed their heat into the network, but only if the heat demand surpasses the must-run supply. The order in which these sources are dispatched is determined by the order they appear in the heat source list (this can be adjusted by the user by dragging the sources of the list up or down).
 
 If there is still remaining heat demand, optionally installed **decentral heat sources** (heat pumps, gas-fired heaters etc.), will try to supply demand which might be used to fill in the gaps if the heat network (both must-run and dispatchables) have insufficient production capacity to fulfil demand.
 
