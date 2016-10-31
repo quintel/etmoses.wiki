@@ -95,9 +95,9 @@ Connectors are (buildings with) installations that reduce the pressure level of 
 |              | Overslag Station         |                                    | 
 | DRS          | District Control Station | 4+ bar --> 100 mbar                | 
 |              | District Regel Station   |                                    | 
-| HAS          | Main Delivery Station    | Bulk Consumers (Grootverbruikers)  | 
+| HAS          | Main Delivery Station    | Small Consumers (Kleinverbruikers) | 
 |              | Hoofd Aflever Station    |                                    | 
-| AS           | Delivery Station         | Small Consumers (Kleinverbruikers) | 
+| AS           | Delivery Station         | Bulk Consumers (Grootverbruikers)  | 
 |              | Aflever Station          |                                    | 
 
 The costs attributes for connectors between pressure levels are summarised in the table below:
