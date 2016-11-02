@@ -6,7 +6,7 @@ Table of Contents
     * [Conditional consumption](#conditional-consumption)
     * [Endpoint](#endpoint)
     * [Frame](#frame)
-    * [LES – Local Energy Scenario](#les--local-energy-scenario)
+    * [LES – Local Energy Solution](#les--local-energy-solution)
     * [Local production](#local-production)
     * [Mandatory consumption](#mandatory-consumption)
     * [Non-local production](#non-local-production)
@@ -33,9 +33,9 @@ A frame describes a point-in-time for which we calculate the loads in a network.
 
 *a.k.a. "time-step", "time step", "point".*
 
-## LES – Local Energy Scenario
+## LES – Local Energy Solution
 
-A topology with technologies assigned to endpoints constitutes a "Local Energy Scenario". These networks have loads placed on them by the technologies, with the flows through the graph determined by Moses.
+A topology with technologies assigned to endpoints constitutes a "Local Energy Solution". These networks have loads placed on them by the technologies, with the flows through the graph determined by Moses.
 
 *a.k.a. "testing ground".*
 
