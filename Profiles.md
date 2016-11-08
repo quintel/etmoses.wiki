@@ -138,19 +138,19 @@ The availability is expressed as a percentage of the battery volume (i.e. 100 kW
 
 As described above, for a given charging capacity, the main difference between profiles is in the distance of the commute. Hence, the names of the profiles are `EV availability profile <S/M/L> commute <#>`, where `<S/M/L>` is short, medium or long and `<#>` is a number. The table below specifies the exact distance of the commute for each profile.
 
-| Profile name | Commute distance (km) |
-|---|---|
-| `EV availability profile short commute 1` | `4.3` |
-| `EV availability profile medium commute 1` | `24.8` |
-| `EV availability profile medium commute 2` | `31.0` |
-| `EV availability profile medium commute 3` | `35.2` |
-| `EV availability profile medium commute 4` | `40.1` |
-| `EV availability profile long commute 1` | `50.8` |
-| `EV availability profile long commute 2` | `58.8` |
-| `EV availability profile long commute 3` | `65.9` |
-| `EV availability profile long commute 4` | `77.0` |
-| `EV availability profile long commute 5` | `91.8` |
-| `EV availability profile long commute 6` | `109.2` |
+| Profile name | Commute distance (km) | Annual demand (kWh) |
+|---|---|---|
+| `EV availability profile short commute 1` | `4.3` | `529.6` |
+| `EV availability profile medium commute 1` | `24.8` | `1567.0` |
+| `EV availability profile medium commute 2` | `31.0` | `1652.4` |
+| `EV availability profile medium commute 3` | `35.2` | `1993.4` |
+| `EV availability profile medium commute 4` | `40.1` | `2073.6` |
+| `EV availability profile long commute 1` | `50.8` | `2447.4` |
+| `EV availability profile long commute 2` | `58.8` | `2793.2` |
+| `EV availability profile long commute 3` | `65.9` | `3330.9` |
+| `EV availability profile long commute 4` | `77.0` | `3691.7` |
+| `EV availability profile long commute 5` | `91.8` | `4300.5` |
+| `EV availability profile long commute 6` | `109.2` | `5153.1` |
 
 #### Solar PV
 
