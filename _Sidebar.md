@@ -18,7 +18,7 @@
     - [[Heat network]]
   - [[Modelling loads]]
     - [[Base loads]]
-  - [[Concurrency]]
+  - [[Split]]
   - [[Strategies]]
   - [[Terminology]]
 - [[Technologies]]
