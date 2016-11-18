@@ -29,4 +29,5 @@ Every time a technology is split the number of units is divided in two. So split
 
 # Example
 After splitting the technologie a different profile can be selected for the other half of the units.
+
 ![](https://github.com/quintel/etmoses/blob/master/documentation/images/20161118-screenshot-split-technologies-2.png)
