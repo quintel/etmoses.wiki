@@ -4,7 +4,7 @@ Table of Contents
   * [Introduction](#introduction)
   * [List of definitions](#list-of-definitions)
   * [Priority of strategies](#priority-of-strategies)
-  * [Stategies](#stategies)
+  * [Strategies](#strategies)
     * [Storage in batteries prioritising local PV production](#storage-in-batteries-prioritising-local-pv-production)
     * [Only buffer EVs if network has spare capacity](#only-buffer-evs-if-network-has-spare-capacity)
     * [Only buffer EVs with excess PV production](#only-buffer-evs-with-excess-pv-production)
@@ -46,7 +46,7 @@ Technologies are then processed in this order:
 - Power-to-gas
 - Capping of solar PV
 
-# Stategies
+# Strategies
 
 ## Storage in batteries prioritising local PV production
 When this strategy is enabled, local excess of solar PV is stored in P2P batteries rather than sent back to the electricity grid. 
